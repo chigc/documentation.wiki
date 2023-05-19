@@ -8,9 +8,15 @@ List of rules we defined for the drawing of our NavGraph:
 
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
-** node labels
+** node labels --> taken from superstructure
+** label color --> black for men, red for women
 * connection lines
 ** intersecting circles are interpreted als connections when they indicate parent-child or husband-spouse relations; not when they indicate sibling relations
 * texts
 ** different icons and their size
+** how to build incipits 
+** incipit color black/red
+* structural labels
+** to be discussed 
 * groups
+** defined in superstructure
