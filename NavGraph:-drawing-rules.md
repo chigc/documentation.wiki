@@ -5,4 +5,9 @@ General aims and goals
 
 List of rules we defined for the drawing of our NavGraph:
 
-- 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
+- nodes
+-- node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
+-- node labels
+- connection lines
+-- intersecting circles are interpreted als connections when they indicate parent-child or husband-spouse relations; not when they indicate sibling relations
+- groups
