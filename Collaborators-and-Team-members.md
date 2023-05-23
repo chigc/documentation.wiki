@@ -5,12 +5,11 @@
 * Franz Fischer
 * Patrick Sahle
 * Andrea Worm
-* Sina Krottmaier
 * Agnese Macchiarelli 
 * Elisa Cugliana
 * Eleanor Goerss
 * Maria Streicher
-
+* Sina Krottmaier
 
 #### Collaborators  
 
