@@ -15,6 +15,8 @@
 
 * Jennifer Bunselmeier
 * Lennart Rouxel
+* Daniele Fusi
+* Tiziana Mancinelli
 
 
 #### Student assistants
