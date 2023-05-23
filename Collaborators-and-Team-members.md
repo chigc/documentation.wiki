@@ -1,4 +1,4 @@
-#### Core Team
+####  Team
 
 * Roman Bleier
 * Laura Cleaver
@@ -10,12 +10,12 @@
 * Elisa Cugliana
 * Eleanor Goerss
 * Maria Streicher
-* Lennart Rouxel
+
 
 #### Collaborators  
 
-
-
+* Jennifer Bunselmeier
+* Lennart Rouxel
 
 
 #### Student assistants
