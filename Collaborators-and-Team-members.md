@@ -21,7 +21,7 @@
 
 #### Student assistants
 
-* 
+* Melina Behnke
 * 
 * 
 
