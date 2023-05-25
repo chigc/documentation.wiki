@@ -5,7 +5,7 @@
 = single issues =
 ... how we transform dating information into controlled date values ...  
 
-* we follow the information from the catalogues/literature in field "Date (literature)" and maybe add our own insights here
-* in field "Index Date" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are 
-** [rule] (Eleanor?)
-** [rule]
+# we follow the information from the catalogues/literature in field "'''Date (literature)'''" and maybe add our own insights here. This is a "free text" field - we may write here whatever we think fit.
+# in the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are 
+* [rule] (Eleanor?)
+* [rule]
