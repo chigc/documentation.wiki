@@ -14,43 +14,26 @@ Date information in the Erfassungtabelle.
 
 # In the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are
 
-First quarter of the 13th century;
-1. Viertel 13. Jahrhundert = 1200-1224
+* First quarter of the 13th century; 1. Viertel 13. Jahrhundert = 1200-1224
 
 
-Second quarter of the 13th century;
-2. Viertel 13. Jahrhundert = 1225-1249
+* Second quarter of the 13th century; 2. Viertel 13. Jahrhundert = 1225-1249
 
+* Third quarter of the 13th century; 3. Viertel 13. Jahrhundert = 1250-1274
 
-Third quarter of the 13th century;
-3. Viertel 13. Jahrhundert = 1250-1274
+* Fourth quarter of the 13th century; 4. Viertel 13. Jahrhundert = 1275-1299
 
-Fourth quarter of the 13th century;
-4. Viertel 13. Jahrhundert = 1275-1299
+* First half of the thirteenth century; 1. Hälfte 13. Jahrhundert = 1200-1249
 
+* Second half of the 13th century; 2. Hälfte 13. Jahrhundert = 1250-1299
 
-First half of the thirteenth century;
-1. Hälfte 13. Jahrhundert = 1200-1249
+* Beginning of the 13th century; Anfang 13. Jahrhundert = 1200-1224
 
+* End of the thirteenth century; Ende 13. Jahrhundert = 1275-1299
 
-Second half of the 13th century;
-2. Hälfte 13. Jahrhundert = 1250-1299
- 
+* Middle of the thirteenth century; Mitte 13. Jahrhundert = 1225-1274
 
-Beginning of the 13th century;
-Anfang 13. Jahrhundert = 1200-1224
-
-
-End of the thirteenth century;
-Ende 13. Jahrhundert = 1275-1299
-
-
-Middle of the thirteenth century;
-Mitte 13. Jahrhundert = 1225-1274
-
-
-
-um 1300 = 1290-1309
-c. 1300 = 1290-1309
-ca. 1300 = 1290-1309
-um 1350 = 1340-1359
+* um 1300 = 1290-1309
+* c. 1300 = 1290-1309
+* ca. 1300 = 1290-1309
+* um 1350 = 1340-1359
