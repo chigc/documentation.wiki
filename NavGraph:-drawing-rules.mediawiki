@@ -15,7 +15,7 @@ List of rules we defined for the drawing of our NavGraph:
 ** label color --> black for men, red for women
 * connecting lines
 ** intersecting circles are interpreted as connections when they indicate parent-child or husband-spouse relations; not when they indicate sibling relations
-** thickness of connections? Linea christi as a thicker line?
+** thickness of connections: Linea christi as a thicker line
 * texts
 ** different icons and their sizes
 ** how to build incipits 
