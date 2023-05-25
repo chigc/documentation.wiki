@@ -4,7 +4,7 @@
 = general remarks =
 = single issues =
 
-Date information in the Erfassungtabelle.
+### Date information in the Erfassungtabelle.
 
 1. The date that appears in field "'''Date (literature)'''" comes from the following sources
 * A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany). The date is copy and pasted exactly as it appears on the web page. If there are multiple dates for different parts of the manuscript, ''only'' the date for the folios containing the compendium is taken. If there are multiple unspecified dates then all dates are recorded.
@@ -42,3 +42,11 @@ Date information in the Erfassungtabelle.
 * c. 1300 = 1290-1309
 * ca. 1300 = 1290-1309
 * um 1350 = 1340-1359
+
+### Language Abbreviations
+
+* ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes#:~:text=ISO%20639%20is%20a%20standardized,later%20versions%20of%20the%20nomenclature.) is used for language abbreviations. 
+
+* If ISO 639-1 has no language-code for a language, the abbr. - as long at it is not already taken for another language - consists of the first two letters of the language (e.g. al. for alemannic). 
+
+* If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
