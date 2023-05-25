@@ -9,8 +9,48 @@ Date information in the Erfassungtabelle.
 # The date that appears in field "'''Date (literature)'''" comes from the following sources
 * A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany). The date is copy and pasted exactly as it appears on the web page.
 * If there is no online catalogue the date comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also written exactly as it appears in the catalogue entry.
-* If there is no readily available catalogue entry the date comes from other literature. The author is indicated in square brackets [ ], for example: XlII century first third [Moore]. The full title of the source appears in the notes
+* If there is no readily available catalogue entry the date comes from other literature. The author is indicated in square brackets [ ], for example: XIII century first third [Moore]. The full title of the source appears in the notes
 * Piggin is the last resort if there is no other source. The date is then copy and pasted from his table on this website: https://www.piggin.net/stemmahist/petercatalog.htm from the column "Notes" followed by [Piggin]
 
-# In the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are 
-* 
+# In the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are
+
+First quarter of the 13th century;
+1. Viertel 13. Jahrhundert = 1200-1224
+
+
+Second quarter of the 13th century;
+2. Viertel 13. Jahrhundert = 1225-1249
+
+
+Third quarter of the 13th century;
+3. Viertel 13. Jahrhundert = 1250-1274
+
+Fourth quarter of the 13th century;
+4. Viertel 13. Jahrhundert = 1275-1299
+
+
+First half of the thirteenth century;
+1. Hälfte 13. Jahrhundert = 1200-1249
+
+
+Second half of the 13th century;
+2. Hälfte 13. Jahrhundert = 1250-1299
+ 
+
+Beginning of the 13th century;
+Anfang 13. Jahrhundert = 1200-1224
+
+
+End of the thirteenth century;
+Ende 13. Jahrhundert = 1275-1299
+
+
+Middle of the thirteenth century;
+Mitte 13. Jahrhundert = 1225-1274
+
+
+
+um 1300 = 1290-1309
+c. 1300 = 1290-1309
+ca. 1300 = 1290-1309
+um 1350 = 1340-1359
