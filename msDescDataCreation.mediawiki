@@ -1,0 +1,11 @@
+
+... could this be the place to document our practice in creating the ms decsription data?
+
+= general remarks =
+= single issues =
+... how we transform dating information into controlled date values ...  
+
+* we follow the information from the catalogues/literature in field "Date (literature)" and maybe add our own insights here
+* in field "Index Date" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are 
+** [rule] (Eleanor?)
+** [rule]
