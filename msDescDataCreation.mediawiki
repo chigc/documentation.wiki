@@ -3,9 +3,14 @@
 
 = general remarks =
 = single issues =
-... how we transform dating information into controlled date values ...  
 
-# we follow the information from the catalogues/literature in field "'''Date (literature)'''" and maybe add our own insights here. This is a "free text" field - we may write here whatever we think fit.
-# in the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are 
-* [rule] (Eleanor?)
-* [rule]
+Date information in the Erfassungtabelle.
+
+# The date that appears in field "'''Date (literature)'''" comes from the following sources
+* A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany). The date is copy and pasted exactly as it appears on the web page.
+* If there is no online catalogue the date comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also written exactly as it appears in the catalogue entry.
+* If there is no readily available catalogue entry the date comes from other literature. The author is indicated in square brackets [ ], for example: XlII century first third [Moore]. The full title of the source appears in the notes
+* Piggin is the last resort if there is no other source. The date is then copy and pasted from his table on this website: https://www.piggin.net/stemmahist/petercatalog.htm from the column "Notes" followed by [Piggin]
+
+# In the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are 
+* 
