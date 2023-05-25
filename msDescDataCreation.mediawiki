@@ -14,18 +14,23 @@ Date information in the Erfassungtabelle.
 
 2. In the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are
 
-* First quarter of the 13th century; 1. Viertel 13. Jahrhundert = 1200-1224
+* First quarter of the 13th century; 1. Viertel 13. Jahrhundert; 13. Jh.¹ = 1200-1224
 
+* Second quarter of the 13th century; 2. Viertel 13. Jahrhundert; 13. Jh.² = 1225-1249
 
-* Second quarter of the 13th century; 2. Viertel 13. Jahrhundert = 1225-1249
+* Third quarter of the 13th century; 3. Viertel 13. Jahrhundert; 13. Jh.³ = 1250-1274
 
-* Third quarter of the 13th century; 3. Viertel 13. Jahrhundert = 1250-1274
-
-* Fourth quarter of the 13th century; 4. Viertel 13. Jahrhundert = 1275-1299
+* Fourth quarter of the 13th century; 4. Viertel 13. Jahrhundert; 13. Jh.⁴ = 1275-1299
 
 * First half of the thirteenth century; 1. Hälfte 13. Jahrhundert = 1200-1249
 
 * Second half of the 13th century; 2. Hälfte 13. Jahrhundert = 1250-1299
+
+* First third of the 13th century; 1. Drittel 13. Jh. = 1200-1233
+
+* Second third of the 13th century; 2. Drittel 13. Jh. = 1234-1266
+
+* Last third of the 13th century; 3. Drittel 13. Jh. = 1267-1299
 
 * Beginning of the 13th century; Anfang 13. Jahrhundert = 1200-1224
 
