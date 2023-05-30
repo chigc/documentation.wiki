@@ -43,7 +43,7 @@
 
 == Language Abbreviations ==
 
-* ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes#:~:text=ISO%20639%20is%20a%20standardized,later%20versions%20of%20the%20nomenclature.) is used for language abbreviations. 
+* ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes#:~:text=ISO%20639%20is%20a%20standardized,later%20versions%20of%20the%20nomenclature) is used for language abbreviations. 
 
 * If ISO 639-1 has no language-code for a language, the abbr. - as long at it is not already taken for another language - consists of the first two letters of the language (e.g. al. for alemannic). 
 
