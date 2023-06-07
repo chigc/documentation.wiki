@@ -12,15 +12,17 @@ List of rules we defined for the drawing of our NavGraph:
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
-** label color --> black for men, red for women
+** color of node labels --> black for men, red for women
 * connecting lines
 ** intersecting circles are interpreted as connections when they indicate parent-child or husband-spouse relations; not when they indicate sibling relations
 ** thickness of connections: Linea christi as a thicker line
+** different types of lines for different types of connections: to be discussed
 * texts
 ** different icons and their sizes
 ** how to build incipits 
 ** incipit color black/red
 * structural labels
-** to be discussed
+** Red for texts, black for numbers (--> "contrarietates")
+** The following labels are not included as texts, but are represented visually through the type of connection: "uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", "sorores"
 * groups
 ** defined in superstructure
