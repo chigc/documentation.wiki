@@ -7,7 +7,7 @@ General aims and goals
 List of rules we defined for the drawing of our NavGraph:
 
 * positioning of elements
-** vertically: if possible, keep same distance for parent child relation
+** vertically: if possible, keep same distance for parent child relation (unless the horizontal correspondences require otherwise)
 ** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases:
 *** Nachor and Aram are on the same horizontal level as Abraham
 *** Hus-Buz-etc-Loth Sara Agar and Cethura are all on the same horizontal level
@@ -19,6 +19,7 @@ List of rules we defined for the drawing of our NavGraph:
 *** Aaron, Moses, Maria and chore are shifted down 
 *** Efrom, Aram, Amminadab are above Aaron, Moses and Maria 
 *** Salmon is on the same horizontal level as Josue (cf. Auxerre 145)
+*** Boaz is on the same horizontal line as Hely, Hely, Ruth and Orphan
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
