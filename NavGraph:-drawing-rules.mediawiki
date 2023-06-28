@@ -12,7 +12,9 @@ List of rules we defined for the drawing of our NavGraph:
 *** Nachor and Aram are on the same horizontal level as Abraham
 *** Hus-Buz-etc-Loth Sara Agar and Cethura are all on the same horizontal level
 *** Laban-rebecca-moab-amon-isaac- ysmahel are all on the same horizontal level
-
+*** Thamar is slightly below Her, Onan and Seal and she is connected to Judas
+*** Job, Balaam, Dathan, Abiron, Amram, Ysuar, Phares and Zaram are all on the same horizontal level
+*** 
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
