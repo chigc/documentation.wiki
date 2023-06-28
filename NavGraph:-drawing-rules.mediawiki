@@ -8,9 +8,10 @@ List of rules we defined for the drawing of our NavGraph:
 
 * positioning of elements
 ** vertically: if possible, keep same distance for parent child relation
-** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696.
-Exceptions: 
-
+** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases:
+*** Nachor and Aram are on the same horizontal level as Abraham
+*** Hus-Buz-etc-Loth Sara Agar and Cethura are all on the same horizontal level
+*** Laban-rebecca-moab-amon-isaac- ysmahel are all on the same horizontal level
 
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
