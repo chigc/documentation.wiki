@@ -15,7 +15,10 @@ List of rules we defined for the drawing of our NavGraph:
 *** Thamar is slightly below Her, Onan and Seal and Caath, Gerson and Merari and she is connected to Judas
 *** Her, Onan, Seal, Caath, Gerson and Merari are all on the same horizontal level
 *** Job, Balaam, Dathan, Abiron, Amram, Ysuar, Phares and Zaram are all on the same horizontal level
-*** 
+*** Naason is on the same horizontal level as Aaron and Moses 
+*** Aaron, Moses, Maria and chore are shifted down 
+*** Efrom, Aram, Amminadab are above Aaron, Moses and Maria 
+*** Salmon is on the same horizontal level as Josue (cf. Auxerre 145)
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
