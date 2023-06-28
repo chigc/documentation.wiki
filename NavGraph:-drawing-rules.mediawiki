@@ -8,6 +8,7 @@ List of rules we defined for the drawing of our NavGraph:
 
 * positioning of elements
 ** vertically: if possible, keep same distance for parent child relation (unless the horizontal correspondences require otherwise)
+*** which distance (in px)? It cannot be too little, because when a parent node has many descendants there needs to be space for the connections. This has to be discussed and decided calculating the necessary distance for the parent node with the highest number of children. 
 ** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases, which are adjusted according to historical reasons:
 *** Nachor and Aram are on the same horizontal level as Abraham
 *** Hus-Buz-etc-Loth Sara Agar and Cethura are all on the same horizontal level
