@@ -8,8 +8,9 @@ List of rules we defined for the drawing of our NavGraph:
 
 * positioning of elements
 ** vertically: if possible, keep same distance for parent child relation
-** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696
-*** exceptions: 
+** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696.
+Exceptions: 
+
 
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
