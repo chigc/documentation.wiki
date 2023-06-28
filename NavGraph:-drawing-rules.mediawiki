@@ -21,6 +21,11 @@ List of rules we defined for the drawing of our NavGraph:
 *** Salmon is on the same horizontal level as Josue (cf. Auxerre 145)
 *** Boaz is on the same horizontal line as Hely, Hely, Ruth and Orphan
 *** Saul is on the same horizontal level as Samuel and Obeth
+*** Phul is on the same horizontal level as Manaen
+*** Teglafasar is on horizontal level as Obdidas and Faceia
+*** Johannes and Jhesus are on same horizontal level as Hester and Assuerus
+*** Jadus and Manasses are on same level as Alexander
+*** Eliud is on same horizontal level as Antiochus Magnus and Ptolomeus
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
