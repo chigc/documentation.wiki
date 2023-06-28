@@ -7,8 +7,10 @@ General aims and goals
 List of rules we defined for the drawing of our NavGraph:
 
 * positioning of elements
-** keep same vertical distance for parent child relation
-** orientation at the manuscripts - as they have already solved the positioning problem
+** vertically: if possible, keep same distance for parent child relation
+** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696
+*** exceptions: 
+
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
