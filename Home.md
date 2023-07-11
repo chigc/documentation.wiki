@@ -2,7 +2,7 @@
 ## administrative and organisational stuff
 ## manuscript detection, description and presentation
 * [data creation](https://github.com/chigc/documentation/wiki/msDescDataCreation)
-* [presentation] (which manuscripts to show)
+* [presentation](https://github.com/chigc/documentation/wiki/msPresentation) (which manuscripts to show)
 ## data models
 ## workflows and tools
 ## digital presentation
