@@ -1,8 +1,9 @@
 
-= general remarks =
-= single issues =
+# general remarks
 
-# Data Table
+# Description Schema
+
+# Data Table (google spreadsheet)
 
 ### Date information in the Erfassungtabelle 
 
