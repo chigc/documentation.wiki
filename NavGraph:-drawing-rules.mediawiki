@@ -39,6 +39,7 @@ List of rules we defined for the drawing of our NavGraph:
 * connecting lines
 ** intersecting circles are interpreted as connections when they indicate parent-child or husband-spouse relations; not when they indicate sibling relations
 ** when children nodes originate from couples: should the connecting parent-child lines originate from the intersection of the parent nodes? *To be discussed*
+** non genealogical connections: double lines on the sides of the medallions
 ** thickness of connections: Linea christi as a thicker line
 ** different types of lines for different types of connections: *to be discussed*
 * texts
