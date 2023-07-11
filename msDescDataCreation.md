@@ -1,5 +1,5 @@
 
-# general remarks
+# General remarks, philosophy
 
 # Description Schema
 
