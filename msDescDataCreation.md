@@ -52,7 +52,14 @@
 
 * If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
 
+## DataTable to MsDesc 
 
+- Download Table from Google Drive
+- Clean Table from unnecessary rows and sheets (e.g. legend of color-coding)
+- First Transformation to TEI with TEIGarage
+- Table to MsDesc Transformation with XSLT 
+
+ 
 # MsDesc
 
 #### Attention:
