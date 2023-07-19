@@ -1,0 +1,1 @@
+Definition of terms used in the course of the project
