@@ -4,6 +4,7 @@
 * [data creation](https://github.com/chigc/documentation/wiki/msDescDataCreation)
 * [presentation](https://github.com/chigc/documentation/wiki/msPresentation) (which manuscripts to show)
 ## data models
+* [superstructure and element IDs](https://github.com/chigc/documentation/wiki/superstructure)
 ## workflows and tools
 ## digital presentation
 There's a debate going on concerning the way we want to present our NavGraph. 
