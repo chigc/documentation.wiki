@@ -52,7 +52,7 @@ The framework was correctly assigned if it looks like this (if not, something we
 
 3. Change / add framework actions:
    - Go to `Author > Actions`.
-   - Set ID, name, and description (use sensible names for IDs, e.g., "tag_ELEMENT," "add_ELEMENT," "delete_ELEMENT," "insert_ELEMENT").
+   - Set ID, name, and description (use sensible names for IDs, e.g., "tag_ELEMENT", "add_ELEMENT", "delete_ELEMENT", "insert_ELEMENT").
    - Set an icon from the icons folder (use framework variable: `${framework}/icons/icon.png`).
    - _Optional:_ Restrict availability through `xpath condition` (= button/action only available if the cursor is placed in a position matching the xpath).
    - Select the action (e.g., `InsertFragmentOperation` to insert an empty element, such as adding a paragraph; `InsertOrReplaceFragmentOperation` to wrap text in an element, such as `<hi>`; `DeleteElementOperation` to delete an element).
