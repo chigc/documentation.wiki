@@ -1,5 +1,5 @@
-1. [Installing the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework/_edit#1-installing-the-oxygen-framework)
-1. [Quick Introduction to Customising the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework/_edit#2-quick-introduction-to-customising-the-oxygen-framework)
+1. [Installing the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1-installing-the-oxygen-framework)
+1. [Quick Introduction to Customising the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework#2-quick-introduction-to-customising-the-oxygen-framework)
 
 # 1. Installing the Oxygen Framework
 
