@@ -52,6 +52,10 @@
 
 * If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
 
+### Abbrevation of Country names
+
+* The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
+
 ## DataTable to MsDesc 
 
 - Download Table from Google Drive
