@@ -9,7 +9,7 @@ ____________
 
 * Prof. Dr. Patrick Sahle, History Department, University of Wuppertal 
 * Dr. Elisa Cugliana, History Department, University of Wuppertal 
-Dr. Agnese Machiarelli, History Department, University of Wuppertal
+* Dr. Agnese Machiarelli, History Department, University of Wuppertal
 ____________
 * Prof. Dr. Franz Fischer, Venice University Center for Digital and Public Humanities, University of Venice [Mercator Fellow]
 ____________
@@ -24,6 +24,7 @@ ____________
 * Lennart Rouxel, History Department, University of Wuppertal
 * Dr. Daniele Fusi, Venice University Center for Digital and Public Humanities, University of Venice
 * Tiziana Mancinelli
+* Lukas Alexander Schievelbusch, University of Wuppertal 
 
 ***
 
