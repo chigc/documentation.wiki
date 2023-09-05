@@ -6,6 +6,7 @@
 ## data models
 * [superstructure and element IDs](https://github.com/chigc/documentation/wiki/superstructure)
 ## workflows and tools
+* [chigc cadmus]
 ## digital presentation
 There's a debate going on concerning the way we want to present our NavGraph. 
 Possibilities are: 1) having the NavGraph simulating a roll, which is scrollbar and starts from the top; 2) showing the NavGraph as a whole, with the option of zooming in to see the details of the different nodes/diagrams/texts. 
