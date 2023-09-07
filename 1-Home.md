@@ -1,5 +1,6 @@
 # chigc documentation
 ## administrative and organisational stuff
+* [sever](https://github.com/chigc/documentation/wiki/Server)
 ## manuscript detection, description and presentation
 * [data creation](https://github.com/chigc/documentation/wiki/msDescDataCreation)
 * [presentation](https://github.com/chigc/documentation/wiki/msPresentation) (which manuscripts to show)
