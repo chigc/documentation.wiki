@@ -7,7 +7,7 @@
 ## Prerequisites
 - Oxygen XML Editor is installed.
 - Download the Folders 'Framework' and 'Compendium Framework TestData' sent to you via Mail 
-- _Optional, but recommended:_ GitHub repositories are added to an Oxygen **project**.
+- _Optional, but recommended:_ Create an Oxygen **project** in the Testdata Folder.
 
 ## Associate Framework 
 1. Open `Options > Preferences > Document Type Association > Locations` // 'Optionen > Einstellungen > Dokumententypen-Zuordnung > Orte'.
@@ -32,6 +32,12 @@ The framework was correctly assigned if it looks like this (if not, something we
 3. Click `OK`.
 
 ![Options > Preferences > Editor > Edit Modes](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework2.png)
+
+
+# 2. Github Workflow (Keep Data and Framework always up to date) 
+
+# COMING SOOON 
+
 
 # 3. Quick Introduction to Oxygen Framework Development
 
