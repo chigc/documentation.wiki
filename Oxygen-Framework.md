@@ -1,17 +1,17 @@
-1. [Installing the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1-installing-the-oxygen-framework)
-1. [Quick Introduction to Customising the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework#2-quick-introduction-to-customising-the-oxygen-framework)
+1. [Installing the Oxygen Framework (for Testing)](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1-installing-the-oxygen-framework) 
+2. [Integrate a Github Workflow]
+3. [Oxygen Framework Development](https://github.com/chigc/documentation/wiki/Oxygen-Framework#2-quick-introduction-to-customising-the-oxygen-framework)
 
-# 1. Installing the Oxygen Framework
-
+# 1. Installing the Oxygen Framework (for Testing)
 
 ## Prerequisites
 - Oxygen XML Editor is installed.
-- GitHub repositories (`/data` and `/software`) are **cloned** to a local folder (e.g., `documents/GitHub_chigc`).
+- Download the Folders 'Framework' and 'Compendium Framework TestData' from [GDrive](https://drive.google.com/drive/folders/1eUDg0JYddmWAZPnKy8DNNJLU1i1B2RR5)
 - _Optional, but recommended:_ GitHub repositories are added to an Oxygen **project**.
 
 ## Associate Framework 
-1. Open `Options > Preferences > Document Type Association > Locations`.
-2. Click `Add` and browse to the cloned GitHub folder `software/frameworks`.
+1. Open `Options > Preferences > Document Type Association > Locations` // 'Optionen > Einstellungen > Dokumententypen-Zuordnung > Orte'.
+2. Click `Add` // 'Hinzufügen' and browse to the downloaded Frameworks Folder `Framework`.
 3. Click `OK`.
 4. At the bottom of the page switch from `text mode` (XML code view) to `author mode` (framework view) to see the rendered file.
 
