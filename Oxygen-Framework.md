@@ -1,6 +1,6 @@
-1. [Installing the Oxygen Framework (for Testing)](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1-installing-the-oxygen-framework) 
+1. [Installing the Oxygen Framework (for Testing)](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1) 
 2. [Integrate a Github Workflow]
-3. [Quick Introduction to Oxygen Framework Development](https://github.com/chigc/documentation/wiki/Oxygen-Framework#2-quick-introduction-to-oxygen-framework-development)
+3. [Quick Introduction to Oxygen Framework Development](https://github.com/chigc/documentation/wiki/Oxygen-Framework#3)
 
 # 1. Installing the Oxygen Framework (for Testing)
 
