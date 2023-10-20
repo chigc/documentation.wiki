@@ -50,7 +50,6 @@ List of rules we defined for the drawing of our NavGraph:
 ** lines showing the order of the reign of the kings of Syria: black line
 ** thickness of lines: Linea christi as a thicker line
 ** color lines: red unless black in the two cases discussed above
-** non genealogical connections: double lines on the sides of the medallions
 
 * connecting stripes
 ** priests: yellow
