@@ -30,6 +30,7 @@ List of rules we defined for the drawing of our NavGraph:
 *** The arrangement of Aaron's children follows Harvard 216
 *** There is no center line between the two branches of the kings of syria
 *** Thamar is connected to Judas
+*** Antiochus Magnus is connected to Antiochus Epiphanes (cf. Harvard 216)
 *** Herodes Ascalonita is connected to his wives
 *** There is a connection between Herodes Antica and Herodias (cf. Harvard 216)
 
@@ -45,17 +46,28 @@ List of rules we defined for the drawing of our NavGraph:
 * connecting lines
 ** parent-child connections: line connecting bottom of node to top of next
 ** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
+** lines between kings of Israel and kings of Judah specifying the length of the co-rule: black line
+** lines showing the order of the reign of the kings of Syria: black line
 ** thickness of lines: Linea christi as a thicker line
 ** color lines: red unless black in the two cases discussed above
 ** non genealogical connections: double lines on the sides of the medallions
+
+* connecting stripes
+** priests: yellow
+** judges: yellow
+** prophets: green
+** kings, governors, emperors: blue
+** lifespan of christ: red
 
 
 * texts
 ** different icons and their sizes
 ** how to build incipits 
 ** incipit color black/red
+
 * structural labels
-** Red for texts, black for numbers (--> "contrarietates")
+** Labels for kings, emperors, governors, judges, priests, prophets, apostles, ages: red
 ** The following labels are not included as texts, but are represented visually through the type of connection: "uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", "sorores"
+
 * groups
 ** defined in superstructure
