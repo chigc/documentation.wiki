@@ -34,15 +34,22 @@ List of rules we defined for the drawing of our NavGraph:
 *** There is a connection between Herodes Antica and Herodias (cf. Harvard 216)
 
 * nodes
-** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
+** node size: 3 sizes of nodes: 
+*** biggest size for nodes starting ages (Adam and Eve, Noah, Abraham, David, Sedechias)
+*** intermediate size (double node where inner node is the same size as the small node) for nodes starting lines of kings (Jerobam, Bennadab, Phul, Merodach, Darius, Alexander, Julius Cesar), four christ nodes, hymeria, anna
+*** smallest size for all other nodes
+** node color: red except for the four Christ nodes, which are black
 ** node labels --> taken from superstructure
 ** color of node labels --> black for men, red for women
+
 * connecting lines
-** intersecting circles are interpreted as connections when they indicate parent-child or husband-spouse relations; not when they indicate sibling relations
-** when children nodes originate from couples: should the connecting parent-child lines originate from the intersection of the parent nodes? *To be discussed* should they be touching if they have a descendant together?
+** parent-child connections: line connecting bottom of node to top of next
+** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
+** thickness of lines: Linea christi as a thicker line
+** color lines: red unless black in the two cases discussed above
 ** non genealogical connections: double lines on the sides of the medallions
-** thickness of connections: Linea christi as a thicker line
-** different types of lines for different types of connections: *to be discussed* 
+
+
 * texts
 ** different icons and their sizes
 ** how to build incipits 
