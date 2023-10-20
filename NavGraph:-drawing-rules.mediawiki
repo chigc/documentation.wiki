@@ -11,13 +11,9 @@ List of rules we defined for the drawing of our NavGraph:
 *** which distance (in px)? It cannot be too little, because when a parent node has many descendants there needs to be space for the connections. This has to be discussed and decided calculating the necessary distance for the parent node with the highest number of children. 
 ** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases, which are adjusted according to historical reasons:
 *** Thamar is connected to Judas
-*** Naason is on the same horizontal level as Aaron and Moses 
-*** Aaron, Moses, Maria and chore are shifted down 
+*** Naason is on the same horizontal level as Aaron and Moses (cf. Auxerre 145) 
 *** Efrom, Aram, Amminadab are above Aaron, Moses and Maria 
 *** Salmon is on the same horizontal level as Josue (cf. Auxerre 145)
-*** Boaz is on the same horizontal line as Hely, Hely, Ruth and Orphan
-*** Saul is on the same horizontal level as Samuel and Obeth
-*** Aamasa, Joab, Azahel and Abysai are on the same horizontal level as David's children
 *** Phul is on the same horizontal level as Manaen
 *** Teglafasar is on horizontal level as Obdidas and Faceia
 *** Johannes and Jhesus are on same horizontal level as Hester and Assuerus
