@@ -9,23 +9,30 @@ List of rules we defined for the drawing of our NavGraph:
 * positioning of elements
 ** vertically: if possible, keep same distance for parent child relation (unless the horizontal correspondences require otherwise)
 *** which distance (in px)? It cannot be too little, because when a parent node has many descendants there needs to be space for the connections. This has to be discussed and decided calculating the necessary distance for the parent node with the highest number of children. 
+*** Herodias is vertically aligned with Antipater (directly above)
+*** The 2 branches of the kings of Syria are aligned equidistantly from the main branch (cf. Harvard 216)
+*** The prophets are arranged according to the Cleveland roll
+
 ** horizontally: follow the correspondences given in Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases, which are adjusted according to historical reasons:
-*** Thamar is connected to Judas
 *** Naason is on the same horizontal level as Aaron and Moses (cf. Auxerre 145) 
 *** Efrom, Aram, Amminadab are above Aaron, Moses and Maria 
 *** Salmon is on the same horizontal level as Josue (cf. Auxerre 145)
-*** The prophets are arranged according to the Cleveland roll
 *** Phul is on the same horizontal level as Manaen
 *** Johannes and Jhesus are on same horizontal level as Hester and Assuerus
 *** Jadus and Manasses are on same level as Alexander
 *** Eliud is on same horizontal level as Antiochus Magnus and Ptolomeus
-*** The 2 branches of the kings of Syria are aligned equidistantly from the main branch (cf. Harvard 216)
 *** The Este box is shifted up so that Mathan corresponds to Antiochus, Pomepus and Scaurus fall between Mathan and Jacob and Julius Cesar corresponds with Joseph
 *** Heli and Jacob are on same horizontal level as Johannes Hyrcannus
 *** Julius Cesar and Cassius are on same horizontal level as Joseph and Alexander Rex
 *** Pontius Pilatus is on same horizontal level with Christus Passus and Christus Resurgens
+
+** connections follow Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases
+*** The arrangement of Aaron's children follows Harvard 216
+*** There is no center line between the two branches of the kings of syria
+*** Thamar is connected to Judas
+*** Herodes Ascalonita is connected to his wives
 *** There is a connection between Herodes Antica and Herodias (cf. Harvard 216)
-*** Herodias is vertically aligned with Antipater (directly above)
+
 * nodes
 ** node size: 3 sizes of nodes: biggest size for nodes starting ages, intermediate size for nodes starting lines and smallest size for all other nodes
 ** node labels --> taken from superstructure
