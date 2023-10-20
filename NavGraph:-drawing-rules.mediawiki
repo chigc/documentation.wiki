@@ -70,3 +70,10 @@ List of rules we defined for the drawing of our NavGraph:
 
 * groups
 ** defined in superstructure
+
+* diagram renderings
+** modelled on which archetype? (i.e., Klosterneuburg for Encampments, Tribes, Jerusalem...what about the Arks?)
+** level of abstraction
+** color
+** relative size
+** labels and texts
