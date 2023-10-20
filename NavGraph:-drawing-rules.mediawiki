@@ -65,7 +65,7 @@ List of rules we defined for the drawing of our NavGraph:
 ** incipit color black/red
 
 * structural labels
-** Labels for kings, emperors, governors, judges, priests, prophets, apostles, ages: red
+** Labels for lines of kings, emperors, governors, judges, priests, prophets, apostles, ages: red
 ** The following labels are not included as texts, but are represented visually through the type of connection: "uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", "sorores"
 
 * groups
