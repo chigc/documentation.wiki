@@ -47,8 +47,9 @@ List of rules we defined for the drawing of our NavGraph:
 ** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
 ** lines between kings of Israel and kings of Judah specifying the length of the co-rule: black line
 ** lines showing the order of the reign of the kings of Syria: black line
+** line between Anna and Hysmeria (sisters): black line
 ** thickness of lines: Linea christi as a thicker line
-** color lines: red unless black in the two cases discussed above
+** color of lines: red unless black in the 3 cases discussed above
 
 * connecting stripes
 ** priests: yellow
