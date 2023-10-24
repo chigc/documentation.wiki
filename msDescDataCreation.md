@@ -69,7 +69,6 @@
 - First Transformation to TEI with TEIGarage
 - Table to MsDesc Transformation with XSLT 
 
- 
 # MsDesc
 
 - Different levels of data collection 
