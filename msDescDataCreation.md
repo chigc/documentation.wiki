@@ -72,6 +72,6 @@
  
 # MsDesc
 
-#### Attention:
-
-*  Condition and msItem Elements have now @type and are therefore not valide with tei_all.rng but -of course- valid with the chigc_odd/rng
+- Different levels of data collection 
+- Erfassungstabelle --> "basis metadata collection"
+- Erfassungstabelle + Info from Form -->  "rich metadata collection"
