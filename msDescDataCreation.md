@@ -56,6 +56,12 @@
 
 * The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
 
+### PIDs of Manuscripts
+
+....
+....
+....
+
 ## DataTable to MsDesc 
 
 - Download Table from Google Drive
