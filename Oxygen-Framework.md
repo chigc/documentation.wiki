@@ -9,7 +9,8 @@
 - Github Desktop
 
 ## Step 1: Get the Framework data 
-- Clone the Software Repository on your Machine. 
+- Open Github Deskop
+- Clone the Software Repository (in a directory easy to find ;)) 
 
 ## Step 2: Associate the Framework 
 1. Open the Oxygen Editor
