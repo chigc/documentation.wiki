@@ -22,22 +22,18 @@
 ![Options > Preferences > Document Type Association > Locations](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework1.png)
 
 
-5. Additional but recommended: Author Mode View as first view
-    -  Open `Options > Preferences > Editor > Edit Modes` // 'Optionen > Einstellungen > Bearbeitungsmodus.
+## Step 2.5 (Optional but Recommended) - Author Mode View as 'First View'
+    - Open `Options > Preferences > Editor > Edit Modes` // 'Optionen > Einstellungen > Bearbeitungsmodus.
     - Set `XML Editor > Edit` to "Author" (instead of "Text").
     - Click `OK`.
 
 ![Options > Preferences > Editor > Edit Modes](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework2.png)
 
-## Test
-Open any Manuscript TEI.
-
-The framework was correctly assigned if it looks like this (if not, something went wrong):
+## Step 3: Test if everything went to plan 
+- Open any Manuscript TEI.
+- The framework was correctly assigned if it looks like this (if not, something went wrong):
 
 ![XML file rendered correctly](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework3.png)
-
-
-
 
 
 
