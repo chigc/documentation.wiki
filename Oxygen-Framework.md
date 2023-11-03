@@ -1,45 +1,46 @@
-1. [Installing the Oxygen Framework (for Testing)](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1-installing-the-oxygen-framework-for-testing) 
-2. [Integrate a Github Workflow]
-3. [Quick Introduction to Oxygen Framework Development](https://github.com/chigc/documentation/wiki/Oxygen-Framework#3-quick-introduction-to-oxygen-framework-development)
+1. [Installing the Oxygen Framework](https://github.com/chigc/documentation/wiki/Oxygen-Framework#1-installing-the-oxygen-framework-for-testing) 
 
-# 1. Installing the Oxygen Framework (for Testing)
+2. [Quick Introduction to Oxygen Framework Development](https://github.com/chigc/documentation/wiki/Oxygen-Framework#3-quick-introduction-to-oxygen-framework-development)
+
+# 1. Installing the Oxygen Framework 
 
 ## Prerequisites
 - Oxygen XML Editor is installed.
-- Download the Folders 'Framework' and 'Compendium Framework TestData' sent to you via Mail 
-- _Optional, but recommended:_ Create an Oxygen **project** in the Testdata Folder.
+- Github Desktop
 
-## Associate Framework 
-1. Open `Options > Preferences > Document Type Association > Locations` // 'Optionen > Einstellungen > Dokumententypen-Zuordnung > Orte'.
-2. Click `Add` // 'Hinzufügen' and browse to the downloaded Frameworks Folder `frameworks`.
+## Step 1: Get the Framework data 
+- Clone the Software Repository on your Machine. 
+
+## Step 2: Associate the Framework 
+1. Open the Oxygen Editor
+2. Navigate to `Options > Preferences > Document Type Association > Locations` // 'Optionen > Einstellungen > Dokumententypen-Zuordnung > Orte'.
+2. Click `Add` // 'Hinzufügen', browse to the cloned repository folder and navigate to the Folder `frameworks`.
 3. Click `OK`.
 4. At the bottom of the page switch from `text mode` (XML code view) to `author mode` (framework view) to see the rendered file.
 
 ![Options > Preferences > Document Type Association > Locations](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework1.png)
 
 
+5. Additional but recommended: Author Mode View as first view
+    -  Open `Options > Preferences > Editor > Edit Modes` // 'Optionen > Einstellungen > Bearbeitungsmodus.
+    - Set `XML Editor > Edit` to "Author" (instead of "Text").
+    - Click `OK`.
+
+![Options > Preferences > Editor > Edit Modes](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework2.png)
+
 ## Test
-Open any XML file from `Compendium Framework Testdata`.
+Open any Manuscript TEI.
 
 The framework was correctly assigned if it looks like this (if not, something went wrong):
 
 ![XML file rendered correctly](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework3.png)
 
 
-## Always Open XML Files in Author Mode (_Optional_)
-1. Open `Options > Preferences > Editor > Edit Modes` // 'Optionen > Einstellungen > Bearbeitungsmodus.
-2. Set `XML Editor > Edit` to "Author" (instead of "Text").
-3. Click `OK`.
-
-![Options > Preferences > Editor > Edit Modes](https://github.com/chigc/documentation/blob/d2a47576559051e1353d2702ba4f31fda66e577e/images/framework2.png)
 
 
-# 2. Github Workflow (Keep Data and Framework always up to date) 
-
-# COMING SOOON 
 
 
-# 3. Quick Introduction to Oxygen Framework Development
+# 2. Quick Introduction to Oxygen Framework Development
 
 ## Files and Folders
 - `software/frameworks/framework/layout.css` (to render the XML file)
