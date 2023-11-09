@@ -7,38 +7,42 @@
 
 ### Date information in the Erfassungtabelle 
 
-1. The date that appears in field "'''Date (literature)'''" comes from the following sources
+#### **Date (literature) Field**
+
+The date that appears in this field comes from the following sources
 * A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany). The date is copy and pasted exactly as it appears on the web page. If there are multiple dates for different parts of the manuscript, ''only'' the date for the folios containing the compendium is taken. If there are multiple unspecified dates then all dates are recorded.
 * If there is no online catalogue, the date comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also copied exactly as it appears in the catalogue entry.
 * If there is no readily available catalogue entry the date comes from other literature. The author of the source is indicated in square brackets [ ], for example: XIII century first third [Moore]. The full title of the source appears in the notes.
 * Piggin is the last resort if there is no other source. The date is copy and pasted from the table on this website: https://www.piggin.net/stemmahist/petercatalog.htm from the column "Notes", followed in our table by [Piggin]
 
-2. In the field "'''Index Date'''" we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are
+#### **Index Date Field** 
 
+In this field we give regularised/normalised values in the form [yyyy] or [yyyy-yyyy]. The rules of transformation are
+
+
+_1. Quarters_
 * First quarter of the 13th century; 1. Viertel 13. Jahrhundert; 13. Jh.¹ = 1200-1224
-
 * Second quarter of the 13th century; 2. Viertel 13. Jahrhundert; 13. Jh.² = 1225-1249
-
 * Third quarter of the 13th century; 3. Viertel 13. Jahrhundert; 13. Jh.³ = 1250-1274
-
 * Fourth quarter of the 13th century; 4. Viertel 13. Jahrhundert; 13. Jh.⁴ = 1275-1299
 
+_2. Halfs _
 * First half of the thirteenth century; 1. Hälfte 13. Jahrhundert = 1200-1249
-
 * Second half of the 13th century; 2. Hälfte 13. Jahrhundert = 1250-1299
 
+_3. Thirds_
 * First third of the 13th century; 1. Drittel 13. Jh. = 1200-1233
-
 * Second third of the 13th century; 2. Drittel 13. Jh. = 1234-1266
-
 * Last third of the 13th century; 3. Drittel 13. Jh. = 1267-1299
 
+_4. Beginning / End _
 * Beginning of the 13th century; Anfang 13. Jahrhundert; début XIIIe; s. xiii in. = 1200-1224
-
 * End of the thirteenth century; Ende 13. Jahrhundert; fin XIIIe; s. xiii ex. = 1275-1299
 
+_5. Middle_
 * Middle of the thirteenth century; Mitte 13. Jahrhundert = 1225-1274
 
+_6. Approximate Dates_
 * um 1300 = 1290-1309
 * c. 1300 = 1290-1309
 * ca. 1300 = 1290-1309
@@ -58,9 +62,37 @@
 
 ### PIDs of Manuscripts
 
-....
-....
-....
+The PIDs of the manuscripts consist of two parts: 
+
+[place][institution]-[signature of manuscript in this location]
+
+#### Rules: 
+
+The rules for the creation are as follows:
+
+* [place] = first letter of placename, e.g. Graz --> g
+* [institution] = two letters of institution, e.g. Universitätsbibliothek --> ub
+* [signature]: 
+ > *  ommit "ms", "cod" and the like;
+ > * normalize all special characters to hyphen
+ > * keep collection if necessary (number of letters as seems appropriate); 
+ > * keep "fol" as fol and 2° as 2; 
+ > * -nd for manuscripts with no signature
+ > *  multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
+
+
+* 3 letter abbrevation of [place][instituion] already taken? Workarounds can be as follows: 
+> * three letter for city and none for library --> Alencon bibliotheque municipal & Auxerre bibliotheque municipal = ale & aux
+> * other letters for [institution] --> Melk Benediktinerstift = mbs *BUT* München Bayerische Staatsbibliothek = mbb 
+> * use three letters for [institution] and none for place --> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw
+> * etc. 
+
+
+A list of all already used [place][institution] abbrevations can be found [here.](http://gams-staging.uni-graz.at/o:chigc.listarchives)
+
+#### Why does the uniqueness of the [place][institution] part matter? 
+
+In order to visualise the amount of Manuscripts at specific locations on a map, the location part of the PID has to be unique
 
 ## DataTable to MsDesc 
 
