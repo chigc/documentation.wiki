@@ -117,6 +117,9 @@ The initial data collection was carried out using a Google Spreadsheet. The foll
 
 ### **Step 4** Manual Control of Data 
 
+* check on correct transformation of dates (esp. when manuscript has multiple dates)
+* check on correct transformation of Version / Extension 
+
 
 # MsDesc
 
