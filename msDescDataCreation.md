@@ -26,7 +26,7 @@ _1. Quarters_
 * Third quarter of the 13th century; 3. Viertel 13. Jahrhundert; 13. Jh.³ = 1250-1274
 * Fourth quarter of the 13th century; 4. Viertel 13. Jahrhundert; 13. Jh.⁴ = 1275-1299
 
-_2. Halfs _
+_2. Halfs_
 * First half of the thirteenth century; 1. Hälfte 13. Jahrhundert = 1200-1249
 * Second half of the 13th century; 2. Hälfte 13. Jahrhundert = 1250-1299
 
@@ -35,7 +35,7 @@ _3. Thirds_
 * Second third of the 13th century; 2. Drittel 13. Jh. = 1234-1266
 * Last third of the 13th century; 3. Drittel 13. Jh. = 1267-1299
 
-_4. Beginning / End _
+_4. Beginning / End_
 * Beginning of the 13th century; Anfang 13. Jahrhundert; début XIIIe; s. xiii in. = 1200-1224
 * End of the thirteenth century; Ende 13. Jahrhundert; fin XIIIe; s. xiii ex. = 1275-1299
 
@@ -96,10 +96,27 @@ In order to visualise the amount of Manuscripts at specific locations on a map, 
 
 ## DataTable to MsDesc 
 
-- Download Table from Google Drive
-- Clean Table from unnecessary rows and sheets (e.g. legend of color-coding)
-- First Transformation to TEI with TEIGarage
-- Table to MsDesc Transformation with XSLT 
+The initial data collection was carried out using a Google Spreadsheet. The following transformation workflow was created to convert the data semi-automatically into XML/TEI, which serves as the source data for the edition.
+
+### **Step 1** Download of Spreadsheet:
+
+* Download of Table from Google Drive
+* Delete Unnecessary rows (not! columns) and sheets, e.g. header-row, legend of color-coding, etc.)
+
+### **Step 2** Spreadsheet to TEI-Table
+
+* Conversion of the Spreadheet table to a TEI-Table with [TEIGarage](https://teigarage.tei-c.org). 
+
+### **Step 3** XSL Transformation:
+
+* Transformation of TEI-Table to TEI-Files with chigc.xsl
+
+> * all information of Spreadsheet represented in the TEIHeader
+> * One TEI-File per row ( = One TEI-File per manuscript)
+
+
+### **Step 4** Manual Control of Data 
+
 
 # MsDesc
 
