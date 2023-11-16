@@ -167,7 +167,7 @@ The initial data collection was carried out using a Google Spreadsheet. The foll
 
 **!! Commit and Push your changes regularly, at least at the end of the workday!!!**
 
-## 2) Adding new Manuscripts
+### 2) Adding new Manuscripts
 
 * Send us (Team Graz) an e-mail with the following information on the manuscript: <br/>
 
@@ -177,6 +177,6 @@ The initial data collection was carried out using a Google Spreadsheet. The foll
 
 * Team Graz will create the initial TEI for you on GH and inform you, that the file is fetchable and ready to be worked on. 
 
-## 3) Introduce new team members to work on manuscripts 
+### 3) Introduce new team members to work on manuscripts 
 
 * They need to send us their GitHub credentials in order to give them the necessary permissions. 
