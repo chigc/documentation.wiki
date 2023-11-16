@@ -5,7 +5,7 @@
 
 # Data Table (google spreadsheet)
 
-### Date information in the Erfassungtabelle 
+### Date information in the Erfassungtabelle - Rules and patterns
 
 #### **Date (literature) Field**
 
@@ -126,3 +126,57 @@ The initial data collection was carried out using a Google Spreadsheet. The foll
 - Different levels of data collection 
 - Erfassungstabelle --> "basis metadata collection"
 - Erfassungstabelle + Info from Form -->  "rich metadata collection"
+
+# MsDesc Github Workflow
+
+## Prerequisites: 
+
+* Github Account & writing rights to the data repository
+* OxyGen Editor
+* Github Desktop (Introduction to Github Desktop can be found [here](https://github.com/krottmas/tutorials/blob/main/GitHub%20Cheatsheet.pdf))
+
+
+### 0) Set Up 
+
+* Clone software and data repository from Github.
+* Associate the framework in the Oxygen Editor (see [Wiki,](https://github.com/chigc/documentation/wiki/Oxygen-Framework) on how to do this)
+* Configure OxyGen Editor:
+> Create Oxygen Project vor easier access to the files (see [here](https://docs.google.com/presentation/d/1oZgkcl1cisl7kcD_OR3t9J63gcV3sFh4_bMBYxm5NlM/edit#slide=id.g29a6fccc4af_0_0)) <br/>
+> Set "Author" as default view (see [here](https://docs.google.com/presentation/d/1oZgkcl1cisl7kcD_OR3t9J63gcV3sFh4_bMBYxm5NlM/edit#slide=id.g29a70a46751_0_15))
+
+###  1) Working on already "registered" Manuscript
+
+* Decide, who is working on which manuscript to minimize the risk of merge conflicts
+<br/>
+
+* Open Github Desktop
+* Fetch (and Pull) Software Repository, to keep it up to date
+* Fetch (and Pull) Data Repository, to have access to the newest changes
+<br/>
+
+* Open OxyGen Editor and select the manuscript in the project view
+* Fill the data into the Form (Framework)
+* Change the “Status” on the bottom of the Page, if a phase is done 
+> Data Recording of a new Manuscript (DONE) <br/>
+> Review of Content (DONE) <br/>
+> Publicationready <br/>
+<br/>
+
+* Open Github Desktop
+* Commit and Push your changes to the Repository on Github
+
+**!! Commit and Push your changes regularly, at least at the end of the workday!!!**
+
+## 2) Adding new Manuscripts
+
+* Send us (Team Graz) an e-mail with the following information on the manuscript: <br/>
+
+- City <br/>
+- Name of Institution, Library or Archive <br/>
+- Signature <br/>
+
+* Team Graz will create the initial TEI for you on GH and inform you, that the file is fetchable and ready to be worked on. 
+
+## 3) Introduce new team members to work on manuscripts 
+
+* They need to send us their GitHub credentials in order to give them the necessary permissions. 
