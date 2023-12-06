@@ -180,3 +180,20 @@ The initial data collection was carried out using a Google Spreadsheet. The foll
 ### 3) Introduce new team members to work on manuscripts 
 
 * They need to send us their GitHub credentials in order to give them the necessary permissions. 
+
+## Adding data via the Framework: 
+
+### Rules:
+* Add ID's everywhere - even if the item is not in the manuscript and you chose 'no' in the dropdown;
+* Not every field has it's own note field, sometimes only a notefield for the whole section is provided - if you want to take notes to a specific item
+in those sections, not them down as follows --> {ItemName1}: observation; {ItemName2}: observation; 
+e.g. 
+
+`Color Coding: somethingsomething; Letter Coding: somethingsomething`
+
+
+### ID special cases: 
+
+Some ID's might not be so easy to find, because the name in the ID is written differently. Below is a list of those special cases: 
+
+* Zedekiah : #p-sedechia
