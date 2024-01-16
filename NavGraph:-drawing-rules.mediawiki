@@ -42,7 +42,7 @@ List of rules we defined for the drawing of our NavGraph:
 ** node labels --> taken from superstructure
 ** color of node labels --> black for men, red for women
 
-* connecting lines
+* connecting (center) lines
 ** parent-child connections: line connecting bottom of node to top of next
 ** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
 ** lines showing the order of the reign of the kings of Syria: black line
@@ -52,7 +52,7 @@ List of rules we defined for the drawing of our NavGraph:
 ** color of lines: all red
 
 
-* connecting stripes
+* connecting (outer) lines
 ** priests: yellow
 ** judges: yellow
 ** kings, governors, emperors: blue
@@ -60,20 +60,24 @@ List of rules we defined for the drawing of our NavGraph:
 
 
 * texts
-** different icons and their sizes
-** how to build incipits 
-** incipit color black/red
+** 2 sizes: 
+*** smaller size for texts describing a single biblical character
+***larger size for "narrative" texts
+** ?? how to build incipits 
+** ?? incipit color black/red
+** ?? placement of text blocks around graph elements
 
 * structural labels
 ** Labels for lines of kings, emperors, governors, judges, priests, prophets, apostles, ages: red
 ** The following labels are not included as texts, but are represented visually through the type of connection: "uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", "sorores"
 
-* groups
-** defined in superstructure
 
 * diagram renderings
-** modelled on which archetype? (i.e., Klosterneuburg for Encampments, Tribes, Jerusalem...what about the Arks?)
-** level of abstraction
-** color
-** relative size
-** labels and texts
+** Encampments, Tribes, Jerusalem modelled on Klosterneuburg
+** 3 Arks based on Dublin 117 (cf. also Heidelberg Sal IX 40)
+** color: same red as graph except for colored elements in tribes diagram
+** relative size: reflects their size in the manuscripts (i.e., one node in the Tribes diagram = same size of node in the graph)
+** labels and texts: included, similar to labels in nodes
+
+* groups
+** defined in superstructure
