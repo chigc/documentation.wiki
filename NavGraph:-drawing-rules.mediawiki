@@ -26,7 +26,7 @@ List of rules we defined for the drawing of our NavGraph:
 *** Pontius Pilatus is on same horizontal level with Christus Passus and Christus Resurgens
 
 ** connections follow Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696, except for the following cases
-*** The arrangement of Aaron's children follows Harvard 216
+*** The arrangement of Aaron's children follows Harvard Typ 216
 *** There is no center line between the two branches of the kings of syria
 *** Thamar is connected to Judas
 *** Antiochus Magnus is connected to Antiochus Epiphanes (cf. Harvard 216)
@@ -36,28 +36,27 @@ List of rules we defined for the drawing of our NavGraph:
 * nodes
 ** node size: 3 sizes of nodes: 
 *** biggest size for nodes starting ages (Adam and Eve, Noah, Abraham, David, Sedechias)
-*** intermediate size (double node where inner node is the same size as the small node) for nodes starting lines of kings (Jerobam, Bennadab, Phul, Merodach, Darius, Alexander, Julius Cesar), four christ nodes, hymeria, anna
+*** intermediate size (double node where inner node is the same size as the small node) for nodes starting lines of kings (Jerobam, Bennadab, Phul, Merodach, Darius, Alexander, Julius Cesar), four christ nodes, hysmeria, anna
 *** smallest size for all other nodes
-** node color: red except for the four Christ nodes, which are black
+** node color: red
 ** node labels --> taken from superstructure
 ** color of node labels --> black for men, red for women
 
 * connecting lines
 ** parent-child connections: line connecting bottom of node to top of next
 ** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
-** lines between kings of Israel and kings of Judah specifying the length of the co-rule: black line
 ** lines showing the order of the reign of the kings of Syria: black line
 ** lines of Este square: black lines
 ** line between Anna and Hysmeria (sisters): black line
-** thickness of lines: Linea christi as a thicker line
-** color of lines: red unless black in the 4 cases discussed above
+** thickness of lines: Linea christi as a thicker line (between the three Christ nodes resumes thin red line)
+** color of lines: all red
+
 
 * connecting stripes
 ** priests: yellow
 ** judges: yellow
-** prophets: green
 ** kings, governors, emperors: blue
-** lifespan of christ: red
+
 
 
 * texts
