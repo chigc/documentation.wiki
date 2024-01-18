@@ -5,6 +5,7 @@
 * Dr. Eleanor Goerss,  Institute of Art History, University of Tübingen
 * Maria Streicher, M.A.,  Institute of Art History, University of Tübingen
 * Dr. Laura Cleaver, School of Advanced Study, University of London [Mercator Fellow]
+* Katharina B.
 ____________
 
 * Prof. Dr. Patrick Sahle, History Department, University of Wuppertal 
@@ -31,7 +32,7 @@ ____________
 ### Student assistants
 
 * Melina Behnke, Institute of Art History, University of Tübingen
-* 
+* Annabelle B., Institute of Art History, University of Tübingen
 * 
 
 ***
