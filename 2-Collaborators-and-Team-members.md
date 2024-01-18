@@ -11,11 +11,15 @@ ____________
 * Prof. Dr. Patrick Sahle, History Department, University of Wuppertal 
 * Dr. Elisa Cugliana, History Department, University of Wuppertal 
 * Dr. Agnese Machiarelli, History Department, University of Wuppertal
+* Andreas Mertgens
+
 ____________
 * Prof. Dr. Franz Fischer, Venice University Center for Digital and Public Humanities, University of Venice [Mercator Fellow]
 ____________
 * Dr. Roman Bleier, Institute Centre for Information Modelling, University of Graz 
+* Jakob, Sonnberger, Institute Centre for Information Modelling, University of Graz 
 * Sina Krottmaier, MA, Institute Centre for Information Modelling, University of Graz
+
 
 ***
 
@@ -32,7 +36,7 @@ ____________
 ### Student assistants
 
 * Melina Behnke, Institute of Art History, University of Tübingen
-* Annabelle B., Institute of Art History, University of Tübingen
+* Annabelle Berghof, Institute of Art History, University of Tübingen
 * 
 
 ***
