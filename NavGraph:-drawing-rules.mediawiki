@@ -1,8 +1,10 @@
 General aims and goals
 * basic structure of an idealized version, close to Peter
 * "canonic" version
-* entry point for the whole edition
+* entry point for the whole edition (2nd, 3rd layer)
 * simulate a roll rather than a codex
+* the navGraph follows mostly Klosterneuburg (for horizontal alignments of the nodes and the connections between most modes) with some features of the Harvard/Cleveland rolls (most notably, the positioning of the prophets); these are representatives of Version 1 (see https://docs.google.com/document/d/1EYDvNLSeDNufmWcFu6R22rBXafHjR8MiSDSPER2Fzfo )
+* in principle we should be able to tell that the structural variance is low anyway, when it comes to the basic graph and the group of manuscripts it is based upon. But then, we should be at least somewhat sure about this ...
 
 List of rules we defined for the drawing of our NavGraph:
 
