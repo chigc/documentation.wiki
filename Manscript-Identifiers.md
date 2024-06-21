@@ -1,4 +1,7 @@
 
+Identifiers (internal signature and internal short sigla) were created in the Erfassungstabelle and incorporated into the TEI backbone files for each manuscript. Once created, identifiers shall never be changed again (that's the nature of identifiers) 
+
+
 # Internal signature
 - what were our rules?
 
