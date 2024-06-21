@@ -8,7 +8,7 @@ Identifiers (internal signature and internal short sigla) were created in the Er
 2. where there is repetition the next available letter from the library is taken
 * example: Weimar Herzogin Anna Amalia Bibliothek = wha, Wolfenbüttel Herzog August Bibliothek = whb
 3. these three letters are followed by the numbers from the manuscript signature, separated by hyphens
-*example Paris, Bibliothèque nationale de France, Lat. 297 = pbr-lat-297
+* example Paris, Bibliothèque nationale de France, Lat. 297 = pbr-lat-297
 
 
 # Short sigla
