@@ -14,6 +14,7 @@ The date that appears in this field comes from the following sources
 * If there is no online catalogue, the date comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also copied exactly as it appears in the catalogue entry.
 * If there is no readily available catalogue entry the date comes from other literature. The author of the source is indicated in square brackets [ ], for example: XIII century first third [Moore]. The full title of the source appears in the notes.
 * Piggin is the last resort if there is no other source. The date is copy and pasted from the table on this website: https://www.piggin.net/stemmahist/petercatalog.htm from the column "Notes", followed in our table by [Piggin]
+* If the information in the literature is clearly wrong or very vague (e.g., 12th or 13th century) than we may give a date based on our own assessment, indicated in brackets with our initials [EG]
 
 #### **Index Date Field** 
 
@@ -56,7 +57,15 @@ _6. Approximate Dates_
 
 * If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
 
-### Abbrevation of Country names
+### Place of origin information 
+
+The place of origin comes from the following sources
+* A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany).
+* If there is no online catalogue, the place of origin comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also copied exactly as it appears in the catalogue entry.
+* If there is no readily available catalogue entry the place of origin comes from other literature.
+* If there is no literature, or if the place of origin is clearly wrong, we may give a place of origin based on our own assessment
+
+### Abbrevation of Country names (Country of current location)
 
 * The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
 
