@@ -49,14 +49,6 @@ _6. Approximate Dates_
 * ca. 1300 = 1290-1309
 * um 1350 = 1340-1359
 
-### Language Abbreviations 
-
-* ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) is used for language abbreviations. 
-
-* If ISO 639-1 has no language-code for a language, the abbr. - as long at it is not already taken for another language - consists of the first two letters of the language (e.g. al. for alemannic). 
-
-* If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
-
 ### Place of origin information 
 
 The place of origin comes from the following sources
@@ -64,6 +56,28 @@ The place of origin comes from the following sources
 * If there is no online catalogue, the place of origin comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also copied exactly as it appears in the catalogue entry.
 * If there is no readily available catalogue entry the place of origin comes from other literature.
 * If there is no literature, or if the place of origin is clearly wrong, we may give a place of origin based on our own assessment
+
+#### **Index Place of Origin** 
+
+The normalised place of origin gives city, region, and country information. If only a city is given, the normalised entry also gives country. If only a region is given, the normalised entry also gives country. Names are given in English according to present-day regions
+
+Tegernsee --> Tegernsee, Germany
+Bayern --> Bavaria, Germany
+Westdeutschland --> Western Germany
+Nordfrankreich --> Northern France
+Böhmen --> Czech Republic
+
+
+
+
+
+### Language Abbreviations 
+
+* ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) is used for language abbreviations. 
+
+* If ISO 639-1 has no language-code for a language, the abbr. - as long at it is not already taken for another language - consists of the first two letters of the language (e.g. al. for alemannic). 
+
+* If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
 
 ### Abbrevation of Country names (Country of current location)
 
