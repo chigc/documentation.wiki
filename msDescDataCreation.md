@@ -63,7 +63,6 @@ The normalised place of origin gives city, region, and country information
 * If only a city is given, the normalised entry also gives country
 * If only a region is given, the normalised entry also gives country
 * Names are given in English according to present-day regions
-Examples
 * Tegernsee --> Tegernsee, Germany
 * Bayern --> Bavaria, Germany
 * Westdeutschland --> Western Germany
