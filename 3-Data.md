@@ -18,3 +18,6 @@ Lists
 - Cadmus Selection Edition (Manuscripts)
 - Cadmus Workflow [Roman]
 - Link to Cadmus 
+
+## MS Grouping
+_Short Teaser, why it is necessary - Link to Grouping Page on GAMS_
