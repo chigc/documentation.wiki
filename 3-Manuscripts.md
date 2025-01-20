@@ -33,10 +33,5 @@ _- Cadmus Selection Edition (Manuscripts)_
 _- Cadmus Workflow [Roman]_
 _- Link to Cadmus _
 
-# MS Grouping [Eleanor, Sina]
-_Short Teaser, why it is necessary - Link to Grouping Page on GAMS_
 
-# Data Table [Jakob]
-
-# Manuscript Gallery [Jakob]
 
