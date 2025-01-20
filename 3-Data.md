@@ -1,23 +1,38 @@
 # Data Acquisition 
+
+_Teaser about the Data acquisition and the various levels of completeness - Only Metadata, Metadata + Images, Metadata + Text + Images_
+
+
+## General about the Data Acquisition / Data
+* Various Levels of acquisition - Decisions on why (textual interesting manuscripts might differ from visual interesting etc.)
+* What we have as list: 
+- Metadata
+- various indices
+- Images
+- text
+
+
 ## Metadata
 * from Spreadsheet to TEI -  [Sina]
 1. Brief Description of Worlflow [Link to framework etc.]
 2. Needed Tech Stack 
 
 *  Patterns for important data - dates, languages, PIDS, Sigla [Sina, Eleanor]
-* Link to ODD
+* Link to ODD 
 
 Lists 
-1. Persons [Jakob]
-2. Archives [Jakob]
-3. Co-Transmissions [Sina, Eleanor]
-4. Diagrams [Eleanor]
+_Teaser and short descriptrions of the various Lists with links to GAMS_
+* Persons [Jakob]
+* Archives [Jakob]
+* Co-Transmissions [Sina, Eleanor]
+* Diagrams [Eleanor]
 
 ## Image Data 
-- Short Introduction on Cadmus
-- Cadmus Selection Edition (Manuscripts)
-- Cadmus Workflow [Roman]
-- Link to Cadmus 
+_- Short Introduction on Cadmus_
+_- Cadmus Selection Edition (Manuscripts)_
+_- Cadmus Workflow [Roman]_
+_- Link to Cadmus _
 
-## MS Grouping
+## MS Grouping [Eleanor, Sina]
 _Short Teaser, why it is necessary - Link to Grouping Page on GAMS_
+
