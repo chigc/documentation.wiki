@@ -10,7 +10,7 @@ Here are the considerations, notes and rules for the single tables:
 
 (some discussions may have taken place in the respective githib issues: please transfer the results from there as well but keep in mind that the issues surely are not complete)
 
-## nodes
+## Nodes
 
 tbd Agnese/Franz
 
