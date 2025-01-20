@@ -1,4 +1,4 @@
-# Visual Edition
+# Visual Part 
 _Teaser text about the General Idea_
 
 ## Navgraph [Andreas]
@@ -6,3 +6,8 @@ _Teaser text about the General Idea_
 ## Second Layer [Andreas, Sina]
 
 ## Third Layer [Jakob]
+
+# Textual Part
+
+## Critical Text [Agnese, Roman]
+## Translation 
