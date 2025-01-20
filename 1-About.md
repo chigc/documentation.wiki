@@ -1,3 +1,15 @@
+# Short description of Project [Eleanor??]
+
+# General Description of Research Platform and Edition (Goals and Functionalities) [Jakob, Roman, Sina]
+
+# Tech Stack [Jakob, Sina, Andreas, Roman]
+
+
+***
+
+
+
+
 # chigc documentation
 ## administrative and organisational stuff
 * [server](https://github.com/chigc/documentation/wiki/Server)
