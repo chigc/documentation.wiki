@@ -36,7 +36,7 @@ _- Link to Cadmus _
 # MS Grouping [Eleanor, Sina]
 _Short Teaser, why it is necessary - Link to Grouping Page on GAMS_
 
-# Data Table 
+# Data Table [Jakob]
 
-# Manuscript Gallery
+# Manuscript Gallery [Jakob]
 
