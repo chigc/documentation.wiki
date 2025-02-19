@@ -12,6 +12,8 @@ Definition of terms used in the course of the project
 
 **Critical reading text**
 
+**Diagram**
+
 **Diagrammatic co-transmission**
 
 **Element Group**
@@ -45,3 +47,5 @@ Definition of terms used in the course of the project
 **Transcription**
 
 **Version** --> see Graph Version, Text Version  [glossarinterner Link]
+
+**Visual edition**
