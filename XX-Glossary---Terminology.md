@@ -8,6 +8,8 @@ Definition of terms used in the course of the project
 
 **Connection** = (as we have connections in the superstructure)
 
+**Diagrammatic co-transmission**
+
 **Element Group**
 
 **Graph Version**
@@ -26,8 +28,12 @@ Definition of terms used in the course of the project
 
 **Sigla** =  witness, how we constructed
 
+**Sub-diagram**
+
 **Superstructure**
 
 **Text Version**  = short, interpolated, long, extended
+
+**Textual co-transmission**
 
 **Version** --> see Graph Version, Text Version  [glossarinterner Link]
