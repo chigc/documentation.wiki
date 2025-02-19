@@ -8,6 +8,10 @@ Definition of terms used in the course of the project
 
 **Connection** = (as we have connections in the superstructure)
 
+**Critical text**
+
+**Critical reading text**
+
 **Diagrammatic co-transmission**
 
 **Element Group**
@@ -37,5 +41,7 @@ Definition of terms used in the course of the project
 **Text Block**
 
 **Textual co-transmission**
+
+**Transcription**
 
 **Version** --> see Graph Version, Text Version  [glossarinterner Link]
