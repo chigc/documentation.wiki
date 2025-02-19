@@ -34,6 +34,8 @@ Definition of terms used in the course of the project
 
 **Text Version**  = short, interpolated, long, extended
 
+**Text Block**
+
 **Textual co-transmission**
 
 **Version** --> see Graph Version, Text Version  [glossarinterner Link]
