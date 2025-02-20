@@ -27,7 +27,7 @@ _Teaser and short descriptrions of the various Lists with links to GAMS_
 * Co-Transmissions [Sina, Eleanor]
 * Diagrams [Eleanor]
 
-## Image Data 
+## Image Annotation with Cadmus
 _- Short Introduction on Cadmus_
 _- Cadmus Selection Edition (Manuscripts)_
 _- Cadmus Workflow [Roman]_
