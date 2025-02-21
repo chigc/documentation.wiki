@@ -40,6 +40,14 @@ Definition of terms used in the course of the project
 
 **Text Version**  = short, interpolated, long, extended
 
+ * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the critical text and found in witness K. 
+
+ * Interpolated Text Version = Short Text Version plus additional text blocks.
+
+ *  Long Version = Short or Interpolated Version in which all text blocks have additional text.
+
+ * Extended Version = Short, Interpolated or Long Version that has been extended to a chronicle that continues after the life of Christ 
+
 **Text Block**
 
 **Textual co-transmission**
