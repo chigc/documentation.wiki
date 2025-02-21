@@ -30,23 +30,23 @@ Definition of terms used in the course of the project
 
 **Node** = As the Compendium Historiae is essentially a graph structure, we call the circles that depict single persons "nodes"
 
-**Picture** = (what do we call "picture", short def.)
+**Picture** = A pictorial or iconographical element, that is, an image that directly reflects the thing it signifies 
 
 **Sigla** =  witness, how we constructed
 
-**Sub-diagram**
+**Sub-diagram** = One of the diagrams that appears within the Compendium's larger genealogical graph. Sub-diagrams include figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
 **Superstructure**
 
-**Text Version**  = short, interpolated, long, extended
+**Text Version**
 
- * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the critical text and found in witness K. 
+ * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the critical text and found in witnesses K, C, C2, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
 
- * Interpolated Text Version = Short Text Version plus additional text blocks.
+ * Interpolated Text Version = Short Text Version plus additional text blocks (see Interpolation).
 
- *  Long Version = Short or Interpolated Version in which all text blocks have additional text.
+ * Long Text Version = Short Text Version or Interpolated Text in which all text blocks have additional text.
 
- * Extended Version = Short, Interpolated or Long Version that has been extended to a chronicle that continues after the life of Christ 
+ * Extended Text Version = Short, Interpolated, or Long Version that has been extended to a chronicle that continues after the life of Christ 
 
 **Text Block**
 
