@@ -14,9 +14,9 @@ Definition of terms used in the course of the project
 
 **Diagram**
 
-**Diagrammatic co-transmission**
+**Diagrammatic co-transmission** = Diagram that is transmitted together in the same manuscript or on the same roll as the Compendium
 
-**Element Group**
+**Element Group** = A section of the Compendium's graph comprising a group of nodes and texts. When hovering over the NavGraph, these element groups are highlighted in gray. Clicking on a group leads to the 2nd layer.
 
 **Graph Version**
 
@@ -28,11 +28,11 @@ Definition of terms used in the course of the project
 
 **Navigational Graph, NavGraph** = Critical visual representation of the work based on the synthesis of various witnesses. Gives access to Element Groups [int. Link] discussed on the 2nd Layer [int. Link] and single Elements on the 3rd Layer [int. Link] of the edition. The current NavGraph [link to page] represents the "standard version" of the Compendium Historiae (Short Text Version, Graph Version I)
 
-**Node** = As the Compendium Historiae is essentially a graph structure, we call the circles that depict single persons "nodes"
+**Node** = The circles in the Compendium's graph structure that stand for single biblical figures
 
 **Picture** = A pictorial or iconographical element, that is, an image that directly reflects the thing it signifies 
 
-**Sigla** =  witness, how we constructed
+**Sigla** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database.
 
 **Sub-diagram** = One of the diagrams that appears within the Compendium's larger genealogical graph. Sub-diagrams include figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
@@ -48,9 +48,9 @@ Definition of terms used in the course of the project
 
  * Extended Text Version = Short, Interpolated, or Long Version that has been extended to a chronicle that continues after the life of Christ 
 
-**Text Block**
+**Text Block** = A small section of the Compendium's text, almost always describing a single person, with some exceptions. Usually associated with a node (see Node) these short texts are visually formatted as small "blocks" so as to fit into the Compendium's graphic structure
 
-**Textual co-transmission**
+**Textual co-transmission** = Texts that appear together in the same manuscript (or on the same roll) as the Compendiumn
 
 **Transcription**
 
