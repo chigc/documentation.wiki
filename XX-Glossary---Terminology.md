@@ -18,7 +18,9 @@ Definition of terms used in the course of the project
 
 **Element Group** = A section of the Compendium's graph comprising a group of nodes and texts. When hovering over the NavGraph, these element groups are highlighted in gray. Clicking on a group leads to the 2nd layer.
 
-**Graph Version**
+**Graph Structure** = An arrangement of the elements within the Compendium's genealogical graph. This includes the horizontal order of the nodes, vertical placement of nodes, and whether or not their are connectors between the nodes
+
+**Graph Version** = A graph structure that is well represented in the Compendium tradition
 
 **Label** = (we call every textual element, that is not a text block or the content of a node a label: marginalia, numbers and words on connections etc; we do not have identifiers for labels in the superstructure, right?)
 
