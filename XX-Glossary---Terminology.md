@@ -6,7 +6,7 @@ Definition of terms used in the course of the project
 
 **Cadmus**
 
-**Connection** = (as we have connections in the superstructure)
+**Connection** = Lines connecting two of the nodes in the Compendium's graph
 
 **Critical text**
 
@@ -30,15 +30,15 @@ Definition of terms used in the course of the project
 
 **Navigational Graph, NavGraph** = Critical visual representation of the work based on the synthesis of various witnesses. Gives access to Element Groups [int. Link] discussed on the 2nd Layer [int. Link] and single Elements on the 3rd Layer [int. Link] of the edition. The current NavGraph [link to page] represents the "standard version" of the Compendium Historiae (Short Text Version, Graph Version I)
 
-**Node** = The circles in the Compendium's graph structure that stand for single biblical figures
+**Node** = The circles in the Compendium's graph that stand for single biblical figures
 
 **Picture** = A pictorial or iconographical element, that is, an image that directly reflects the thing it signifies 
 
-**Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed based on an abbreviation associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and a number reflecting the dating of the manuscript (a lower number is an earlier manuscript).
+**Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed based on one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and a number reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
 **Sub-diagram** = One of the diagrams that appears within the Compendium's larger genealogical graph. Sub-diagrams include figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
-**Superstructure**
+**Superstructure** = The sum of unique identifiers assigned to all elements that appear in all witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures
 
 **Text Version**
 
