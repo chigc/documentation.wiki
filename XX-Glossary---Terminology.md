@@ -12,7 +12,7 @@ Definition of terms used in the course of the project
 
 **Critical reading text**
 
-**Diagram**
+**Diagram** = A schematic (as opposed to pictorial) representation
 
 **Diagrammatic co-transmission** = Diagram that is transmitted together in the same manuscript or on the same roll as the Compendium
 
@@ -32,7 +32,7 @@ Definition of terms used in the course of the project
 
 **Node** = The circles in the Compendium's graph that stand for single biblical figures
 
-**Picture** = A pictorial or iconographical element, that is, an image that directly reflects the thing it signifies 
+**Picture** = A pictorial or iconographical representation, that is, an image that directly reflects the thing it signifies 
 
 **Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed based on one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and a number reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
