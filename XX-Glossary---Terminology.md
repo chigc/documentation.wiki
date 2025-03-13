@@ -52,7 +52,7 @@ Definition of terms used in the course of the project
 
 **Text Block** = A small section of the Compendium's text, almost always describing a single person, with some exceptions. Usually associated with a node (see Node) these short texts are visually formatted as small "blocks" so as to fit into the Compendium's graphic structure
 
-**Textual co-transmission** = Texts that appear together in the same manuscript (or on the same roll) as the Compendiumn
+**Textual co-transmission** = Texts that appear together in the same manuscript (or on the same roll) as the Compendium
 
 **Transcription**
 
