@@ -24,7 +24,7 @@ Definition of terms used in the course of the project
 
 **Label** = A textual element that is not a text block or the content of a node. Usually written in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age or serve other purposes. The superstructure does not include identifiers for labels.
 
-**Manuscript Group**
+**Manuscript Group** = A group of manuscripts that, given shared visual features (layout and design), are clearly related
 
 **Medaillon** --> see Node
 
