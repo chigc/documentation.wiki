@@ -32,7 +32,7 @@ Definition of terms used in the course of the project
 
 **Node** = The circles in the Compendium's graph that stand for single biblical figures
 
-**Picture** = A pictorial or iconographical representation, that is, an image that directly reflects the thing it signifies 
+**Picture** = A pictorial or iconographical representation, that is, an image depicting a person, object, or scene. In the case of the Compendium pictures often appear within nodes (especially those marking the six ages) but can also be placed next to the text block or node they illustrate
 
 **Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed based on one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and a number reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
