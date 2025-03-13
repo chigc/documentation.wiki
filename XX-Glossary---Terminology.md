@@ -1,10 +1,10 @@
 Definition of terms used in the course of the project
 
-**2nd Layer**
+**2nd Layer** = Reached by clicking on the element groups (shown in gray when hovering) in the Navgraph. This layer (the pages for the element groups) displays an introduction to the content, an abstract representation of the relevant area of the canonic graph, a critical reading text for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts 
 
-**3rd Layer**
+**3rd Layer** = Reached by clicking on individual elements (nodes and text blocks) in the Navgraph, or clicking on the individual elements shown in the abstraction of the graph snippet on the 2nd layer. This layer (pages for individual elements) displays a critical reading text for the element and facsimile snippets showing the element as it appears in the annotated manuscripts
 
-**Cadmus**
+**Cadmus** = Annotation tool used to draw zones on manuscript facsimiles corresponding to elements in the superstructure (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles in transcription display) or exported as snippets of facsimiles displayed on the 2nd and 3rd layers.
 
 **Connection** = Lines connecting two of the nodes in the Compendium's graph
 
@@ -22,7 +22,7 @@ Definition of terms used in the course of the project
 
 **Graph Version** = A graph structure that is well represented in the Compendium tradition
 
-**Label** = a textual element that is not a text block or the content of a node. Usually written in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age (Here ends the first age…) or serve other purposes. The superstructure does not include identifiers for labels.
+**Label** = A textual element that is not a text block or the content of a node. Usually written in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age or serve other purposes. The superstructure does not include identifiers for labels.
 
 **Manuscript Group**
 
