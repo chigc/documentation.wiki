@@ -22,7 +22,7 @@ Definition of terms used in the course of the project
 
 **Graph Version** = A graph structure that is well represented in the Compendium tradition
 
-**Label** = (we call every textual element, that is not a text block or the content of a node a label: marginalia, numbers and words on connections etc; we do not have identifiers for labels in the superstructure, right?)
+**Label** = a textual element that is not a text block or the content of a node. Usually written in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age (Here ends the first age…) or serve other purposes. The superstructure does not include identifiers for labels.
 
 **Manuscript Group**
 
