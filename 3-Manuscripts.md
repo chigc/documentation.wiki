@@ -1,6 +1,6 @@
 # Manuscript List, Identification and Location of Witnesses
 
-Started with list from 
+Started with lists from 
 * Piggin: https://www.piggin.net/stemmahist/petercatalog.htm
 * FAMA: https://fama.irht.cnrs.fr/oeuvre/254331
 * Mirabile: https://www.mirabileweb.it/title/compendium-historiae-in-genealogia-christi-title/685
