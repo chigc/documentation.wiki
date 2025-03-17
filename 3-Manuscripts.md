@@ -6,7 +6,12 @@ Started with list from
 * Mirabile: https://www.mirabileweb.it/title/compendium-historiae-in-genealogia-christi-title/685
 
 Elimination of witnesses
-* Piggin included some unverified manuscripts (for instance, copies of Historia scholastica with Peter of Poiters noted as author. In many cases it is because the ms includes the Actus apostolorum, not the Compendium historiae) that were repeated 
+* Piggin included some unverified manuscripts:
+* * Copies of Historia scholastica with Peter of Poiters noted as author because the ms includes the Actus apostolorum, not the Compendium historiae:
+* * Related texts that are not the Compendium:
+* * Duplicates:
+* * Beyond our scope (later dating): 
+
 
 New witnesses from
 * Searches: by title, author, incipit, keyword (i.e., Stammbaum Christi, Tableau généalogique) in individual catalogues and medieval manuscript platforms (manuscripta.at, handschriftenportal, e-codices, etc.)
