@@ -12,9 +12,11 @@ Elimination of witnesses
 * * Duplicates:
 * * Beyond our scope (later dating): 
 
-
 New witnesses from
 * Searches: by title, author, incipit, keyword (i.e., Stammbaum Christi, Tableau généalogique) in individual catalogues and medieval manuscript platforms (manuscripta.at, handschriftenportal, e-codices, etc.)
+* Searching in Historia scholastica mss
+* References in literature
+* References from colleagues
 
 # Data Acquisition 
 
