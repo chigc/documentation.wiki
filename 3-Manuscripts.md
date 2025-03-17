@@ -1,3 +1,16 @@
+# Manuscript List, Identification and Location of Witnesses
+
+Started with list from 
+* Piggin: https://www.piggin.net/stemmahist/petercatalog.htm
+* FAMA: https://fama.irht.cnrs.fr/oeuvre/254331
+* Mirabile: https://www.mirabileweb.it/title/compendium-historiae-in-genealogia-christi-title/685
+
+Elimination of witnesses
+* Piggin included some unverified manuscripts (for instance, copies of Historia scholastica with Peter of Poiters noted as author. In many cases it is because the ms includes the Actus apostolorum, not the Compendium historiae) that were repeated 
+
+New witnesses from
+* Searches: by title, author, incipit, keyword (i.e., Stammbaum Christi, Tableau généalogique) in individual catalogues and medieval manuscript platforms (manuscripta.at, handschriftenportal, e-codices, etc.)
+
 # Data Acquisition 
 
 _Teaser about the Data acquisition and the various levels of completeness - Only Metadata, Metadata + Images, Metadata + Text + Images_
@@ -7,7 +20,6 @@ _Teaser about the Data acquisition and the various levels of completeness - Only
 * Various Levels of acquisition - Decisions on why (textual interesting manuscripts might differ from visual interesting etc.)
 * What we have as list: 
 - Metadata
-- various indices
 - Images
 - text
 
