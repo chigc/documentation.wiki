@@ -6,9 +6,9 @@ Started with lists from
 * Mirabile: https://www.mirabileweb.it/title/compendium-historiae-in-genealogia-christi-title/685
 
 Elimination of witnesses
-* Piggin included some unverified manuscripts:
-* * Copies of Historia scholastica with Peter of Poiters noted as author because the ms includes the Actus apostolorum, not the Compendium historiae:
-* * Related texts that are not the Compendium:
+* Piggin's unverified manuscripts:
+* * Copies of Historia scholastica with Peter of Poiters noted as author because the ms includes the Actus apostolorum, not the Compendium historiae: Melk, Benediktinerstift, Cod. 44, Cod. 213, Cod. 561; London British Library, Royal Ms 4 D VII,, Stowe Ms 5; Oxford Bodleian Library, Ms. Lyell 70; New Haven, Yale University, Beinecke Library Marston Ms. 220; Hannover, Niedersächsische Landesbibliothek, I 200; Hamburg, Staats- und Universitätsbibliothek, Petri 5; Köln, Historisches Archiv der Stadt Köln, W 254; Weimar, Herzogin Anna Amalia Bibliothek, Fol 489a
+* * Related texts that are not the Compendium: 
 * * Duplicates:
 * * Beyond our scope (later dating): 
 
