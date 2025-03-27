@@ -16,6 +16,9 @@ _Teaser text about the General Idea_
 - SVG snippets derived from main NavGraph SVG Document and procesed by the pipeline described above
 - Individual Second Layer pages for each Group are created via a Jinja2 Template iterating over metadata taken from the superstructure
 
+### Structural Variants: Adam and Eve [Lennart]
+-
+
 ## Third Layer [Jakob]
 
 # Textual Part
