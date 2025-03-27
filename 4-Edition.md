@@ -17,7 +17,11 @@ _Teaser text about the General Idea_
 - Individual Second Layer pages for each Group are created via a Jinja2 Template iterating over metadata taken from the superstructure
 
 ### Structural Variants: Adam and Eve [Lennart]
--
+- Drawing of the local structural variants in miro based on our art-historic manuscript groups
+- Structural elements include variations of medallion size, shape and connection lines  
+- Red for necessary structural elements, grey for additionally occurring variants within a given group 
+- Names, medallion size and line thickness were normalised 
+
 
 ## Third Layer [Jakob]
 
