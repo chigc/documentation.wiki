@@ -27,7 +27,7 @@ Documentation
 _Teaser about the Data acquisition and the various levels of completeness - Only Metadata, Metadata + Images, Metadata + Text + Images_
 
 
-## General about the Data Acquisition / Data
+## Levels of Data acquisition and enrichment
 
 In the context of data acquisition, 3 levels of acquisition can be identified. 
 
