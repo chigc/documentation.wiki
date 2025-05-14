@@ -28,13 +28,28 @@ _Teaser about the Data acquisition and the various levels of completeness - Only
 
 
 ## General about the Data Acquisition / Data
-* Various Levels of acquisition - Decisions on why (textual interesting manuscripts might differ from visual interesting etc.)
+
+In the context of data acquisition, 3 levels of acquisition can be identified. 
+
+a)_Level 1: Capturing of Metadata - all Manuscripts_
+
+In a **first step, a metadata list** was created based on Piggin's list (link) and expanded to **include text-specific [e.g textversion] and art history-specific categories [e.g. diagram occurance]**. 
+Soon the project **moved to metadata acquisition** with the help of a **customised Oxygen Framework** (see link). In order to not loose any progress with the switch, the a**lready gathered data was moved from the spreadsheet and transformed via TEIGarage (Link) and XSLT (link) to TEI**, where the information is stored in a **comprehensive Manuscript Description (msDesc)**. 
+The framework was built on an questionnaire established by Team Tübingen and also incorporated **various indices** (see link) as well as the **superstructure ids** (see link) established in the course of the project to ensure consistent and uniform data. With the switch to working with the framework, a **git workflow** was also introduced, so that everyone involved can always work on the latest data and a version history is available.  
+
+
+
+b)_Level 2: Visual Processing of Manuscripts with Cadmus_
+
+Based on ....., which was established through an art-historical lense, the Compendium was classified in 6 different graph-versions (see also here). 
+
+Various Levels of acquisition - Decisions on why (textual interesting manuscripts might differ from visual interesting etc.)
 * What we have as list: 
 - Metadata
 - Images
 - text
 
-
+c)_Level 3: Transcription of Manuscripts_ 
 ## Metadata
 * from Spreadsheet to TEI -  [Sina]
 1. Brief Description of Worlflow [Link to framework etc.]
