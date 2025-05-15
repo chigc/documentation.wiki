@@ -70,6 +70,8 @@ This way it is possible, to use the manuscript snippets along different subpages
 
 ### Data Uniformity in the Metadata 
 
+
+
 ### Data Uniformity in the Snippet extraction via Cadmus
 
 
