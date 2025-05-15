@@ -205,11 +205,11 @@ _2. If only a region is given_
 
 _3. Names are given in English according to present-day regions_
 
- >  Tegernsee --> Tegernsee, Germany
- >  Bayern --> Bavaria, Germany
- >  Westdeutschland --> Western Germany
- >  Nordfrankreich --> Northern France
- >  Böhmen --> Czech Republic
+ >  * Tegernsee --> Tegernsee, Germany
+ >  * Bayern --> Bavaria, Germany
+ >  * Westdeutschland --> Western Germany
+ >  * Nordfrankreich --> Northern France
+ >  * Böhmen --> Czech Republic
 
 
 ***
@@ -241,12 +241,12 @@ The rules for the creation are as follows:
 * [place] = first letter of placename, e.g. Graz --> g
 * [institution] = two letters of institution, e.g. Universitätsbibliothek --> ub
 * [signature]: 
- >   ommited "ms", "cod" and the like;
- >  normalized all special characters to hyphen
- >  kept collection if necessary (number of letters as seems appropriate); 
- >  "fol" =  fol // 2° a=  2; 
- >  -nd for manuscripts with no signature
- >   multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
+ >  * ommited "ms", "cod" and the like;
+ >  * normalized all special characters to hyphen
+ >  * kept collection if necessary (number of letters as seems appropriate); 
+ >  * "fol" =  fol // 2° a=  2; 
+ >  * -nd for manuscripts with no signature
+ >  * multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
 
 
 * 3 letter abbrevation of [place][instituion] already taken --> Workarounds are as follows: 
