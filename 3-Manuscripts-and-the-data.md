@@ -12,21 +12,67 @@ Started with lists from
 
 ## Elimination of witnesses
 ### Piggin's unverified manuscripts:
-*  Copies of Historia scholastica (with Peter of Poiters noted as author of Actus apostolorum, not the Compendium historiae): Bad Gandersheim, Stiftsbibliothek, Ms. 249 (now Braunschweig, Evangelisch-Lutherische Landeskirche Braunschweig, Theologisches Zentrum, Bibliothek, 249); Frankfurt Stadt- und Universitätsbibliothek, Ms. Barth. 56, Ms. Barth. 109; Hannover, Niedersächsische Landesbibliothek, I 200; Hamburg, Staats- und Universitätsbibliothek, Petri 5; Köln, Historisches Archiv der Stadt Köln, W 254; Kremsmünster, Benediktinerstift, CC 347; Weimar, Herzogin Anna Amalia Bibliothek, Fol 489a; London British Library, Royal Ms 4 D VII, Stowe Ms 5; Oxford Bodleian Library, Ms. Lyell 70; Melk, Benediktinerstift, Cod. 44, Cod. 213, Cod. 561; München, Universitätsbibliothek, 2° Cod. ms. 80; New Haven, Yale University, Beinecke Library Marston Ms. 220
-* Related texts that are not the Compendium: Aberystwyth, National Library of Wales, Brogyntyn Ms. II. 52; Cambridge, University Library, Dd. 3.55; London, British Library, Add MS 30509, British Library, Harley Roll C.9, British Library, Royal Ms 14 B VIII, British Library, Lansdowne Ms 456, British Library, Cotton Ms Otho D I, British Library, Kings Ms 395; Philadelphia, Free Library, Rare Book Department, Lewis E 202(continuation by Alban); Oxford, Bodleian Library, Ms Bodley 302 (diagrams and related text but no Compendium); Eichstätt, Universitätsbibliothek, Cod. st 205; München, Bayerische Staatsbibliothek, Clm 28514; Berlin, Staatsbibliothek, Ms. germ. fol. 947 (German chronicle); Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 110 (Kurze Bibel III by Petrus Rosenheim); New Haven, Yale University, Beinecke Library MS 712.239 (French chronicle); Schlägl, Cod. Pl. 67; St Gallen, Stiftsbibliothek VadSlg Ms. 1000 (Utino); Praha, Národní knihovna České republiky, IV.D.17 (Lat. 671); Cambridge, MA, Harvard Houghton Library, Ms Typ 140 (Septenarium Pictum only); Girona, Arxiu Capitular, Hebr. no. 17 (seven-branched candelabrum only?); Tournai, Bibliothèque du Séminaire, Ms. 4 (diagrams from the Compendium but no Compendium)
-* Duplicates: Halle, Universitäts- und Landesbibliothek, Hs. 12 B 14 (now Leipzig Apel 1); Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf 113 Aug 2 (now Wolfenbüttel, HAB, 305 Blank); Baltimore, Walters Art Museum, W 404 or W 80 (now Paris, Bibliothèque Sainte-Geneviève, Ms. 1212); Genève, Bibliothèque publique et universitaire, Com. Lat. 113 (now Basel, Universitätsbibliothek, CL 113); Worchester Cathedral, Ms 342 (now Eton College 96)
-* Beyond our scope (later dating): Poitiers, Bibliothèque Municipale, Ms. 380 (ca. 1650); Cambridge, Corpus Christi College, MS 313 (fragment of genealogy drawn in later, probably 17th c. hand on fol. 35v)
-* Other (unclear why Piggin included it): Oxford, Bodleian Library, Ms Laud. Misc. 437
+
+_1. Copies of Historia scholastica (with Peter of Poiters noted as author of Actus apostolorum, not the Compendium historiae):_
+
+> * Bad Gandersheim, Stiftsbibliothek, Ms. 249 (now Braunschweig, Evangelisch-Lutherische Landeskirche Braunschweig, Theologisches Zentrum, Bibliothek, 249) 
+> * Frankfurt Stadt- und Universitätsbibliothek, Ms. Barth. 56, Ms. Barth. 109 
+> * Hannover, Niedersächsische Landesbibliothek, I 200 
+> * Hamburg, Staats- und Universitätsbibliothek, Petri 5 
+> * Köln, Historisches Archiv der Stadt Köln, W 254 
+> * Kremsmünster, Benediktinerstift, CC 347
+> * Weimar, Herzogin Anna Amalia Bibliothek, Fol 489a 
+> * London British Library, Royal Ms 4 D VII, Stowe Ms 5
+> * Oxford Bodleian Library, Ms. Lyell 70
+> * Melk, Benediktinerstift, Cod. 44, Cod. 213, Cod. 561 
+> * München, Universitätsbibliothek, 2° Cod. ms. 80
+> * New Haven, Yale University, Beinecke Library Marston Ms. 220
+
+_2. Related texts that are not the Compendium:_
+
+> * Aberystwyth, National Library of Wales, Brogyntyn Ms. II. 52 
+> * Cambridge, University Library, Dd. 3.55 
+> * London, British Library, Add MS 30509, British Library, Harley Roll C.9, British Library, Royal Ms 14 B VIII, British Library, Lansdowne Ms 456, British Library, Cotton Ms Otho D I, British Library, Kings Ms 395 
+> * Philadelphia, Free Library, Rare Book Department, Lewis E 202(continuation by Alban) 
+> * Oxford, Bodleian Library, Ms Bodley 302 (diagrams and related text but no Compendium) 
+> * Eichstätt, Universitätsbibliothek, Cod. st 205; München, Bayerische Staatsbibliothek, Clm 28514
+> * Berlin, Staatsbibliothek, Ms. germ. fol. 947 (German chronicle) 
+> * Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 110 (Kurze Bibel III by Petrus Rosenheim) 
+> * New Haven, Yale University, Beinecke Library MS 712.239 (French chronicle)
+> * Schlägl, Cod. Pl. 67; St Gallen, Stiftsbibliothek VadSlg Ms. 1000 (Utino) 
+> * Praha, Národní knihovna České republiky, IV.D.17 (Lat. 671) 
+> * Cambridge, MA, Harvard Houghton Library, Ms Typ 140 (Septenarium Pictum only)
+> * Girona, Arxiu Capitular, Hebr. no. 17 (seven-branched candelabrum only?) 
+> * Tournai, Bibliothèque du Séminaire, Ms. 4 (diagrams from the Compendium but no Compendium)
+
+_3. Duplicates:_
+
+> * Halle, Universitäts- und Landesbibliothek, Hs. 12 B 14 (now Leipzig Apel 1)
+> * Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf 113 Aug 2 (now Wolfenbüttel, HAB, 305 Blank)
+> * Baltimore, Walters Art Museum, W 404 or W 80 (now Paris, Bibliothèque Sainte-Geneviève, Ms. 1212)
+> * Genève, Bibliothèque publique et universitaire, Com. Lat. 113 (now Basel, Universitätsbibliothek, CL 113) 
+> * Worchester Cathedral, Ms 342 (now Eton College 96)
+
+_4. Beyond our scope (later dating):_
+
+> * Poitiers, Bibliothèque Municipale, Ms. 380 (ca. 1650) 
+> * Cambridge, Corpus Christi College, MS 313 (fragment of genealogy drawn in later, probably 17th c. hand on fol. 35v)
+
+_5. Other (unclear why Piggin included it):_
+
+> * Oxford, Bodleian Library, Ms Laud. Misc. 437
 
 ### New witnesses
+
+New witnesses have been identified as follows:
+
 * Searches: by title, author, incipit, keyword (i.e., Stammbaum Christi, Tableau généalogique) in individual catalogues and medieval manuscript platforms (manuscripta.at, handschriftenportal, e-codices, etc.)
 * Searching in Historia scholastica mss
 * References in literature
 * References from colleagues
 
-### Documentation
-* noted in msdesc (internal Note) whether the manuscript was "migriert von Piggin" (migrated from Piggin's list), and if not who located it [e.g., EG, LC] and where the information was found 
-
+### Documentation of Witness origin
+* noted in the Manuscript Description (msDesc) as an internal note whether the manuscript was "migriert von Piggin" (migrated from Piggin's list), and if not who located it and where the information was found 
 
 
 # The Data 
