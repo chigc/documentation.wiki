@@ -70,6 +70,8 @@ This way it is possible, to use the manuscript snippets along different subpages
 
 ### Data Uniformity in the Metadata 
 
+**Date Fields**
+
 One of the most crucial tasks, was to standardise dates, especially since date annotation differs widely. For this reason certain rules have been implemented and the decision was made to note down the dates in two forms: literal date fields and index date fields:
 
 #### Rules for literal date fields: 
