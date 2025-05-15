@@ -217,10 +217,14 @@ The rules for the creation are as follows:
 
 [`@Roman - Cadmus Drawing rules here?`]
 
+***
+
 ### Data Uniformity in the Transcription Process 
 
 [`@Agnese - Transcription rules here ?`] 
 
+
+***
 
 ## Lists for Data Uniformity
 
