@@ -70,11 +70,12 @@ This way it is possible, to use the manuscript snippets along different subpages
 
 ### Data Uniformity in the Metadata 
 
-**Date Fields**
+#### Date 
 
 One of the most crucial tasks, was to standardise dates, especially since date annotation differs widely. For this reason certain rules have been implemented and the decision was made to note down the dates in two forms: literal date fields and index date fields:
 
-#### Rules for literal date fields: 
+**Rules for literal date fields:** 
+
 1. <u>If there is an online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany)</u>:
 
 * one date --> the date is copy and pasted exactly as it appears on the web page
@@ -97,6 +98,98 @@ One of the most crucial tasks, was to standardise dates, especially since date a
 5. <u>If the date is clearly wrong or too vague <u/>:
 
 * date is given based on the project teams assessment and indicated with the Initials of the resp. person in brackets 
+
+**Rules for Index date fields**:
+
+In this field a regularised/normalised values in the form [yyyy] or [yyyy-yyyy] is given. The rules of transformation are
+
+_1. Quarters_
+* First quarter of the 13th century; 1. Viertel 13. Jahrhundert; 13. Jh.¹ = 1200-1224
+* Second quarter of the 13th century; 2. Viertel 13. Jahrhundert; 13. Jh.² = 1225-1249
+* Third quarter of the 13th century; 3. Viertel 13. Jahrhundert; 13. Jh.³ = 1250-1274
+* Fourth quarter of the 13th century; 4. Viertel 13. Jahrhundert; 13. Jh.⁴ = 1275-1299
+
+_2. Halfs_
+* First half of the thirteenth century; 1. Hälfte 13. Jahrhundert = 1200-1249
+* Second half of the 13th century; 2. Hälfte 13. Jahrhundert = 1250-1299
+
+_3. Thirds_
+* First third of the 13th century; 1. Drittel 13. Jh. = 1200-1233
+* Second third of the 13th century; 2. Drittel 13. Jh. = 1234-1266
+* Last third of the 13th century; 3. Drittel 13. Jh. = 1267-1299
+
+_4. Beginning / End_
+* Beginning of the 13th century; Anfang 13. Jahrhundert; début XIIIe; s. xiii in. = 1200-1224
+* End of the thirteenth century; Ende 13. Jahrhundert; fin XIIIe; s. xiii ex. = 1275-1299
+
+_5. Middle_
+* Middle of the thirteenth century; Mitte 13. Jahrhundert = 1225-1274
+
+_6. Approximate Dates_
+* um 1300 = 1290-1309
+* c. 1300 = 1290-1309
+* ca. 1300 = 1290-1309
+* um 1350 = 1340-1359
+
+### Place of origin information 
+
+The place of origin comes from the following sources
+* A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany).
+* If there is no online catalogue, the place of origin comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also copied exactly as it appears in the catalogue entry.
+* If there is no readily available catalogue entry the place of origin comes from other literature.
+* If there is no literature, or if the place of origin is clearly wrong, we may give a place of origin based on our own assessment
+
+#### **Index Place of Origin** 
+
+The normalised place of origin gives city, region, and country information
+* If only a city is given, the normalised entry also gives country
+* If only a region is given, the normalised entry also gives country
+* Names are given in English according to present-day regions
+ > * Tegernsee --> Tegernsee, Germany
+ > * Bayern --> Bavaria, Germany
+ > * Westdeutschland --> Western Germany
+ > * Nordfrankreich --> Northern France
+ > * Böhmen --> Czech Republic
+
+
+### Language Abbreviations 
+
+* ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) is used for language abbreviations. 
+
+* If ISO 639-1 has no language-code for a language, the abbr. - as long at it is not already taken for another language - consists of the first two letters of the language (e.g. al. for alemannic). 
+
+* If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
+
+### Abbrevation of Country names (Country of current location)
+
+* The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
+
+### PIDs of Manuscripts
+
+The PIDs of the manuscripts consist of two parts: 
+
+[place][institution]-[signature of manuscript in this location]
+
+#### Rules: 
+
+The rules for the creation are as follows:
+
+* [place] = first letter of placename, e.g. Graz --> g
+* [institution] = two letters of institution, e.g. Universitätsbibliothek --> ub
+* [signature]: 
+ > *  ommit "ms", "cod" and the like;
+ > * normalize all special characters to hyphen
+ > * keep collection if necessary (number of letters as seems appropriate); 
+ > * keep "fol" as fol and 2° as 2; 
+ > * -nd for manuscripts with no signature
+ > *  multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
+
+
+* 3 letter abbrevation of [place][instituion] already taken? Workarounds can be as follows: 
+> * three letter for city and none for library --> Alencon bibliotheque municipal & Auxerre bibliotheque municipal = ale & aux
+> * other letters for [institution] --> Melk Benediktinerstift = mbs *BUT* München Bayerische Staatsbibliothek = mbb 
+> * use three letters for [institution] and none for place --> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw
+> * etc. 
 ### Data Uniformity in the Transcription Process 
 
 ## Lists for Data Uniformity
