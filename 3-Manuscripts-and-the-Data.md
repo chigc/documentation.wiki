@@ -258,9 +258,9 @@ The rules for the creation are as follows:
 ***
 
 
-### Data Uniformity in the Snippet extraction via Cadmus
+### Data Uniformity in the Snippet extraction via CADMUS
 
-[`@Roman - Cadmus Drawing rules here?`]
+We used the tool CADMUS to mark and identify individual zones in manuscript images. The zones could be medallions, individual texts, diagrams or groups. Medallions were drawn using the circular drawing shape. For all other zones the rectangular drawing shape was used. When drawing a zone a little context was included to make sure that the element is captured properly. This helps sometimes localizing the image snipet and showing it location in relationship to neighbouring elements. 
 
 ***
 
