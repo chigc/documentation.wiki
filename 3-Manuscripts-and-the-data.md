@@ -1,4 +1,9 @@
-# Manuscript List, Identification and Location of Witnesses
+# The Manuscripts
+
+[short intro text]
+
+
+## Manuscript List, Identification and Location of Witnesses
 
 Started with lists from 
 * Piggin: https://www.piggin.net/stemmahist/petercatalog.htm
@@ -19,66 +24,59 @@ Started with lists from
 * References in literature
 * References from colleagues
 
-Documentation
+### Documentation
 * noted in msdesc (internal Note) whether the manuscript was "migriert von Piggin" (migrated from Piggin's list), and if not who located it [e.g., EG, LC] and where the information was found 
 
-# Data Acquisition 
+
+
+# The Data 
 
 _Teaser about the Data acquisition and the various levels of completeness - Only Metadata, Metadata + Images, Metadata + Text + Images_
 
-
-## Levels of Data acquisition and enrichment
+## Data Acquisition
+### Levels of Data acquisition and enrichment
 
 In the context of data acquisition, 3 levels of acquisition can be identified. 
 
-### Level 1: Capturing of Metadata - all Manuscripts
+#### Level 1: Capturing of Metadata - all Manuscripts
 
 In a **first step, a metadata list** was created based on Piggin's list (link) and expanded to **include text-specific [e.g textversion] and art history-specific categories [e.g. diagram occurance]**. 
 Soon the project **moved to metadata acquisition** with the help of a **customised Oxygen Framework** (see link). In order to not loose any progress with the switch, the a**lready gathered data was moved from the spreadsheet and transformed via TEIGarage (Link) and XSLT (link) to TEI**, where the information is stored in a **comprehensive Manuscript Description (msDesc)**. 
 The framework was built on an questionnaire established by Team Tübingen and also incorporated **various indices** (see link) as well as the **superstructure ids** (see link) established in the course of the project to ensure consistent and uniform data. With the switch to working with the framework, a **git workflow** was also introduced, so that everyone involved can always work on the latest data and a version history is available.  
 
-#### Used Tech Stack:
+##### Used Tech Stack:
 - Google Sheets
 - TEIGarage & XSLT
 - Oxygen Framework
 - Git / Github
 
-### Level 2: Visual Processing of Manuscripts with Cadmus - 14 selected Manuscripts
+#### Level 2: Visual Processing of Manuscripts with Cadmus - 14 selected Manuscripts
 
 Based on [`##@ELEANOR HALP <3`], which was established through an art-historical lense,  the Compendium was classified in 6 different graph-versions (see also here). For this graph versions, 14 prototypical manuscripts were chosen. This decision was based on [`##ELEANOR HALP <3`].. Those manuscript were then processed with CADMUS (see here), and around all items of interest (e.g. Nodes, Texts, Diagrams, Pictures, Groups - see also superstructure) zones were drawn and the zones identified with the respective superstructure id. After all the zones were drawn, the data was exported as TEI and merged with the respective metadata, gathered in the step before. The drawn zones were exported as jpg and [`.... ABLAUF FÜR DEN GAMS IIIF?... @Roman HALP`]. 
 This way it is possible, to use the manuscript snippets along different subpages of the Edition and ensure suficient interlinking between TEI data and image data. 
 
-#### Needed Tech Stack:
+##### Used Tech Stack:
 - Cadmus
 - XSLT
 
-### Level 3: Transcription of Manuscripts 
+#### Level 3: Transcription of Manuscripts 
 
 [`##AGNESE .. HALP <3`]
 
-#### Needed tech Stack 
+##### Used tech Stack 
+
+
+## Rules for Data Uniformity
+
+### Data Uniformity in the Metadata 
+
+### Data Uniformity in the Snippet extraction via Cadmus
+
+
+### Data Uniformity in the Transcription Process 
 
 
 
-
-
-
-
-*  Patterns for important data - dates, languages, PIDS, Sigla [Sina, Eleanor, Agnese]
-* Link to ODD 
-
-Lists 
-_Teaser and short descriptrions of the various Lists with links to GAMS_
-* Persons [Jakob]
-* Archives [Jakob]
-* Co-Transmissions [Sina, Eleanor]
-* Diagrams [Eleanor]
-
-## Image Annotation with Cadmus
-_- Short Introduction on Cadmus_
-_- Cadmus Selection Edition (Manuscripts)_
-_- Cadmus Workflow [Roman]_
-_- Link to Cadmus _
 
 
 
