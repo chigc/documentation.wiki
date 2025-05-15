@@ -176,7 +176,7 @@ _3. Names are given in English according to present-day regions_
 
 * If a Manuscript holds more than one language, all  languages are separated and categorised in main language (mainlang) and other languages (otherLang). 
 
-#### Abbrevation of Country names (Country of current location)
+####  Country Abbreviations (Country of current location)
 
 * The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
 
