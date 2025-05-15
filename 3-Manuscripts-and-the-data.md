@@ -137,7 +137,7 @@ _6. Approximate Dates_
 
 The place of origin comes from the following sources
 
-_1. A readily available online catalogue_ 
+_1. A readily available online catalogue_ <br/>
 _2. If there is no online catalogue_:
 * the place of origin comes is copied from the most recent printed catalogue 
 _3. If there is no readily available catalogue entry_:
@@ -149,9 +149,12 @@ _4. If there is no literature or the data there is wrong_'
 
 The normalised place of origin gives city, region, and country information
 
-* If only a city is given, the normalised entry also gives country
-* If only a region is given, the normalised entry also gives country
-* Names are given in English according to present-day regions
+_1. If only a city is given_
+* the normalised entry also gives country
+_2. If only a region is given_
+*  the normalised entry also gives country
+_3. Names are given in English according to present-day regions_
+
  > * Tegernsee --> Tegernsee, Germany
  > * Bayern --> Bavaria, Germany
  > * Westdeutschland --> Western Germany
