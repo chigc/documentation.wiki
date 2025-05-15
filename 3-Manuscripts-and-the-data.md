@@ -93,7 +93,7 @@ _3. If there is no catalogue available_
 _4. If there is no other source_
 
 * Piggin is the last resort --> date is copied from his website and indicated it with `[Piggin]`
-### Data Uniformity in the Snippet extraction via Cadmus
+
 
 _5. If the date is clearly wrong or too vague:_
 
@@ -151,8 +151,10 @@ The normalised place of origin gives city, region, and country information
 
 _1. If only a city is given_
 * the normalised entry also gives country
+
 _2. If only a region is given_
 *  the normalised entry also gives country
+
 _3. Names are given in English according to present-day regions_
 
  > * Tegernsee --> Tegernsee, Germany
@@ -162,25 +164,25 @@ _3. Names are given in English according to present-day regions_
  > * Böhmen --> Czech Republic
 
 
-### Language Abbreviations 
+#### Language Abbreviations 
 
 * ISO 639-1 (2 letter abbr., see [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) is used for language abbreviations. 
 
 * If ISO 639-1 has no language-code for a language, the abbr. - as long at it is not already taken for another language - consists of the first two letters of the language (e.g. al. for alemannic). 
 
-* If a Manuscript holds more than one language, all  languages are to be separated with commas in the Erfassungstabelle and the main language should be entered first (will be rendered to mainLang). 
+* If a Manuscript holds more than one language, all  languages are separated and categorised in main language (mainlang) and other languages (otherLang). 
 
-### Abbrevation of Country names (Country of current location)
+#### Abbrevation of Country names (Country of current location)
 
 * The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
 
-### PIDs of Manuscripts
+#### PIDs of Manuscripts
 
 The PIDs of the manuscripts consist of two parts: 
 
 [place][institution]-[signature of manuscript in this location]
 
-#### Rules: 
+**Rules**: 
 
 The rules for the creation are as follows:
 
@@ -200,7 +202,15 @@ The rules for the creation are as follows:
 > * other letters for [institution] --> Melk Benediktinerstift = mbs *BUT* München Bayerische Staatsbibliothek = mbb 
 > * use three letters for [institution] and none for place --> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw
 > * etc. 
+
+### Data Uniformity in the Snippet extraction via Cadmus
+
+[`@Roman - Cadmus Drawing rules here?`]
+
 ### Data Uniformity in the Transcription Process 
+
+[`@Agnese - Transcription rules here ?`] 
+
 
 ## Lists for Data Uniformity
 
