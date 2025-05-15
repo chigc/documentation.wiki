@@ -76,26 +76,26 @@ One of the most crucial tasks, was to standardise dates, especially since date a
 
 **Rules for literal date fields:** 
 
-1. <u>If there is an online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany)</u>:
+_1. If there is an online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany):_
 
 * one date --> the date is copy and pasted exactly as it appears on the web page
 * multiple dates for different parts of the manuscript -->  ''only'' the date for the folios containing the compendium is taken
 * multiple unspecified dates  --> all dates are recorded
 
-2. <u>If there is no online catalogue</u>:
+_2. If there is no online catalogue:_
 
 * date is copied from the most recent printed catalogue 
 
-3. <u>If there is no catalogue available</u>:
+_3. If there is no catalogue available_
 
 *  date comes from other literature --> author of the source is indicated in square brackets [ ], e.g. `XIII century first third [Moore]`. The full title of the source appears in the notes.
 
-4. <u>If there is no other source</u>:
+_4. If there is no other source_
 
 * Piggin is the last resort --> date is copied from his website and indicated it with `[Piggin]`
 ### Data Uniformity in the Snippet extraction via Cadmus
 
-5. <u>If the date is clearly wrong or too vague <u/>:
+_5. If the date is clearly wrong or too vague:_
 
 * date is given based on the project teams assessment and indicated with the Initials of the resp. person in brackets 
 
@@ -131,17 +131,24 @@ _6. Approximate Dates_
 * ca. 1300 = 1290-1309
 * um 1350 = 1340-1359
 
-### Place of origin information 
+#### Place of origin 
+
+**Place of origin information** 
 
 The place of origin comes from the following sources
-* A readily available online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany).
-* If there is no online catalogue, the place of origin comes from the most recent printed catalogue (often digitized, linked in the Erfassungstabelle), also copied exactly as it appears in the catalogue entry.
-* If there is no readily available catalogue entry the place of origin comes from other literature.
-* If there is no literature, or if the place of origin is clearly wrong, we may give a place of origin based on our own assessment
 
-#### **Index Place of Origin** 
+_1. A readily available online catalogue_ 
+_2. If there is no online catalogue_:
+* the place of origin comes is copied from the most recent printed catalogue 
+_3. If there is no readily available catalogue entry_:
+* the place of origin comes from other literature.
+_4. If there is no literature or the data there is wrong_'
+* the place of origin is given on our own assessment
+
+**Index Place of Origin** 
 
 The normalised place of origin gives city, region, and country information
+
 * If only a city is given, the normalised entry also gives country
 * If only a region is given, the normalised entry also gives country
 * Names are given in English according to present-day regions
