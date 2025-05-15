@@ -77,8 +77,7 @@ This way it is possible, to use the manuscript snippets along different subpages
 
 ### Data Uniformity in the Transcription Process 
 
-
-
+## Lists for Data Uniformity
 
 
 
