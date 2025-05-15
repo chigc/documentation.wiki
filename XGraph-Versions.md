@@ -1,12 +1,6 @@
 ### Version 1 Variants
 
-* AT2
-
-* Adam and Eve connected in a triangle
-* Lamech’s wives both to the right (Version 1: one to each side)
-* Leah’s sons all to the left of Linea Christi
-* Tamar and family to the left
-* Placement of Tiberius
+* AT2: Adam and Eve connected in a triangle; Lamech’s wives both to the right (Version 1: one to each side); Leah’s sons all to the left of Linea Christi; Tamar and family to the left; Placement of Tiberius
 
 ### Graph Version 2
 * Large medallions for the six ages
