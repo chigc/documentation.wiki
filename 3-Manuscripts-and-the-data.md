@@ -131,6 +131,8 @@ _6. Approximate Dates_
 * ca. 1300 = 1290-1309
 * um 1350 = 1340-1359
 
+***
+
 #### Place of origin 
 
 **Place of origin information** 
@@ -157,12 +159,14 @@ _2. If only a region is given_
 
 _3. Names are given in English according to present-day regions_
 
- > * Tegernsee --> Tegernsee, Germany
- > * Bayern --> Bavaria, Germany
- > * Westdeutschland --> Western Germany
- > * Nordfrankreich --> Northern France
- > * Böhmen --> Czech Republic
+ >  Tegernsee --> Tegernsee, Germany
+ >  Bayern --> Bavaria, Germany
+ >  Westdeutschland --> Western Germany
+ >  Nordfrankreich --> Northern France
+ >  Böhmen --> Czech Republic
 
+
+***
 
 #### Language Abbreviations 
 
@@ -175,6 +179,8 @@ _3. Names are given in English according to present-day regions_
 #### Abbrevation of Country names (Country of current location)
 
 * The Abbrevation of countrynames follows the [ISO 3166-1 Alpha 3 ](https://en.wikipedia.org/wiki/ISO_3166-1) standard, which consists of 3 letters. 
+
+***
 
 #### PIDs of Manuscripts
 
@@ -189,19 +195,20 @@ The rules for the creation are as follows:
 * [place] = first letter of placename, e.g. Graz --> g
 * [institution] = two letters of institution, e.g. Universitätsbibliothek --> ub
 * [signature]: 
- > *  ommit "ms", "cod" and the like;
- > * normalize all special characters to hyphen
- > * keep collection if necessary (number of letters as seems appropriate); 
- > * keep "fol" as fol and 2° as 2; 
- > * -nd for manuscripts with no signature
- > *  multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
+ >   ommited "ms", "cod" and the like;
+ >  normalized all special characters to hyphen
+ >  kept collection if necessary (number of letters as seems appropriate); 
+ >  "fol" =  fol // 2° a=  2; 
+ >  -nd for manuscripts with no signature
+ >   multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
 
 
-* 3 letter abbrevation of [place][instituion] already taken? Workarounds can be as follows: 
-> * three letter for city and none for library --> Alencon bibliotheque municipal & Auxerre bibliotheque municipal = ale & aux
-> * other letters for [institution] --> Melk Benediktinerstift = mbs *BUT* München Bayerische Staatsbibliothek = mbb 
-> * use three letters for [institution] and none for place --> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw
-> * etc. 
+* 3 letter abbrevation of [place][instituion] already taken --> Workarounds are as follows: 
+
+* three letter for city and none for library `--> Alencon bibliotheque municipal & Auxerre bibliotheque municipal = ale & aux`
+* other letters for [institution] `--> Melk Benediktinerstift = mbs *BUT* München Bayerische Staatsbibliothek = mbb` 
+* use three letters for [institution] and none for place `--> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw`
+
 
 ### Data Uniformity in the Snippet extraction via Cadmus
 
