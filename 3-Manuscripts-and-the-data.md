@@ -210,6 +210,9 @@ The rules for the creation are as follows:
 * use three letters for [institution] and none for place `--> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw`
 
 
+***
+
+
 ### Data Uniformity in the Snippet extraction via Cadmus
 
 [`@Roman - Cadmus Drawing rules here?`]
