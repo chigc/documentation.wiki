@@ -37,23 +37,32 @@ In a **first step, a metadata list** was created based on Piggin's list (link) a
 Soon the project **moved to metadata acquisition** with the help of a **customised Oxygen Framework** (see link). In order to not loose any progress with the switch, the a**lready gathered data was moved from the spreadsheet and transformed via TEIGarage (Link) and XSLT (link) to TEI**, where the information is stored in a **comprehensive Manuscript Description (msDesc)**. 
 The framework was built on an questionnaire established by Team Tübingen and also incorporated **various indices** (see link) as well as the **superstructure ids** (see link) established in the course of the project to ensure consistent and uniform data. With the switch to working with the framework, a **git workflow** was also introduced, so that everyone involved can always work on the latest data and a version history is available.  
 
+#### Used Tech Stack:
+- Google Sheets
+- TEIGarage & XSLT
+- Oxygen Framework
+- Git / Github
 
 ### Level 2: Visual Processing of Manuscripts with Cadmus - 14 selected Manuscripts
 
-Based on [##@ELEANOR HALP <3], which was established through an art-historical lense,  the Compendium was classified in 6 different graph-versions (see also here). For this graph versions, 14 prototypical manuscripts were chosen. This decision was based on [##ELEANOR HALP <3].. Those manuscript were then processed with CADMUS (see here), and around all items of interest (e.g. Nodes, Texts, Diagrams, Pictures, Groups - see also superstructure) zones were drawn and the zones identified with the respective superstructure id. After all the zones were drawn, the data was exported as TEI and merged with the respective metadata, gathered in the step before. The drawn zones were exported as jpg and [.... ABLAUF FÜR DEN GAMS IIIF?... @Roman HALP]. 
+Based on [`##@ELEANOR HALP <3`], which was established through an art-historical lense,  the Compendium was classified in 6 different graph-versions (see also here). For this graph versions, 14 prototypical manuscripts were chosen. This decision was based on [`##ELEANOR HALP <3`].. Those manuscript were then processed with CADMUS (see here), and around all items of interest (e.g. Nodes, Texts, Diagrams, Pictures, Groups - see also superstructure) zones were drawn and the zones identified with the respective superstructure id. After all the zones were drawn, the data was exported as TEI and merged with the respective metadata, gathered in the step before. The drawn zones were exported as jpg and [`.... ABLAUF FÜR DEN GAMS IIIF?... @Roman HALP`]. 
 This way it is possible, to use the manuscript snippets along different subpages of the Edition and ensure suficient interlinking between TEI data and image data. 
 
-Various Levels of acquisition - Decisions on why (textual interesting manuscripts might differ from visual interesting etc.)
-* What we have as list: 
-- Metadata
-- Images
-- text
+#### Needed Tech Stack:
+- Cadmus
+- XSLT
 
-c)_Level 3: Transcription of Manuscripts_ 
-## Metadata
-* from Spreadsheet to TEI -  [Sina]
-1. Brief Description of Worlflow [Link to framework etc.]
-2. Needed Tech Stack 
+### Level 3: Transcription of Manuscripts 
+
+[`##AGNESE .. HALP <3`]
+
+#### Needed tech Stack 
+
+
+
+
+
+
 
 *  Patterns for important data - dates, languages, PIDS, Sigla [Sina, Eleanor, Agnese]
 * Link to ODD 
