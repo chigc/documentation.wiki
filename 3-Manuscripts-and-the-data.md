@@ -70,11 +70,31 @@ This way it is possible, to use the manuscript snippets along different subpages
 
 ### Data Uniformity in the Metadata 
 
+One of the most crucial tasks, was to standardise dates, especially since date annotation differs widely. For this reason certain rules have been implemented and the decision was made to note down the dates in two forms: literal date fields and index date fields:
 
+#### Rules for literal date fields: 
+1. <u>If there is an online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany)</u>:
 
+* one date --> the date is copy and pasted exactly as it appears on the web page
+* multiple dates for different parts of the manuscript -->  ''only'' the date for the folios containing the compendium is taken
+* multiple unspecified dates  --> all dates are recorded
+
+2. <u>If there is no online catalogue</u>:
+
+* date is copied from the most recent printed catalogue 
+
+3. <u>If there is no catalogue available</u>:
+
+*  date comes from other literature --> author of the source is indicated in square brackets [ ], e.g. `XIII century first third [Moore]`. The full title of the source appears in the notes.
+
+4. <u>If there is no other source</u>:
+
+* Piggin is the last resort --> date is copied from his website and indicated it with `[Piggin]`
 ### Data Uniformity in the Snippet extraction via Cadmus
 
+5. <u>If the date is clearly wrong or too vague <u/>:
 
+* date is given based on the project teams assessment and indicated with the Initials of the resp. person in brackets 
 ### Data Uniformity in the Transcription Process 
 
 ## Lists for Data Uniformity
