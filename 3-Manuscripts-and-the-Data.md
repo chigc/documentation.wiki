@@ -276,9 +276,9 @@ The rules for the creation are as follows:
 
 In order to ensure data consistency and interlinking a series of lists/indices were established: 
 
-1. [List of Persons](https://gams-staging.uni-graz.at/o:chigc.listpersons/TEI_SOURCE (This list holds all the biblical persons, referenced in the Compendium with der GND and Wikidata ID and references to the resp. Superstructure IDs)
+1. [List of Persons](https://gams-staging.uni-graz.at/o:chigc.listpersons/TEI_SOURCE) (This list holds all the biblical persons, referenced in the Compendium with der GND and Wikidata ID and references to the resp. Superstructure IDs)
 2. [List of Archives](https://gams-staging.uni-graz.at/o:chigc.listarchives/TEI_SOURCE) (This List holds all archives, where our compendium witnesses are located, with the geoNames Id and the coordinates of the city)
 3. [List of Graphical Co-Transmissions](https://gams-staging.uni-graz.at/o:chigc.listgraphicalcotransmissions) (This list holds information regarding the graphical co-transmissions of the compendium) 
-4. [List of Textual Co-Transmissions](https://gams-staging.uni-graz.at/o:chigc.listtextualcotransmissions)(This list holds information regarding the graphical co-transmissions of the compendium)
+4. [List of Textual Co-Transmissions](https://gams-staging.uni-graz.at/o:chigc.listtextualcotransmissions) (This list holds information regarding the graphical co-transmissions of the compendium)
 
 
