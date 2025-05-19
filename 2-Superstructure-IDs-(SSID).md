@@ -54,7 +54,7 @@ ll/l; nn/n; s/ss
 > Ptolemy II, king of the Ptolemaic dynasty in Egypt --> n-ptolomeus2  (formalized editorial name: PPtolomeus Philadelfus)
 
 5. Same person, known by different names, within a single medallion/node  --> alternatives only appear in the editorial name:
-> Sale uel Cainan --> n-sale (formalized editorial name: Sale uel Cainan) 
+> Sale uel Cainan --> n-sale (formalized editorial name: Sale uel Cainan) <br/>
 > Jechonias uel Eliachim uel Joachim --> n-jeconias (formalized editorial name: Jechonias uel Eliachim uel Joachim) 
 
 (5) same person, playing different roles, always in separate medallions, in MSS with label (only Christ):
