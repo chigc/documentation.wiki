@@ -117,32 +117,34 @@ Based on [`##@ELEANOR HALP <3`], which was established through an art-historical
 
 #### Date 
 
-One of the most crucial tasks, was to standardise dates, especially since date annotation differs widely. For this reason certain rules have been implemented and the decision was made to note down the dates in two forms: literal date fields and index date fields:
+The following rules have been implemented to standardise dates. Dates are documented in two fields: literal date and index date fields:
 
 **Rules for literal date fields:** 
 
-_1. If there is an online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany):_
+_1. If there is a printed catalogue
 
-* one date --> the date is copy and pasted exactly as it appears on the web page
+* one date --> the date is taken exactly as it is given in the catalogue and given with the name of the author of the catalogue in brackets
 * multiple dates for different parts of the manuscript -->  ''only'' the date for the folios containing the compendium is taken
-* multiple unspecified dates  --> all dates are recorded
 
-_2. If there is no online catalogue:_
 
-* date is copied from the most recent printed catalogue 
+_2. Online catalogue (i.e., manuscripta.at for Austria, archivesetmanuscrits.bnf.fr for France, manuscripta-mediaevalia.de for Germany):_
+
+* one date --> the date is copy and pasted exactly as it appears on the web page, and given with author's name if available, if not, with the name of the webportal in brackets
+* multiple dates for different parts of the manuscript -->  ''only'' the date for the folios containing the compendium is taken
+
 
 _3. If there is no catalogue available_
 
-*  date comes from other literature --> author of the source is indicated in square brackets [ ], e.g. `XIII century first third [Moore]`. The full title of the source appears in the notes.
+*  date comes from other literature --> author of the source is indicated in brackets [ ]
 
 _4. If there is no other source_
 
 * Piggin is the last resort --> date is copied from his website and indicated it with `[Piggin]`
+* If the manuscript was not in piggin's list, project team's assessment is given with the Initials of the resp. person in brackets 
 
+_5. If the date from the catalogue is clearly wrong or too vague:_
 
-_5. If the date is clearly wrong or too vague:_
-
-* date is given based on the project teams assessment and indicated with the Initials of the resp. person in brackets 
+* additional date is given based on the project team's assessment with the Initials of the resp. person in brackets 
 
 **Rules for Index date fields**:
 
