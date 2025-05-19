@@ -10,16 +10,71 @@ Here are the considerations, notes and rules for the single tables:
 
 (some discussions may have taken place in the respective githib issues: please transfer the results from there as well but keep in mind that the issues surely are not complete)
 
-## Nodes
+## Nodes & Texts
 
-tbd Agnese/Franz
+Dear all,
+we can finally declare PIDs of nodes and texts established! After discussion, responding to the needs and desires that emerged, team Venice proceeded as follows:
 
+NODES
 
-tbd Eleanor/Maria
+(1) one person, one name, sometimes composite:
+ n-ada 
+n-tubalCain 
 
-## Texts
+(2) same name, different people: 
+n-delbora1 
+n-delbora2
+ n-maria1
+ n-maria2
 
-tbd Agnese/Franz
+(3) same name, different people, usually in MSS comined with an attribute, which only appears in the editorial name: 
+n-ptolomeus1 > ed.n.: Ptolomeus filius Lagi 
+n-ptolomeus2 > ed.n.: Ptolomeus Philadelfus 
+
+(4) same person, known by different names, within a single medallion (Sale uel Cainan; Jechonias uel Eliachim uel Joachim; etc.); alternatives only appear in the editorial name:
+ n-sale > ed.n.: Sale uel Cainan 
+n-jeconias > ed.n.: Jechonias uel Eliachim uel Joachim 
+
+(5) same person, playing different roles, always in separate medallions, in MSS with label (only Christ):
+ n-christusNatus > ed.n.: Christus natus
+ n-christusPuer > ed.n.: Christus puer 
+n-christusPassus > ed.n.: Christus passus 
+n-christusResurgens > ed.n.: Christus resurgens
+
+(6) same person, playing different roles, always in separate medallions, in MSS without a label (only Hely and St Joseph): 
+n-helyPontifex > ed.n.: Hely (pontifex)
+ n-helyJudex > ed.n.: Hely (judex) 
+n-joseph2Pater > ed.n.: Joseph (pater) 
+n-joseph2Coniux > ed.n.: Joseph (coniux)
+
+(7) people recognisable only by their attribute: 
+n-juliusCesar 
+n-pontiusPilatus
+
+(8) people who in the manuscript tradition and also according to the canon (and wiki) are always together within a single medallion (only Ophni et Phinees): 
+n-ophniPhinees
+
+(9) and (10) for the case of ‘Heliseus alius Helias’ we procedeed as for ‘Eva et Adam’:
+n-eua
+n-adam
+n-adamEua
+n-heliseus
+n-helias2
+n-heliseusHelias2
+
+TEXTS
+
+For text blocks we followed the same rules and also:
+
+(1) we associated the text block with the node to which it refers, replacing n- with t-:
+n-cain > t-cain
+
+(2) when the text block is unrelated (cf. also column "relations”), we used the first words of the text:
+t-sexcentesimoAnno
+
+(3) or summarised the topic:
+t-prologue
+t-filiiNoe
 
 ## Diagrams
 
