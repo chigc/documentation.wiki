@@ -57,18 +57,18 @@ ll/l; nn/n; s/ss
 > Sale uel Cainan --> n-sale (formalized editorial name: Sale uel Cainan) <br/>
 > Jechonias uel Eliachim uel Joachim --> n-jeconias (formalized editorial name: Jechonias uel Eliachim uel Joachim) 
 
-4. Same person playing different roles; always in separate medallions, in MSS with label (only Christ) - since it only concerns christ, only the role is used:
+6. Same person playing different roles; always in separate medallions, in MSS with label (only Christ) - since it only concerns christ, only the role is used:
 > Christus Natus (Birth if Christ) --> n-natus (formalized editorial name: Christus natus) <br/>
 > Christus Puer (Christ as a child) --> n-puer (formalized editorial name: Christus puer) <br/>
 > Christus Passus (Crucified Christ) --> n-passus (formalized editorial name: Christus (passus)) <br/>
 > Christus resurgens (Ressurrected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
 
+7. Same personplaying different roles; always in separate medallions, in MSS without a label (only Hely and St Joseph) - roles are attributed in camelCase:  <br/>
+> Eli, as a priest --> n-helyPontifex (formalized editorial name: Hely (pontifex)) <br/>
+> Eli, as a judge --> n-helyJudex (formalized editorial name: Hely (judex)) <br/>
+> Saint Joseph, as a pater --> n-joseph2Pater (formalized editorial name: Joseph (pater)) >> #note, that also rule 3 applies here <br/>
+> Saint Joseph, as a coniux --> n-joseph2Coniux (formalized editorial name: Joseph (coniux)) >> #note, that also rule 3 applies here <br/>
 
-(6) same person, playing different roles, always in separate medallions, in MSS without a label (only Hely and St Joseph): 
-n-helyPontifex > ed.n.: Hely (pontifex)
- n-helyJudex > ed.n.: Hely (judex) 
-n-joseph2Pater > ed.n.: Joseph (pater) 
-n-joseph2Coniux > ed.n.: Joseph (coniux)
 
 (7) people recognisable only by their attribute: 
 n-juliusCesar 
