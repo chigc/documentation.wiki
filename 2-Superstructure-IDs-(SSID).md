@@ -13,30 +13,41 @@ Here are the considerations, notes and rules for the single tables:
 https://docs.google.com/spreadsheets/d/1Wg4BcFz5JBXwpQptByYl9abQc_aFmau9AvVpn5etUbE/edit#gid=0
 [Internal deadline: 28.04.2023]
 
+
+
+## Nodes & Texts Rules
+
+**Basis of the Rules:** 
+
+For thespelling of names, three of the oldest witnesses were consulted as sources: 
+
 We follow the spelling of names in three of the oldest witnesses:
-Wien, http://data.onb.ac.at/rep/1000BAC5
-Cambridge 29, https://parker.stanford.edu/parker/catalog/xj710dc7305
-Klosterneuburg, https://manuscripta.at/diglit/AT5000-696/0009
 
-And compare them with:
-Harvard, https://iiif.lib.harvard.edu/manifests/view/drs:12438364$2i
-Paris, https://gallica.bnf.fr/ark:/12148/btv1b100353549
+* Wien, http://data.onb.ac.at/rep/1000BAC5
+* Cambridge 29, https://parker.stanford.edu/parker/catalog/xj710dc7305
+* Klosterneuburg, https://manuscripta.at/diglit/AT5000-696/0009
 
-Wikidata entries are being also checked.
+Additionally the spelling was also compared with: 
 
-Rules so far (to be refined):
+* Harvard, https://iiif.lib.harvard.edu/manifests/view/drs:12438364$2i
+* Paris, https://gallica.bnf.fr/ark:/12148/btv1b100353549
 
-majority/frequency
-simplicity
-taste
-Orthography issues:
+And wikidata has also been checked. 
+
+In general, the name creation follows 3 core aspects:
+
+* majority/frequency
+* simplicity
+* taste (common linguistic practice) 
+
+
+Orthography issues (`#Agnese` how were those issues resolved?):
 
 i/j/y
 c/ch
 u/v
 ll/l; nn/n; s/ss
 
-## Nodes & Texts Rules 
 
 1. Every ID starts with the item abbreviation followed by a hyphen (n- for nodes, t- for texts)
 2. One person, one or double first name -  lower case name or camleCase double name:
