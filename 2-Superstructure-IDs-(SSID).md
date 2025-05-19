@@ -19,20 +19,19 @@ https://docs.google.com/spreadsheets/d/1Wg4BcFz5JBXwpQptByYl9abQc_aFmau9AvVpn5et
 
 **Basis of the Rules:** 
 
-For thespelling of names, three of the oldest witnesses were consulted as sources: 
+1. For the spelling of names, three of the oldest witnesses were consulted as sources: 
 
-We follow the spelling of names in three of the oldest witnesses:
 
 * Wien, http://data.onb.ac.at/rep/1000BAC5
 * Cambridge 29, https://parker.stanford.edu/parker/catalog/xj710dc7305
 * Klosterneuburg, https://manuscripta.at/diglit/AT5000-696/0009
 
-Additionally the spelling was also compared with: 
+2. Additionally the spelling was also compared with: 
 
 * Harvard, https://iiif.lib.harvard.edu/manifests/view/drs:12438364$2i
 * Paris, https://gallica.bnf.fr/ark:/12148/btv1b100353549
 
-And wikidata has also been checked. 
+3. Also wikidata was consulted. 
 
 In general, the name creation follows 3 core aspects:
 
