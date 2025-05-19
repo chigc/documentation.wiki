@@ -39,23 +39,23 @@ ll/l; nn/n; s/ss
 ## Nodes & Texts Rules 
 
 1. Every ID starts with the item abbreviation followed by a hyphen (n- for nodes, t- for texts)
-2. one person, one or double first name -  lower case name or camleCase double name:
+2. One person, one or double first name -  lower case name or camleCase double name:
 > Ada -->  n-ada <br/>
 > Tubal Cain --> n-tubalCain 
 
-3. same name, different people - chronological enumeration without hyphen: 
+3. Same name, different people - chronological enumeration without hyphen: 
 > Delbora, daughter of Adam and Eve --> n-delbora1 <br/>
 > Delbora, the judge and biblical prophetess --> n-delbora2 <br/>
 > Maria, sister of moses (Miriam) --> n-maria1 <br/>
 > Maria, mother of John and Jacob (Mary Salome) -->  n-maria2 <br/>
 
-(3) same name, different people, usually in MSS comined with an attribute, which only appears in the editorial name: 
-n-ptolomeus1 > ed.n.: Ptolomeus filius Lagi 
-n-ptolomeus2 > ed.n.: Ptolomeus Philadelfus 
+4. Same name, different people, usually in MSS comined with an attribute - chronological enumeration without hyphen, attribution in formalized editorial name:
+> Ptolemy, the son of Lagus --> n-ptolomeus1 (formalized editorial name: Ptolomeus filius Lagi) <br/>
+> Ptolemy II, king of the Ptolemaic dynasty in Egypt --> n-ptolomeus2  (formalized editorial name: PPtolomeus Philadelfus)
 
-(4) same person, known by different names, within a single medallion (Sale uel Cainan; Jechonias uel Eliachim uel Joachim; etc.); alternatives only appear in the editorial name:
- n-sale > ed.n.: Sale uel Cainan 
-n-jeconias > ed.n.: Jechonias uel Eliachim uel Joachim 
+5. Same person, known by different names, within a single medallion/node  --> alternatives only appear in the editorial name:
+> Sale uel Cainan --> n-sale (formalized editorial name: Sale uel Cainan) 
+> Jechonias uel Eliachim uel Joachim --> n-jeconias (formalized editorial name: Jechonias uel Eliachim uel Joachim) 
 
 (5) same person, playing different roles, always in separate medallions, in MSS with label (only Christ):
  n-christusNatus > ed.n.: Christus natus
