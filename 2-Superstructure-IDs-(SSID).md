@@ -57,11 +57,12 @@ ll/l; nn/n; s/ss
 > Sale uel Cainan --> n-sale (formalized editorial name: Sale uel Cainan) <br/>
 > Jechonias uel Eliachim uel Joachim --> n-jeconias (formalized editorial name: Jechonias uel Eliachim uel Joachim) 
 
-(5) same person, playing different roles, always in separate medallions, in MSS with label (only Christ):
- n-christusNatus > ed.n.: Christus natus
- n-christusPuer > ed.n.: Christus puer 
-n-christusPassus > ed.n.: Christus passus 
-n-christusResurgens > ed.n.: Christus resurgens
+4. Same person playing different roles; always in separate medallions, in MSS with label (only Christ) - since it only concerns christ, only the role is used:
+> Christus Natus (Birth if Christ) --> n-natus (formalized editorial name: Christus natus) <br/>
+> Christus Puer (Christ as a child) --> n-puer (formalized editorial name: Christus puer) <br/>
+> Christus Passus (Crucified Christ) --> n-passus (formalized editorial name: Christus (passus)) <br/>
+> Christus resurgens (Ressurected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
+
 
 (6) same person, playing different roles, always in separate medallions, in MSS without a label (only Hely and St Joseph): 
 n-helyPontifex > ed.n.: Hely (pontifex)
