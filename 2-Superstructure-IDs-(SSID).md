@@ -70,22 +70,23 @@ ll/l; nn/n; s/ss
 > Saint Joseph, as a coniux --> n-joseph2Coniux (formalized editorial name: Joseph (coniux)) >> #note, that also rule 3 applies here <br/>
 
 
-(7) people recognisable only by their attribute: 
-n-juliusCesar 
-n-pontiusPilatus
+8. People recognisable only by their attribute - the attribute is added in camelCase:  
+> Julius Cesar --> n-juliusCesar <br/>
+> Pontius Pilatus --> n-pontiusPilatus
 
-(8) people who in the manuscript tradition and also according to the canon (and wiki) are always together within a single medallion (only Ophni et Phinees): 
-n-ophniPhinees
+9. People, who in the manuscript tradition and also according to the canon (and wiki) are always together within a single medallion) - names are written together in camelCase:
+>  Ophni et Phinees --> n-ophniPhinees
 
-(9) and (10) for the case of ‘Heliseus alius Helias’ we procedeed as for ‘Eva et Adam’:
-n-eua
-n-adam
-n-adamEua
-n-heliseus
-n-helias2
-n-heliseusHelias2
+10.  People, who occur in some MSS in one medallion and in other MSS have there own medallion each (or are missing), e.g ‘Heliseus alius Helias’ and ‘Eva et Adam’ - 
+> Eve, alone --> n-eua
+> Adam, alone --> n-adam
+> Adam and Eve in one medallion --> n-adamEua
+> Elisha, a prophet of Israel --> n-heliseus
+> Elija, a prophet of Israel -->  n-helias2
+> Elisha, the other Elijah, a prophet of Israel --> n-heliseusHelias2
 
-TEXTS
+(## Agnese - could you explain the Heliseus alius Helias' thing to me ? )
+### Additional rules for textblocks
 
 For text blocks we followed the same rules and also:
 
