@@ -9,23 +9,45 @@ Initally we create these items in a google spreadsheet with various tables: http
 Here are the considerations, notes and rules for the single tables:
 
 (some discussions may have taken place in the respective githib issues: please transfer the results from there as well but keep in mind that the issues surely are not complete)
+@amacchiarelli and @vranzvischer create and revise IDs and labels of nodes of the superstructure in the spreadsheet:
+https://docs.google.com/spreadsheets/d/1Wg4BcFz5JBXwpQptByYl9abQc_aFmau9AvVpn5etUbE/edit#gid=0
+[Internal deadline: 28.04.2023]
 
-## Nodes & Texts
+We follow the spelling of names in three of the oldest witnesses:
+Wien, http://data.onb.ac.at/rep/1000BAC5
+Cambridge 29, https://parker.stanford.edu/parker/catalog/xj710dc7305
+Klosterneuburg, https://manuscripta.at/diglit/AT5000-696/0009
 
-Dear all,
-we can finally declare PIDs of nodes and texts established! After discussion, responding to the needs and desires that emerged, team Venice proceeded as follows:
+And compare them with:
+Harvard, https://iiif.lib.harvard.edu/manifests/view/drs:12438364$2i
+Paris, https://gallica.bnf.fr/ark:/12148/btv1b100353549
 
-NODES
+Wikidata entries are being also checked.
 
-(1) one person, one name, sometimes composite:
- n-ada 
-n-tubalCain 
+Rules so far (to be refined):
 
-(2) same name, different people: 
-n-delbora1 
-n-delbora2
- n-maria1
- n-maria2
+majority/frequency
+simplicity
+taste
+Orthography issues:
+
+i/j/y
+c/ch
+u/v
+ll/l; nn/n; s/ss
+
+## Nodes & Texts Rules 
+
+1. Every ID starts with the item abbreviation followed by a hyphen (n- for nodes, t- for texts)
+2. one person, one or double first name -  lower case name or camleCase double name:
+> Ada -->  n-ada <br/>
+> Tubal Cain --> n-tubalCain 
+
+3. same name, different people - chronological enumeration without hyphen: 
+> Delbora, daughter of Adam and Eve --> n-delbora1 <br/>
+> Delbora, the judge and biblical prophetess --> n-delbora2 <br/>
+> Maria, sister of moses (Miriam) --> n-maria1 <br/>
+> Maria, mother of John and Jacob (Mary Salome) -->  n-maria2 <br/>
 
 (3) same name, different people, usually in MSS comined with an attribute, which only appears in the editorial name: 
 n-ptolomeus1 > ed.n.: Ptolomeus filius Lagi 
