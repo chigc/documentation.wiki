@@ -61,7 +61,7 @@ ll/l; nn/n; s/ss
 > Christus Natus (Birth if Christ) --> n-natus (formalized editorial name: Christus natus) <br/>
 > Christus Puer (Christ as a child) --> n-puer (formalized editorial name: Christus puer) <br/>
 > Christus Passus (Crucified Christ) --> n-passus (formalized editorial name: Christus (passus)) <br/>
-> Christus resurgens (Ressurected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
+> Christus resurgens (Ressurrected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
 
 
 (6) same person, playing different roles, always in separate medallions, in MSS without a label (only Hely and St Joseph): 
