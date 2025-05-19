@@ -93,9 +93,9 @@ ll/l; nn/n; s/ss
 > n-cain --> t-cain
 
 2.  When a text block is unrelated, the first words of the text are used or the topic is summarized:
-> t-sexcentesimoAnno
-> t-prologue
-> t-filiiNoe
+> t-sexcentesimoAnno <br/>
+> t-prologue <br/>
+> t-filiiNoe <br/>
 
 
 
