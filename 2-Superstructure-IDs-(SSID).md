@@ -14,10 +14,6 @@ Here are the considerations, notes and rules for the single tables:
 
 tbd Agnese/Franz
 
-
-## Groups
-We build - rather arbitrary - groups to have a basis for the "2nd layer" of the edition that is, the edition itself. 
-
 [what is the rationale behind grouping things? Their "belonging together"? The possible idea of the author or the scribes that things belong together? How could this be phrased?]
 
 [groups of nodes versus "other stuff"? free floating text (like the prologue)? free floating "headlines" or texts that are "between" groups (like the era texts?) Or could everything be included in the nodes-groups?]
@@ -35,3 +31,6 @@ tbd Maria/Eleanor
 ## Pictures
 
 tbd Eleanor/Maria
+
+## Groups
+We build - rather arbitrary - groups to have a basis for the "2nd layer" of the edition that is, the edition itself. 
