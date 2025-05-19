@@ -88,17 +88,16 @@ ll/l; nn/n; s/ss
 (## Agnese - could you explain the Heliseus alius Helias' thing to me ? )
 ### Additional rules for textblocks
 
-For text blocks we followed the same rules and also:
 
-(1) we associated the text block with the node to which it refers, replacing n- with t-:
-n-cain > t-cain
+1. Text blocks are associated with the nodes to which they refer, replacing n- with t-:
+> n-cain --> t-cain
 
-(2) when the text block is unrelated (cf. also column "relations”), we used the first words of the text:
-t-sexcentesimoAnno
+2.  When a text block is unrelated, the first words of the text are used or the topic is summarized:
+> t-sexcentesimoAnno
+> t-prologue
+> t-filiiNoe
 
-(3) or summarised the topic:
-t-prologue
-t-filiiNoe
+
 
 ## Diagrams
 
