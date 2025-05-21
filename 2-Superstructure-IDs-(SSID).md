@@ -113,7 +113,7 @@ ll/l; nn/n; s/ss
 
 The IDs of the diagrams are made up of the prefix “d-” and the short version of the diagram name.
 
-**Short versions of diagram names: **
+**Short versions of diagram names:**
 
 * Cross-section of the Ark -> ark 
 > d-ark
