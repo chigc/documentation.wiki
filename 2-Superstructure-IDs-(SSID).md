@@ -111,10 +111,61 @@ ll/l; nn/n; s/ss
 
 ## Diagrams
 
-tbd Maria/Eleanor
+diagrams:
+
+d-
+
+plus short name of diagram in english
+
+Cross-section of the Ark -> ark
+
+42 Encampments -> encampments
+
+12 Tribes of Israel -> tribes
+
+Plan of Jerusalem -> jerusalem
+
+plus letter for the diagram "type"
+
+d-tribes | Twelve Tribes
+
+d-tribesA | Twelve Tribes (A), Quatrefoil
+
+d-tribesB | Twelve Tribes (B), Circle
+
+d-tribesC | Twelve Tribes (C), Four Circles
+
+d-tribesD | Twelve Tribes (D), Square
+
+those without a letter indicate the presence of the diagram when we do not have enough information (photos) to determine the type
+
+
 
 ## Pictures
 
+pictures:
+
+p-
+
+plus, when the picture illustrates a node, the picture ID is copy and pasted from node-ID
+
+when there are multiple iconographies for a given node, letters are added to the end of the ID
+
+p-noe | Noah (unspecified)
+
+p-noeA | Noah: Portrait
+
+p-noeB | Noah: In the Vineyard
+
+p-noeC | Noah: Building Ark
+
+p-noeD | Noah: In the Ark
+
+other pictures are given descriptive ID's in english such as
+
+p-rainbow
+
+p-towerBabel
 tbd Eleanor/Maria
 
 ## Groups
