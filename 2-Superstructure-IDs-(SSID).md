@@ -111,33 +111,30 @@ ll/l; nn/n; s/ss
 
 ## Diagrams
 
-diagrams:
+The IDs of the diagrams are made up of the prefix “d-” and the short version of the diagram name.
 
-d-
+**Short versions of diagram names: **
 
-plus short name of diagram in english
+* Cross-section of the Ark -> ark 
+> d-ark
+* 42 Encampments -> encampments
+> d-encampments
+* 12 Tribes of Israel -> tribes
+> d-tribes
+* Plan of Jerusalem -> jerusalem
+> d-jerusalem
 
-Cross-section of the Ark -> ark
+The diagrams are also divided into different types, which are labelled with a capital letter after the diagram name.  For example:
 
-42 Encampments -> encampments
+> d-tribesA --> is the Twelve Tribes diagramm in Quatrefoil form
 
-12 Tribes of Israel -> tribes
+A list of all the diagram IDs can be found [here](https://gams-staging.uni-graz.at/o:chigc.listsuperstructure/sdef:TEI/get?mode=diagrams).
 
-Plan of Jerusalem -> jerusalem
+If it was not possible to determine a type (not enough information/images of the MS), but there is for sure a certain diagram in the Manuscript, the id without a specific upper case letter is used:
 
-plus letter for the diagram "type"
+>  d-tribes --> if there is a tribe diagramm, e.g. according to a catalogue, but images are missing to be sure which type. 
 
-d-tribes | Twelve Tribes
-
-d-tribesA | Twelve Tribes (A), Quatrefoil
-
-d-tribesB | Twelve Tribes (B), Circle
-
-d-tribesC | Twelve Tribes (C), Four Circles
-
-d-tribesD | Twelve Tribes (D), Square
-
-those without a letter indicate the presence of the diagram when we do not have enough information (photos) to determine the type
+The diagram typing was developed by Team Tübingen and a more elaborate explanation can be found [here](https://gams-staging.uni-graz.at/o:chigc.commentary#d-ark). 
 
 
 
