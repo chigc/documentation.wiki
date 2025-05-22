@@ -147,12 +147,11 @@ If there are multiple iconographies identified in the manuscripts for a given no
 > p-noe = unspecified iconography of Noah **BUT**
 > p-noeB = Noah in the Vineyard 
 
-A list of all the identified iconographies can be found [here](https://gams-staging.uni-graz.at/o:chigc.listsuperstructure/sdef:TEI/get?mode=pictures).
-
 If other pictures are identified, those are given descriptive ID's in english such as:
 
 > p-towerBabel = Picture of the Tower of Babel
 
+A list of all the identified iconographies and pictures can be found [here](https://gams-staging.uni-graz.at/o:chigc.listsuperstructure/sdef:TEI/get?mode=pictures).
 
 ## Groups
 We build - rather arbitrary - groups to have a basis for the "2nd layer" of the edition that is, the edition itself. 
