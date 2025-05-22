@@ -136,34 +136,23 @@ If it was not possible to determine a type (not enough information/images of the
 
 The diagram typing was developed by Team Tübingen and a more elaborate explanation can be found [here](https://gams-staging.uni-graz.at/o:chigc.commentary#d-ark). 
 
-
-
 ## Pictures
 
-pictures:
+Picture ids start with the prefix "p-'. When the picture illustrates a note, the node id after the prefix is used: 
 
-p-
+> illustrated node of Noah - n-noe --> p-noe
 
-plus, when the picture illustrates a node, the picture ID is copy and pasted from node-ID
+If there are multiple iconographies identified in the manuscripts for a given note, upper case letters are added at thge end of the ID to indicate a certain iconography, e.g: 
 
-when there are multiple iconographies for a given node, letters are added to the end of the ID
+> p-noe = unspecified iconography of Noah **BUT**
+> p-noeB = Noah in the Vineyard 
 
-p-noe | Noah (unspecified)
+A list of all the identified iconographies can be found [here](https://gams-staging.uni-graz.at/o:chigc.listsuperstructure/sdef:TEI/get?mode=pictures).
 
-p-noeA | Noah: Portrait
+If other pictures are identified, those are given descriptive ID's in english such as:
 
-p-noeB | Noah: In the Vineyard
+> p-towerBabel = Picture of the Tower of Babel
 
-p-noeC | Noah: Building Ark
-
-p-noeD | Noah: In the Ark
-
-other pictures are given descriptive ID's in english such as
-
-p-rainbow
-
-p-towerBabel
-tbd Eleanor/Maria
 
 ## Groups
 We build - rather arbitrary - groups to have a basis for the "2nd layer" of the edition that is, the edition itself. 
