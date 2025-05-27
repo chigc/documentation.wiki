@@ -241,6 +241,7 @@ The rules for the creation are as follows:
 
 * [place] = first letter of placename, e.g. Graz --> g
 * [institution] = two letters of institution, e.g. Universitätsbibliothek --> ub
+> Graz, Universitätsbibliothek = gub 
 * [signature]: 
  >  * ommited "ms", "cod" and the like;
  >  * normalized all special characters to hyphen
@@ -249,6 +250,8 @@ The rules for the creation are as follows:
  >  * -nd for manuscripts with no signature
  >  * multiple manuscripts in one library without a signature - -nd + consecutive number --> -nd-1, -nd-2, etc.  
 
+Example: Paris, Bibliothèque nationale de France, Lat. 297 = **pbr-lat-297**
+Identifiers (internal signature and internal short sigla) were created in the Erfassungstabelle and incorporated into the TEI backbone files for each manuscript. Once created, identifiers shall never be changed again (that's the nature of identifiers)
 
 * 3 letter abbrevation of [place][instituion] already taken --> Workarounds are as follows: 
 
@@ -256,6 +259,48 @@ The rules for the creation are as follows:
 * other letters for [institution] `--> Melk Benediktinerstift = mbs *BUT* München Bayerische Staatsbibliothek = mbb` 
 * use three letters for [institution] and none for place `--> Rijsmuseum Meermanno-Westreenianum in Den Haag = rmw`
 
+
+#### Short Sigla of manuscripts
+
+Additionally to the PIDs, every manuscript is given a siglum to easier specify and discuss certain manuscripts.
+The sigla are formed according to the following rules: 
+
+* One letter for cities with the most important/the most manuscripts in that letter group
+
+_Most Manuscripts:_
+
+> London L <br/>
+> München M <br/>
+> Paris P <br/>
+> Wien W <br/>
+
+_Important Manuscripts_
+
+> Klosterneuburg K <br/>
+
+* two letters for all other cities (starting with the first letter of the city) 
+
+> Lawrence La <br/>
+> Leiden Ln <br/>
+> Leipzig Le <br/>
+> Lilienfeld Lf <br/>
+> Lindau Li <br/> 
+> Linz Lz <br/>
+> Liverpool Lv <br/>
+> London L <br/>
+> Lüneburg Lü <br/>
+> Lyon Ly <br/>
+
+* no number for the first manuscript in each city
+* increasing numbers for all other manuscripts in that letter group. Starting with the oldest / most important mss.
+* when dating is the same for a number of manuscripts, "short" version manuscripts or other "important" manuscripts are given lower numbers:
+
+>  Paris Latin 14435 is given sigla P as it is cited by Moore and the source of the title Compendium historiae, although other Parisian mss are dated to the thirteenth century
+
+* fragments and lost manuscripts are given higher numbers
+* _Consequences_: manuscripts found later (after we assigned the sigla, 19 June 2024) will have higher numbers; some decisions in numbering between manuscripts with similar dating are subjective or random
+
+A list of all the sigla can be found [here](https://gams-staging.uni-graz.at/archive/objects/context:chigc/methods/sdef:Context/get?mode=listsigla). 
 
 ***
 
@@ -281,5 +326,6 @@ In order to ensure data consistency and interlinking a series of lists/indices w
 2. [List of Archives](https://gams-staging.uni-graz.at/o:chigc.listarchives/TEI_SOURCE) (This List holds all archives, where our compendium witnesses are located, with the geoNames Id and the coordinates of the city)
 3. [List of Graphical Co-Transmissions](https://gams-staging.uni-graz.at/o:chigc.listgraphicalcotransmissions) (This list holds information regarding the graphical co-transmissions of the compendium) 
 4. [List of Textual Co-Transmissions](https://gams-staging.uni-graz.at/o:chigc.listtextualcotransmissions) (This list holds information regarding the graphical co-transmissions of the compendium)
+
 
 
