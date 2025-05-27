@@ -31,4 +31,4 @@ This page provides an overview over all technologies used and in which context t
 * [Mirador Viewer](https://projectmirador.org/) (Comparative Display of Manuscripts) 
 
 # Edition Publishing
-* [GAMS](https://gams.uni-graz.at/context:gams?mode=about&locale=en) 
+* [GAMS](https://gams.uni-graz.at/context:gams?mode=about&locale=en) (Asset management system for the Humanities) 
