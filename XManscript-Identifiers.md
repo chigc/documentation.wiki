@@ -21,4 +21,4 @@ Identifiers (internal signature and internal short sigla) were created in the Er
 4. increasing numbers for all other manuscripts in that letter group. Starting with the oldest / most important mss. 
 * when dating is the same for a number of manuscripts, "short" version manuscripts or other "important" manuscripts are given lower numbers: example Paris Latin 14435 is given sigla P as it is cited by Moore and the source of the title Compendium historiae, although other Parisian mss are dated to the thirteenth century
 * fragments and lost manuscripts are given higher numbers
-* Consequence: manuscripts found later (after we assigned the sigla, 19 June 2024) will have higher numbers 
+* Consequences: manuscripts found later (after we assigned the sigla, 19 June 2024) will have higher numbers; some decisions in numbering between manuscripts with similar dating are subjective or random
