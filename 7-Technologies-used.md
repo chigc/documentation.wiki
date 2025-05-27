@@ -3,7 +3,7 @@ This page provides an overview over all technologies used and in which context t
 # Generall Techstack 
 
 * [Git / Github](https://github.com) (Version Control, Data Exchange, Issue Discussion)
-* Google Spreadsheet (Initial Data Collection)
+* [Google Workspace](https://workspace.google.com) (Initial Data Collection, Meeting Minutes)
 * [Zoom](https://www.zoom.com/?lang=en-US) (Regular Meetings) 
 * [TEI](https://guidelines.tei-c.de/en/html/index.html) (desired Dataformat)
 * [XSL](https://www.w3schools.com/xml/xsl_intro.asp) (Datatransformation)
