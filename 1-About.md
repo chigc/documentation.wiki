@@ -22,10 +22,62 @@ Digital and freely accessible, the [digital edition](https://gams-staging.uni-gr
 
 # Team 
 
-# Tech Stack [Jakob, Sina, Andreas, Roman]
+### Core-Team
+
+
+* Prof. Dr. Andrea Worm, Institute of Art History, University of Tübingen
+* Dr. Eleanor Goerss,  Institute of Art History, University of Tübingen
+* Maria Streicher, M.A.,  Institute of Art History, University of Tübingen
+* Katharina Bauer, M.A., Institute of Art History, University of Tübingen
+* Dr. Laura Cleaver, School of Advanced Study, University of London [Mercator Fellow]
+
+____________
+
+* Prof. Dr. Patrick Sahle, History Department, University of Wuppertal 
+* Dr. Elisa Cugliana, History Department, University of Wuppertal (until 10/2023)
+* Dr. Agnese Machiarelli, History Department, University of Wuppertal
+* Andreas Mertgens,  History Department, University of Wuppertal 
+
+____________
+* Prof. Dr. Franz Fischer, Venice University Center for Digital and Public Humanities, University of Venice [Mercator Fellow]
+____________
+* Dr. Roman Bleier, Department of Digital Humanities, University of Graz 
+* Jakob, Sonnberger, Department of Digital Humanities, University of Graz 
+* Sina Krottmaier, MA, Department of Digital Humanities, University of Graz
 
 
 ***
+
+### Collaborators  
+
+* Dr. Jennifer Bunselmeier, History Department, University of Wuppertal
+* Dr. Daniele Fusi, Venice University Center for Digital and Public Humanities, University of Venice
+* Tiziana Mancinelli
+* Lukas Alexander Schievelbusch, University of Wuppertal 
+
+***
+
+### Student assistants
+
+* Melina Behnke, Institute of Art History, University of Tübingen
+* Annabelle Berghof, Institute of Art History, University of Tübingen
+* Lennart Rouxel, History Department, University of Wuppertal
+
+***
+
+### Interns and Student Assistants 
+
+* Teresa Potenza, Department of Digital Humanities, University of Graz; --> Erasmus internship
+* Michele Potenza, Department of Digital Humanities, University of Graz --> Erasmus internship
+* Beatrice Tomada, Venice Centre for Digital and Public Humanities, Università Ca’ Foscari Venezia --> internship
+* Matteo Cigardi, Venice Centre for Digital and Public Humanities, Università Ca’ Foscari Venezia --> internship
+* Johannes Ioannu, Fakultät für Geistes- und Kulturwissenschaften, Bergische Universität Wuppertal --> research intern
+* Lennart Rouxel, Fakultät für Geistes- und Kulturwissenschaften, Bergische Universität Wuppertal --> student assistant
+* Lukas Schievelbusch, Fakultät für Geistes- und Kulturwissenschaften, Bergische Universität Wuppertal --> student assistant
+* Melina Behnke, Kunsthistorisches Institut, Eberhard Karls Universität Tübingen --> student assistant 
+* Annabelle Berghof, Kunsthistorisches Institut, Eberhard Karls Universität Tübingen --> student assistant 
+
+
 
 
 
