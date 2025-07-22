@@ -35,7 +35,7 @@ In general, the name creation follows 3 core aspects:
 * taste (common philological practice) 
 
 
-Orthography issues (`#Agnese` how were those issues resolved?):
+Orthography issues (`##Agnese` how were those issues resolved?):
 
 i/j/y
 c/ch
@@ -90,7 +90,7 @@ ll/l; nn/n; s/ss
 > Elija, a prophet of Israel -->  n-helias2
 > Elisha, the other Elijah, a prophet of Israel --> n-heliseusHelias2
 
-(## Agnese - could you explain the Heliseus alius Helias' thing to me ? )
+(##Agnese - could you explain the Heliseus alius Helias' thing to me ? )
 ### Additional rules for textblocks
 
 
