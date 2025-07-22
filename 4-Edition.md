@@ -73,8 +73,8 @@ Functionality:
 #### Connections 
 
 * `reflect relations`
-* `vertical lines` parent-child relationships or succession 
-* `horizontal lines` connect spouses or concubines
+* `vertical lines` - parent-child relationships or succession 
+* `horizontal lines` -  spouses or concubines
 * `Linea Christi` - central, thicker line 
 * `additional lines framing a lineage` - depiction of certain roles[e.g lineage of priests, judges, kings or emperors] 
 
@@ -84,7 +84,15 @@ Functionality:
 * `Structural labels [e.g. ages, prophets,..]` -  rendered in Latin. They link to the respective part of the commentary when selected. 
 * `Labels for Functional relationships` (e.g., “uxor,” “concubina,” “fratres”)` - omitted from the NavGraph
 
-### Diagrams and Visual Abstraction The four Diagrams (link to commentary) are embedded within the NavGraph as simplified placeholders rather than detailed reproductions. Based on manuscript exemplars—primarily Klosterneuburg for the Encampments, Tribes, and Jerusalem, and Dublin 117 (with reference to Heidelberg Sal IX 40) for the Arks—the diagrams retain core structural features but strip away unnecessary visual detail. The diagrams are rendered in black, with only two line weights used across all representations. Scale is maintained relative to the graph: a node in a diagram corresponds visually to a node in the NavGraph proper. More visually detailed representations of the diagrams are presented in the second layer.
+#### Diagrams
+
+* `simplified` 
+* `rendered in black, with only two line weights used across all representations`
+* `Scale is relative to the graph` -  a node in a diagram corresponds visually to a node in the NavGraph proper
+
+#### Groups
+
+* contain the corresponding nodes and text icons
 Groups Within the NavGraph, semantic groups—in some but not all cases representing family relations or clusters such as prophets, apostles, or dynasties—are highlighted when the user hovers over them. Groups are drawn in a way to visually contain the corresponding nodes and text icons. Clicking the highlighted group links to the second layer of the visual edition.
 ### Editorial Documentation & Rules
 #### Nodes
