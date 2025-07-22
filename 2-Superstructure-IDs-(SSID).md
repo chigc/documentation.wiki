@@ -1,14 +1,13 @@
-The superstructure is a set of IDs that can be used to identify and address the various elements of the compendium. The set can be grouped in 
+The superstructure is a set of IDs that can be used to identify and address the various elements of the compendium. The set can be grouped in 5 subsets:
+- Nodes
+- Texts
+- Diagrams
+- Pictures
+- Diagrams
 
-Initally we create these items in a google spreadsheet with various tables: https://docs.google.com/spreadsheets/d/1Wg4BcFz5JBXwpQptByYl9abQc_aFmau9AvVpn5etUbE
+Every ID subset follows a specific ruleset, in order to ensure the possibility of easy expandibility and data consistency, especially since there aresome additionaly elements added to the compendium in certain manuscripts (e.g. [Admont, Benediktinerstift, Cod. 128](https://gams-staging.uni-graz.at/o:chigc.abs-128)). 
 
-Here are the considerations, notes and rules for the single tables:
-
-(some discussions may have taken place in the respective githib issues: please transfer the results from there as well but keep in mind that the issues surely are not complete)
-@amacchiarelli and @vranzvischer create and revise IDs and labels of nodes of the superstructure in the spreadsheet:
-https://docs.google.com/spreadsheets/d/1Wg4BcFz5JBXwpQptByYl9abQc_aFmau9AvVpn5etUbE/edit#gid=0
-[Internal deadline: 28.04.2023]
-
+In the sections below the rules for the specific subsets are described.
 
 
 ## Nodes & Texts Rules
