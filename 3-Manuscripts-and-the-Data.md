@@ -52,6 +52,8 @@ _3. Duplicates:_
 > * Baltimore, Walters Art Museum, W 404 or W 80 (now Paris, Bibliothèque Sainte-Geneviève, Ms. 1212)
 > * Genève, Bibliothèque publique et universitaire, Com. Lat. 113 (now Basel, Universitätsbibliothek, CL 113) 
 > * Worchester Cathedral, Ms 342 (now Eton College 96)
+> * Possible duplicate (needs confirmation): Admont, Benediktinerstift, Fragm. B1 (now Chicago, Newberry Library Ms 22.1)
+> * Possible duplicate (needs confirmation): Admont, Benediktinerstift, Fragm. B2 (now Princeton, UL, Ms 244)
 
 _4. Beyond our scope (later dating):_
 
