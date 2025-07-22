@@ -32,7 +32,7 @@ In general, the name creation follows 3 core aspects:
 
 * majority/frequency
 * simplicity
-* taste (common philological practice) 
+* common philological practice
 
 
 Orthography issues (`##Agnese` how were those issues resolved?):
