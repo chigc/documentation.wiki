@@ -1,32 +1,32 @@
-The superstructure is a set of IDs that can be used to identify and address the various elements of the compendium. The set can be grouped in 5 subsets:
+The superstructure is a set of IDs that can be used to identify and address the various elements of the compendium. The set has 5 subsets:
 - Nodes
 - Texts
 - Diagrams
 - Pictures
 - Diagrams
 
-Every ID subset follows a specific ruleset, in order to ensure the possibility of easy expandibility and data consistency, especially since there aresome additionaly elements added to the compendium in certain manuscripts (e.g. [Admont, Benediktinerstift, Cod. 128](https://gams-staging.uni-graz.at/o:chigc.abs-128)). 
+Every subset of IDs follows a specific ruleset in order to ensure consistency and expandability (since there are additional elements in certain manuscripts (e.g. [Admont, Benediktinerstift, Cod. 128](https://gams-staging.uni-graz.at/o:chigc.abs-128)). 
 
-In the sections below the rules for the specific subsets are described.
+In the sections below the rules for these subsets are described.
 
 
 ## Nodes & Texts Rules
 
 **Basis of the Rules:** 
 
-1. For the spelling of names, three of the oldest witnesses were consulted as sources: 
+1. For the spelling of names, three of the oldest witnesses were consulted: 
 
 
-* Wien, http://data.onb.ac.at/rep/1000BAC5
-* Cambridge 29, https://parker.stanford.edu/parker/catalog/xj710dc7305
-* Klosterneuburg, https://manuscripta.at/diglit/AT5000-696/0009
+* W (Wien, ÖNB, Cod. 363) http://data.onb.ac.at/rep/1000BAC5
+* C2 (Cambridge, CCC MS 29), https://parker.stanford.edu/parker/catalog/xj710dc7305
+* K (Klosterneuburg, Augustiner-Chorherrenstift, Cod. 696) https://manuscripta.at/diglit/AT5000-696/0009
 
 2. Additionally the spelling was also compared with: 
 
-* Harvard, https://iiif.lib.harvard.edu/manifests/view/drs:12438364$2i
-* Paris, https://gallica.bnf.fr/ark:/12148/btv1b100353549
+* Cm (Cambridge, MA, Harvard, Ms. Typ 216) https://iiif.lib.harvard.edu/manifests/view/drs:12438364$2i
+* P4 (Paris, BnF, Ms. Lat. 15254) https://gallica.bnf.fr/ark:/12148/btv1b100353549
 
-3. Also wikidata was consulted. 
+3. Wikidata was also consulted. 
 
 In general, the name creation follows 3 core aspects:
 
@@ -48,25 +48,29 @@ ll/l; nn/n; s/ss
 > Ada -->  n-ada <br/>
 > Tubal Cain --> n-tubalCain 
 
-3. Same name, different people - chronological enumeration without hyphen: 
+3. Same name different people - chronological enumeration without hyphen: 
 > Delbora, daughter of Adam and Eve --> n-delbora1 <br/>
 > Delbora, the judge and biblical prophetess --> n-delbora2 <br/>
 > Maria, sister of moses (Miriam) --> n-maria1 <br/>
 > Maria, mother of John and Jacob (Mary Salome) -->  n-maria2 <br/>
 
-4. Same name, different people, usually in MSS comined with an attribute - chronological enumeration without hyphen, attribution in formalized editorial name:
+4. Same name different people, but are usually accompanied by an attribute in the MS - chronological enumeration without hyphen, attribution in formalized editorial name:
 > Ptolemy, the son of Lagus --> n-ptolomeus1 (formalized editorial name: Ptolomeus filius Lagi) <br/>
 > Ptolemy II, king of the Ptolemaic dynasty in Egypt --> n-ptolomeus2  (formalized editorial name: PPtolomeus Philadelfus)
 
-5. Same person, known by different names, within a single medallion/node  --> alternatives only appear in the editorial name:
+5. Same person, given more than one name within a single medallion/node  --> alternatives only appear in the editorial name:
 > Sale uel Cainan --> n-sale (formalized editorial name: Sale uel Cainan) <br/>
 > Jechonias uel Eliachim uel Joachim --> n-jeconias (formalized editorial name: Jechonias uel Eliachim uel Joachim) 
 
-6. Same person playing different roles; always in separate medallions, in MSS with label (only Christ) - since it only concerns christ, only the role is used:
+6. Same person in different roles occurring in more than one medallion
+In the case of Christ
 > Christus Natus (Birth if Christ) --> n-natus (formalized editorial name: Christus natus) <br/>
 > Christus Puer (Christ as a child) --> n-puer (formalized editorial name: Christus puer) <br/>
 > Christus Passus (Crucified Christ) --> n-passus (formalized editorial name: Christus (passus)) <br/>
 > Christus resurgens (Ressurrected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
+In other cases, letters are added
+> Phares, placed on the Linea Christi --> n-phares
+> Phares, placed directly under his mother --> n-pharesA
 
 7. Same person playing different roles; always in separate medallions, in MSS without a label (only Hely and St Joseph) - roles are attributed in camelCase:  <br/>
 > Eli, as a priest --> n-helyPontifex (formalized editorial name: Hely (pontifex)) <br/>
