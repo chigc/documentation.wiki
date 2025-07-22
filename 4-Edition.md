@@ -5,9 +5,20 @@ Introtext
 # Visual Edition
 _Teaser text about the General Idea_
 
-## Navgraph [Andreas]
+## Navgraph 
 
-The Navigational Graph (Navgraph) functions as the first layer of the visual edition. In this role, it not only gives an overview of the visual aspect of the compendium in a canonized matter, but also functions as a navigational tool to navigate to the second and third layer, as well as the commentary. 
+The Navigational Graph (Navgraph) functions as the first layer of the visual edition. In this role, it not only functions as a high-level abstraction presenting the genealogic graph and corresponding textual elements not as transcriptions but as stylized icons, but also  as a navigational tool to navigate to the second and third layer, as well as the commentary. 
+
+The editorial aim is to foreground the structure and interconnections of the work rather than its paleographic or codicological details. 
+The labels assigned to nodes and textual components are drawn from a project-spanning s[superstrucuture](https://github.com/chigc/documentation/wiki/2-Superstructure-IDs-(SSID)), ensuring consistency across the edition.
+The NavGraph’s layout follows the manuscripts but intentionally abstracts from their visual particularities. Structural clarity is prioritized over close visual reproduction. The layout generally follows the Klosterneuburg manuscript (Version 1 [Link zu https://gams-staging.uni-graz.at/o:chigc.msgroups ]) for horizontal alignment and node connectivity, while integrating elements from the Harvard and Cleveland rolls.
+
+The editorial process involves multiple platforms and tools:
+
+* Miro - Navgraph drafting
+* Github, Mail, Meetins - iterative feedback loop
+* Adobe Illustrator - SVG drafting of Graph
+* XSLT - Data refinement and metadata ingestion  
 
 
 ### Editorial Documentation & Rules
