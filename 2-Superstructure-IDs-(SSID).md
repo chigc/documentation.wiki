@@ -73,7 +73,7 @@ ll/l; nn/n; s/ss
 > Christus Passus (Crucified Christ) --> n-passus (formalized editorial name: Christus (passus)) <br/>
 > Christus resurgens (Ressurrected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
 
-7. Same personplaying different roles; always in separate medallions, in MSS without a label (only Hely and St Joseph) - roles are attributed in camelCase:  <br/>
+7. Same person playing different roles; always in separate medallions, in MSS without a label (only Hely and St Joseph) - roles are attributed in camelCase:  <br/>
 > Eli, as a priest --> n-helyPontifex (formalized editorial name: Hely (pontifex)) <br/>
 > Eli, as a judge --> n-helyJudex (formalized editorial name: Hely (judex)) <br/>
 > Saint Joseph, as a pater --> n-joseph2Pater (formalized editorial name: Joseph (pater)) >> #note, that also rule 3 applies here <br/>
@@ -154,6 +154,7 @@ If other pictures are identified, those are given descriptive ID's in english su
 A list of all the identified iconographies and pictures can be found [here](https://gams-staging.uni-graz.at/o:chigc.listsuperstructure/sdef:TEI/get?mode=pictures).
 
 ## Groups
+
 We build - rather arbitrary - groups to have a basis for the "2nd layer" of the edition that is, the edition itself. 
 [what is the rationale behind grouping things? Their "belonging together"? The possible idea of the author or the scribes that things belong together? How could this be phrased?]
 
