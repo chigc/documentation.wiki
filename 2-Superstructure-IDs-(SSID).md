@@ -1,9 +1,5 @@
-* Why necessary
-* Creation of Superstrcuture IDs and the categories (nodes/text/pictures/groups) 
-* Link to Superstructure Site in GAMS
+The superstructure is a set of IDs that can be used to identify and address the various elements of the compendium. The set can be grouped in 
 
-
-The superstructure describes all possible elements in the work compendium historiae ...
 Initally we create these items in a google spreadsheet with various tables: https://docs.google.com/spreadsheets/d/1Wg4BcFz5JBXwpQptByYl9abQc_aFmau9AvVpn5etUbE
 
 Here are the considerations, notes and rules for the single tables:
