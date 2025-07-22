@@ -1,4 +1,8 @@
-# Visual Part 
+Introtext
+
+
+
+# Visual Edition
 _Teaser text about the General Idea_
 
 ## Navgraph [Andreas]
@@ -53,7 +57,7 @@ _Teaser text about the General Idea_
 
 ## Third Layer [Jakob]
 
-# Textual Part
+# Textual Edition
 
 ## Critical Text [Agnese, Roman]
 ## Translation 
