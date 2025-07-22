@@ -6,6 +6,7 @@ Introtext
 _Teaser text about the General Idea_
 
 ## First Layer - The Navigational Graph
+
 ### Introduction
 The Navigational Graph (NavGraph) functions as the first layer of the visual edition. In this role, it not only functions as a high-level abstraction presenting the genealogic graph and corresponding textual elements not as transcriptions but as stylized icons, but also  as a navigational tool to navigate to the second and third layer, as well as the commentary. 
 
@@ -13,7 +14,7 @@ The editorial aim is to foreground the structure and interconnections of the wor
 The labels assigned to nodes and textual components are drawn from a project-spanning [superstrucuture](https://github.com/chigc/documentation/wiki/2-Superstructure-IDs-(SSID)), ensuring consistency across the edition.
 The NavGraph’s layout follows the manuscripts but intentionally abstracts from their visual particularities. Structural clarity is prioritized over close visual reproduction. The layout generally follows the Klosterneuburg manuscript (Version 1 [Link zu https://gams-staging.uni-graz.at/o:chigc.msgroups ]) for horizontal alignment and node connectivity, while integrating elements from the Harvard and Cleveland rolls.
 
-###Techstack: 
+### Techstack: 
 The editorial process involves multiple platforms and tools:
 
 * Miro - Navgraph drafting
@@ -21,87 +22,75 @@ The editorial process involves multiple platforms and tools:
 * Adobe Illustrator - SVG drafting of Graph
 * XSLT - Data refinement and metadata ingestion  
 
-### Visual Language, Nodes and Texts 
+### Visual Language
 The graph employs a consistent visual language. 
 
-* **Nodes**: <br/>
+#### Nodes <br/>
 
-`persons and figures`
+* `persons and figures`
 
 Nodetypes: <br7> 
-`double circular nodes rendered in red` -  persons starting ages or,  lines of kings,  four christ nodes, node of hysmeria, node of anna <br/>
-`simple circular nodes rendered in red` - in general used for persons
+
+* `double circular nodes rendered in red` -  persons starting ages or,  lines of kings,  four christ nodes, node of hysmeria, node of anna 
+* `simple circular nodes rendered in red` - in general used for persons
 
 Nodelabels: <br/> 
 
-`gender-distinguished` - black for malesand,  red for females. 
+* `gender-distinguished` - black for malesand,  red for females. 
+* `follow Latin orthography`
 
 Functionality: <br/>
 
-`hovereffect` - tooltip with a normalized English label or incipit; node-text connection if existing <br/>
-`clickable` - links to third layer of the node 
+* `hovereffect` - tooltip with a normalized English label or incipit; node-text connection if existing <br/>
+* `clickable` - links to third layer of the node 
 
-* **Textual references**: <br/>
 
-`visualized as text icons`. 
+#### Textual references
+
+* `visualized as text icons` 
 
 Icontypes: 
-`smaller icons` - person-specific texts
-`larger, variably sized icons` -  extended narratives or thematic content. 
 
+* `smaller icons` - person-specific texts
+* `larger, variably sized icons` -  extended narratives or thematic content. 
 
 Textlabels: 
 
-`based on incipits from the` [critical Latin texts](https://gams-staging.uni-graz.at/o:chigc.critical-text).
+* `based on incipits from the` [critical Latin texts](https://gams-staging.uni-graz.at/o:chigc.critical-text).
+* `shortened if necessary`
 
 Positioning:
 
-`as close as possible to their referents without disrupting the overall graph structure`, 
-`aligned along the graph’s outer edges to emphasize the roll-like layout` 
+* `as close as possible to their referents without disrupting the overall graph structure` 
+* `aligned along the graph’s outer edges to emphasize the roll-like layout` 
+* `as far from other texticons as possible`
 
 Functionality: 
 
-`hovereffect` - tooltip with a normalized English label or incipit; node-text connection if existing <br/>
-`clickable` - links to third layer of the text 
+* `hovereffect` - tooltip with a normalized English label or incipit; node-text connection if existing <br/>
+* `clickable` - links to third layer of the text 
 
+#### Connections 
 
+* `reflect relations`
+* `vertical lines` parent-child relationships or succession 
+* `horizontal lines` connect spouses or concubines
+* `Linea Christi` - central, thicker line 
+* `additional lines framing a lineage` - depiction of certain roles[e.g lineage of priests, judges, kings or emperors] 
 
-### Labels and Connections 
+#### Labels of Events and Connections 
 
-Labeling within the NavGraph follows a selected approach. Structural labels—such as those denoting world ages, king groups, prophets, and other offices—are preserved and rendered in Latin. They link to the respective part of the commentary when selected. Labels for Functional relationships (e.g., “uxor,” “concubina,” “fratres”) are generally omitted from the NavGraph, those relationships are represented by the connections lines All connecting lines are red with their orientation reflecting different relational types. Vertical lines (lines connected vertically to nodes) represent parent-child relationships, while horizontal lines connect spouses or concubines. The central Linea Christi connecting Adam and Eve to Jesus Christ appears as a thicker red line, serving as a visual spine for the graph. Additional roles, such as priests, judges, kings or emperors may be indicated with additional lines framing the respective lineage.
+* `follows a selected approach` 
+* `Structural labels [e.g. ages, prophets,..]` -  rendered in Latin. They link to the respective part of the commentary when selected. 
+* `Labels for Functional relationships` (e.g., “uxor,” “concubina,” “fratres”)` - omitted from the NavGraph
 
 ### Diagrams and Visual Abstraction The four Diagrams (link to commentary) are embedded within the NavGraph as simplified placeholders rather than detailed reproductions. Based on manuscript exemplars—primarily Klosterneuburg for the Encampments, Tribes, and Jerusalem, and Dublin 117 (with reference to Heidelberg Sal IX 40) for the Arks—the diagrams retain core structural features but strip away unnecessary visual detail. The diagrams are rendered in black, with only two line weights used across all representations. Scale is maintained relative to the graph: a node in a diagram corresponds visually to a node in the NavGraph proper. More visually detailed representations of the diagrams are presented in the second layer.
 Groups Within the NavGraph, semantic groups—in some but not all cases representing family relations or clusters such as prophets, apostles, or dynasties—are highlighted when the user hovers over them. Groups are drawn in a way to visually contain the corresponding nodes and text icons. Clicking the highlighted group links to the second layer of the visual edition.
 ### Editorial Documentation & Rules
 #### Nodes
-* Node Icon: 
-    * Two shapes of nodes: 
-        * **Double Node**(double node where inner node is the same size as the simple node) for nodes starting ages (Adam and Eve, Noah, Abraham, David, Sedechias) and nodes starting lines of kings (Jerobam, Bennadab, Phul, Merodach, Darius, Alexander, Julius Cesar), four christ nodes, hysmeria, anna
-        * **Simple Node** for all other nodes
-    * Color: Red 
-* Labels
-    * taken from superstructure 
-    * latin orthography
-    * color of node labels --> black for men, red for women
-* Interactions
-    * **on Hover**: Highlight Node and corresponding text icon (if applicable), Show Tooltip with normalized English Label (from superstructure)
-    * **on Click:** link to 3rd layer page
 
-### Texts
-* Text Icon:
-    * abstracted Text Icon  
-    * Two shapes/sizes
-        * **small icons:** texts referring to a person
-        * **large icons**(can vary in exact size and shape)**: **narratives, other texts 
-* Label(Text)/Descriptor‚
-    * Rules for constituting “descriptors”
-        * use the incipits from the (transcribed/critical) latin text (from superstructure), shortened if necessary
-* Position;
-    * basic rule: as close to the referred item as possible, but (1) not disturbing the order of the graph and (2) aligned with other text nodes as far as possible
-    * additional rules: (if possible) align all text icons to the two sides of the graph to give the idea of a “roll”.
-* Interactions
-    * **on Hover**:Highlight Text and (if applicable) corresponding Node, show Tooltip (full incipit and english translation, both from superstructure)
-    * **on Click**: Link to Third Layer
+
+
 ### Technical Documentation & Workflow
 - preliminary sketchting of Navgraph done in Miro
 - SVG Version of Navgraph
