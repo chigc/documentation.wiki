@@ -18,7 +18,8 @@ The editorial process involves multiple platforms and tools:
 * Miro - Navgraph drafting
 * Github, Mail, Meetins - iterative feedback loop
 * Adobe Illustrator - SVG drafting of Graph
-* XSLT - Data refinement and metadata ingestion  
+* XSLT - Data refinement and metadata ingestion 
+* SVG  
 
 ### Visual Language
 The graph employs a consistent visual language. 
@@ -103,10 +104,9 @@ Color:
 
 #### Groups
 
-* contain the corresponding nodes and text icons
-Groups Within the NavGraph, semantic groups—in some but not all cases representing family relations or clusters such as prophets, apostles, or dynasties—are highlighted when the user hovers over them. Groups are drawn in a way to visually contain the corresponding nodes and text icons. Clicking the highlighted group links to the second layer of the visual edition.
-### Editorial Documentation & Rules
-#### Nodes
+* `contain the corresponding nodes and text icons`
+* `hovereffect` - tooltip with a normalized English label<br/>
+* `clickable` - links to the second layer of the group 
 
 
 
