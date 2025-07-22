@@ -150,7 +150,11 @@ A list of all the identified iconographies and pictures can be found [here](http
 
 ## Groups
 
-We build - rather arbitrary - groups to have a basis for the "2nd layer" of the edition that is, the edition itself. 
-[what is the rationale behind grouping things? Their "belonging together"? The possible idea of the author or the scribes that things belong together? How could this be phrased?]
+Unlike the other subset, the Groups set is not defined in the compendium per se.
+Rather, the groups are an editorial decision made by the project team, as it is clearer and easier to analyse and record the contents of the compendium in this way. For instance, these groups form the basis for the [second layer](https://github.com/chigc/documentation/wiki/4-Edition#second-layer) of the Visual Edition.
 
-[groups of nodes versus "other stuff"? free floating text (like the prologue)? free floating "headlines" or texts that are "between" groups (like the era texts?) Or could everything be included in the nodes-groups?]
+The groups itself were formed by Team Tübingen based on various considerations: 
+1. Logical/genealogical grouping (e.g. Adam and Eve and their children)
+2.  Graphic/spatial coherency of the group (e.g. group of kings of Judah and Israel [grouped together] vs. groups of the kings of Judah and 
+Israel [divided into two for spatial reasons])
+
