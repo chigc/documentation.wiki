@@ -1,6 +1,4 @@
-Introtext
-
-
+_Introtext_
 
 # Visual Edition
 _Teaser text about the General Idea_
@@ -14,7 +12,7 @@ The editorial aim is to foreground the structure and interconnections of the wor
 The labels assigned to nodes and textual components are drawn from a project-spanning [superstrucuture](https://github.com/chigc/documentation/wiki/2-Superstructure-IDs-(SSID)), ensuring consistency across the edition.
 The NavGraph’s layout follows the manuscripts but intentionally abstracts from their visual particularities. Structural clarity is prioritized over close visual reproduction. The layout generally follows the Klosterneuburg manuscript (Version 1 [Link zu https://gams-staging.uni-graz.at/o:chigc.msgroups ]) for horizontal alignment and node connectivity, while integrating elements from the Harvard and Cleveland rolls.
 
-### Techstack: 
+### Techstack 
 The editorial process involves multiple platforms and tools:
 
 * Miro - Navgraph drafting
@@ -125,35 +123,9 @@ Do we want to distinguish (for instance with colours) the different kinds of lab
 “Reges” and similar labels should be aligned vertically with the relevant line → @Elisa to check
 Sometimes connections and text nodes overlap: do we want this? Or should this be avoided?
 
-Diagrams
-Funktion: ikonische Marker/Platzhalter für Detaildiskussion 2nd layer / commentary
-Abstraktionsniveau?
-Welche textuellen Elemente werden wiedergegeben, welche nicht?
-Genealogische label: ja, andere: nein
-Basislabels Diagramme zur Identifikation
-Archen Diskussion: zunächst Entscheidung für 3, jetzt nur 2
 
-Pending decision: Do we want…
-maximal abstraction? (e.g. diagrams as reduced icons without any texts/labels)
-less abstraction, more detail? Still without textual content?
-abstract but with labels? (which sometimes work as titles)
-with parts of the original textual content?
-with the whole of the textual content?
-our own textual content (“captions”) saying, for instance, this is Noah’s ark… 
 
-… hint: what is most in line with our general principles for the navGraph?
 
-diagram renderings
-Encampments, Tribes, Jerusalem modelled on Klosterneuburg
-3 Arks based on Dublin 117 (cf. also Heidelberg Sal IX 40)
-color: same red as graph except for colored elements in tribes diagram
-relative size: reflects their size in the manuscripts (i.e., one node in the Tribes diagram = same size of node in the graph)
-labels and texts: included, similar to labels in nodes
-
-Köln 2025.
-	Text in Diagrammen
-Diagramme in Schwarz
-nur 2 linienstärken
 
 Groups
 Funktion erklären, 2nd Layer
@@ -192,6 +164,7 @@ kings, governors, emperors: blue
 
 
 ## Second Layer [Andreas, Sina]
+### Introduction
 ### Technical Documentation & Workflow
 - SVG snippets derived from main NavGraph SVG Document and procesed by the pipeline described above
 - Individual Second Layer pages for each Group are created via a Jinja2 Template iterating over metadata taken from the superstructure
@@ -203,19 +176,6 @@ kings, governors, emperors: blue
 - Names, medallion size and line thickness were normalised 
 
 
- 2. Visual Language, Nodes and Texts
-The graph employs a consistent visual language. Figures/persons are represented with simple circular nodes. These nodes are rendered in red, with gender-distinguished labels: black for male figures and red for female ones. Nodes representing foundational or dynastic figures—such as Adam, Noah, David, and key monarchs—are displayed as double nodes, with an inner node equal in size to a standard single node. 
-Textual references are visualized as text icons. These appear in two sizes: smaller icons for person-specific texts, and larger, variably sized icons for extended narratives or thematic content. Labels for these icons are based on incipits from the critical Latin texts [link to critical edition?]. The icons are generally positioned as close as possible to their referents without disrupting the overall graph structure, and when feasible, they are aligned along the graph’s outer edges to emphasize the roll-like layout.
-Hovering over a node or text icon reveals a tooltip with a normalized English label or incipit. Clicking on these elements redirects the user to the “third layer” (official name?) of the edition, where detailed commentary and manuscript evidence are presented.
-3. Labels and Connections
-Labeling within the NavGraph follows a selected approach. Structural labels—such as those denoting world ages, king groups, prophets, and other offices—are preserved and rendered in Latin. They link to the respective part of the commentary when selected. Labels for Functional relationships (e.g., “uxor,” “concubina,” “fratres”) are generally omitted from the NavGraph, those relationships are represented by the connections lines 
-All connecting lines are red with their orientation reflecting different relational types. Vertical lines (lines connected vertically to nodes) represent parent-child relationships, while horizontal lines connect spouses or concubines. The central Linea Christi connecting Adam and Eve to Jesus Christ appears as a thicker red line, serving as a visual spine for the graph. Additional roles, such as priests, judges, kings or emperors may be indicated with additional lines framing the respective lineage.
-4. Diagrams and Visual Abstraction
-The four Diagrams (link to commentary) are embedded within the NavGraph as simplified placeholders rather than detailed reproductions. Based on manuscript exemplars—primarily Klosterneuburg for the Encampments, Tribes, and Jerusalem, and Dublin 117 (with reference to Heidelberg Sal IX 40) for the Arks—the diagrams retain core structural features but strip away unnecessary visual detail.
-The diagrams are rendered in black, with only two line weights used across all representations. Scale is maintained relative to the graph: a node in a diagram corresponds visually to a node in the NavGraph proper. 
-More visually detailed representations of the diagrams are presented in the second layer.
-5. Groups
-Within the NavGraph, semantic groups—in some but not all cases representing family relations or clusters such as prophets, apostles, or dynasties—are highlighted when the user hovers over them. Groups are drawn in a way to visually contain the corresponding nodes and text icons. Clicking the highlighted group links to the second layer of the visual edition.
 
 
 
