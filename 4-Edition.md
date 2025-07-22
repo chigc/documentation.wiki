@@ -70,11 +70,24 @@ Functionality:
 
 #### Connections 
 
-* `reflect relations`
-* `vertical lines` - parent-child relationships or succession 
-* `horizontal lines` -  spouses or concubines
-* `Linea Christi` - central, thicker line 
+
+* `reflect relations and roles`
+
+Direction: 
+
+* `vertical line connecting bottom of node to top of next`  - parent-child connections/succession 
+* `horizontal line connecting side of node to side of node` - spouse or concubine connections (EXCEPTION is the three husbands of Anna)` - line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
+
+Style: 
+* `thicker, central line` - Linea Christi 
 * `additional lines framing a lineage` - depiction of certain roles[e.g lineage of priests, judges, kings or emperors] 
+
+Color:
+* `red line` - general connection
+* `black line` -lines showing the order of the reign of the kings of Syria, lines of Este square, line between Anna and Hysmeria (sisters)
+* `yellow framing lines` - priests, judges
+* `blue framing lines` - kings, govenors, emperors
+
 
 #### Labels of Events and Connections 
 
@@ -104,61 +117,14 @@ Groups Within the NavGraph, semantic groups—in some but not all cases represen
     - resulting SVG export is processed via a _XProc/XSLT Pipeline_ to refine SVG Code and query metadata from central server
     - SVG and custom CSS are wrapped into a TEI-XML File (using _tei:xenoData_)
 
-Other Elements and labels 
-Horizontale Linien, Weltzeitalter, Labels für Abstammungsliniunen (Iudices…)
-structural labels
-Labels for lines of kings, emperors, governors, judges, priests, prophets, apostles, ages: red
-The following labels are not included as texts, but are represented visually through the type of connection: "uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", "sorores"
-Labels that refer to textual nodes should go
-We have to distinguish various categories of labels:
-Ages → keep 
-Groups of Kings / Prophets etc → keep
-relations ("uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", „sorores“): what to do with them? Right now they are not in the NavGraph. Do we want them? How to “follow the mss.”?
-option: show them where the most important manuscripts have them (?)
-Numbers → gone!
-Labels on diagrams → see diagrams discussion
-… do we have other types of labels?
-Should we normalise/abstract more? E.g. “...reges assyriores” into “Reges assyriores”
-Do we want to distinguish (for instance with colours) the different kinds of labels? Answer: no if none of the important mss. does it
-“Reges” and similar labels should be aligned vertically with the relevant line → @Elisa to check
-Sometimes connections and text nodes overlap: do we want this? Or should this be avoided?
 
 
 
 
 
-Groups
-Funktion erklären, 2nd Layer
-Sichtbarkeit der Gruppen diskutieren (nur on hover)
-Gruppen liegen u.U. übereinander (die vertikal unteren sind auf einer höheren Schicht)
-Connections
-Now the graph does not have labels distinguishing connection types. Is that ok so or…
-do we want to copy the labels we find in the manuscripts? 
-do we want to show different types of labels with different colours?
-do we want both textual labels and different colours?
-Concerning specifically conjugal connections…right now we have different options (also according to the mss.):
-adjacent nodes
-line connecting the sides of nodes
-no connection but labels (prima uxor…)
-no connection and no label
-Should there be a connection between the three Jesuses?
-What about prophet connections? Right now there is no connection. Do we want to use another connection colour instead? Or maybe another colour for the node itself? What about different colors for kings, judges, prophets and priests (connections and or nodes)?
-There are also connections that say „these two ruled at the same time“ —> e.g. „zigzag situation“. Do we need another solution for those?
-Siblings?
+
+
 	
-Dazu in der github Doku:
-connecting (center) lines
-parent-child connections: line connecting bottom of node to top of next
-spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
-lines showing the order of the reign of the kings of Syria: black line
-lines of Este square: black lines
-line between Anna and Hysmeria (sisters): black line
-thickness of lines: Linea christi as a thicker line (between the three Christ nodes resumes thin red line)
-color of lines: all red
-connecting (outer) lines
-priests: yellow
-judges: yellow
-kings, governors, emperors: blue
 
 
 
