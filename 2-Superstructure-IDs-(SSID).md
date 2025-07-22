@@ -63,14 +63,14 @@ ll/l; nn/n; s/ss
 > Jechonias uel Eliachim uel Joachim --> n-jeconias (formalized editorial name: Jechonias uel Eliachim uel Joachim) 
 
 6. Same person in different roles occurring in more than one medallion
-In the case of Christ
+> In the case of Christ <br/>
 > Christus Natus (Birth if Christ) --> n-natus (formalized editorial name: Christus natus) <br/>
 > Christus Puer (Christ as a child) --> n-puer (formalized editorial name: Christus puer) <br/>
 > Christus Passus (Crucified Christ) --> n-passus (formalized editorial name: Christus (passus)) <br/>
 > Christus resurgens (Ressurrected Christ) --> n-resurgens (formalized editorial name: Christus (resurgens)) <br/>
-In other cases, letters are added
-> Phares, placed on the Linea Christi --> n-phares
-> Phares, placed directly under his mother --> n-pharesA
+> In other cases, letters are added  <br/>
+> Phares, placed on the Linea Christi --> n-phares <br/>
+> Phares, placed directly under his mother --> n-pharesA <br/>
 
 7. Same person playing different roles; always in separate medallions, in MSS without a label (only Hely and St Joseph) - roles are attributed in camelCase:  <br/>
 > Eli, as a priest --> n-helyPontifex (formalized editorial name: Hely (pontifex)) <br/>
@@ -87,12 +87,12 @@ In other cases, letters are added
 >  Ophni et Phinees --> n-ophniPhinees
 
 10.  People, who occur in some MSS in one medallion and in other MSS have there own medallion each (or are missing), e.g ‘Heliseus alius Helias’ and ‘Eva et Adam’ - 
-> Eve, alone --> n-eua
-> Adam, alone --> n-adam
-> Adam and Eve in one medallion --> n-adamEua
-> Elisha, a prophet of Israel --> n-heliseus
-> Elija, a prophet of Israel -->  n-helias2
-> Elisha, the other Elijah, a prophet of Israel --> n-heliseusHelias2
+> Eve, alone --> n-eua <br/>
+> Adam, alone --> n-adam <br/>
+> Adam and Eve in one medallion --> n-adamEua <br/>
+> Elisha, a prophet of Israel --> n-heliseus <br/>
+> Elija, a prophet of Israel -->  n-helias2 <br/>
+> Elisha, the other Elijah, a prophet of Israel --> n-heliseusHelias2 <br/>
 
 (##Agnese - could you explain the Heliseus alius Helias' thing to me ? )
 ### Additional rules for textblocks
@@ -152,13 +152,11 @@ If other pictures are identified, those are given descriptive ID's in english su
 
 A list of all the identified iconographies and pictures can be found [here](https://gams-staging.uni-graz.at/o:chigc.listsuperstructure/sdef:TEI/get?mode=pictures).
 
-## Groups
+## Element Groups
 
-Unlike the other subset, the Groups set is not defined in the compendium per se.
-Rather, the groups are an editorial decision made by the project team, as it is clearer and easier to analyse and record the contents of the compendium in this way. For instance, these groups form the basis for the [second layer](https://github.com/chigc/documentation/wiki/4-Edition#second-layer) of the Visual Edition.
+Unlike the other subsets, the Element Groups are an editorial decision made by the project team. Element Groups comprise a section of the Compendium's graph (including both texts and nodes) for the purpose of breaking up the work for easier display in the critical apparatus. These Element Groups form the basis for the [second layer](https://github.com/chigc/documentation/wiki/4-Edition#second-layer) of the Visual Edition.
 
-The groups itself were formed by Team Tübingen based on various considerations: 
-1. Logical/genealogical grouping (e.g. Adam and Eve and their children)
-2.  Graphic/spatial coherency of the group (e.g. group of kings of Judah and Israel [grouped together] vs. groups of the kings of Judah and 
-Israel [divided into two for spatial reasons])
+The groups, based on the proximity and logical adherence of the elements, are either
+1. familial or dynastic groupings (e.g. Adam and Eve and their children)
+2. graphic/spatial groupings (e.g. group of kings of Judah and Israel [grouped together] vs. groups of the kings of Judah and Israel [divided into two for spatial reasons])
 
