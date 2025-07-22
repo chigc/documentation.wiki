@@ -5,9 +5,9 @@ Introtext
 # Visual Edition
 _Teaser text about the General Idea_
 
-## Navgraph 
+## Thirst Layer - The Navigational Graph
 
-The Navigational Graph (Navgraph) functions as the first layer of the visual edition. In this role, it not only functions as a high-level abstraction presenting the genealogic graph and corresponding textual elements not as transcriptions but as stylized icons, but also  as a navigational tool to navigate to the second and third layer, as well as the commentary. 
+The Navigational Graph (NavGraph) functions as the first layer of the visual edition. In this role, it not only functions as a high-level abstraction presenting the genealogic graph and corresponding textual elements not as transcriptions but as stylized icons, but also  as a navigational tool to navigate to the second and third layer, as well as the commentary. 
 
 The editorial aim is to foreground the structure and interconnections of the work rather than its paleographic or codicological details. 
 The labels assigned to nodes and textual components are drawn from a project-spanning [superstrucuture](https://github.com/chigc/documentation/wiki/2-Superstructure-IDs-(SSID)), ensuring consistency across the edition.
