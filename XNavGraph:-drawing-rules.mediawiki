@@ -45,19 +45,18 @@ List of rules we defined for the drawing of our NavGraph:
 ** color of node labels --> black for men, red for women
 
 * connecting (center) lines
-** parent-child connections: line connecting bottom of node to top of next
-** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
-** lines showing the order of the reign of the kings of Syria: black line
-** lines of Este square: black lines
-** line between Anna and Hysmeria (sisters): black line
-** thickness of lines: Linea christi as a thicker line (between the three Christ nodes resumes thin red line)
-** color of lines: all red
-
+** parent-child (or dynastic succession) connections: line connecting bottom of node to top of next
+** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anne and the Este square)
+** lines between the Kings of Judah and Kings of Israel showing which kings ruled at the same time: line connecting side of node to side of node
 
 * connecting (outer) lines
 ** priests
 ** judges
 ** kings, governors, emperors
+
+* color and thickness of lines
+** color: red
+** 3 sizes: Linea Christi is thickest, then outer connecting lines, then all other connectors
 
 
 
@@ -66,7 +65,7 @@ List of rules we defined for the drawing of our NavGraph:
 *** smaller size for texts describing a single biblical character
 ***larger size for "narrative" texts
 ** ?? how to build incipits 
-** ?? incipit color black/red
+** ?? incipit color
 ** ?? placement of text blocks around graph elements
 
 * structural labels
