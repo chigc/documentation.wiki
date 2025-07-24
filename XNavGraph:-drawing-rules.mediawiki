@@ -44,19 +44,20 @@ List of rules we defined for the drawing of our NavGraph:
 ** node labels --> taken from superstructure
 ** color of node labels --> black for men, red for women
 
-* connecting (center) lines
-** parent-child (or dynastic succession) connections: line connecting bottom of node to top of next
-** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anne and the Este square)
-** lines between the Kings of Judah and Kings of Israel showing which kings ruled at the same time: line connecting side of node to side of node
+* connecting lines
+** connectors (lines connecting two nodes)
+*** parent-child (or dynastic succession) connections: line connecting bottom of node to top of next
+*** spouse or concubine connections: line connecting side of node to side of node (EXCEPTION is the three husbands of Anne and the Este square)
+*** lines between the Kings of Judah and Kings of Israel showing which kings ruled at the same time: line connecting side of node to side of node
 
-* connecting (outer) lines
-** priests
-** judges
-** kings, governors, emperors
+** additional double (outer) lines touching the sides of the nodes for the following:
+*** priests
+*** judges (who have no central connecting line)
+*** kings, governors, emperors
 
-* color and thickness of lines
-** color: red
-** 3 sizes: Linea Christi is thickest, then outer connecting lines, then all other connectors
+** color and thickness of lines
+*** color: red
+*** 3 sizes: Linea Christi is thickest, then outer connecting lines, then all other connectors
 
 
 
