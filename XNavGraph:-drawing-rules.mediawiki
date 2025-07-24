@@ -55,9 +55,9 @@ List of rules we defined for the drawing of our NavGraph:
 
 
 * connecting (outer) lines
-** priests: yellow
-** judges: yellow
-** kings, governors, emperors: blue
+** priests
+** judges
+** kings, governors, emperors
 
 
 
@@ -72,12 +72,13 @@ List of rules we defined for the drawing of our NavGraph:
 * structural labels
 ** Labels for lines of kings, emperors, governors, judges, priests, prophets, apostles, ages: red
 ** The following labels are not included as texts, but are represented visually through the type of connection: "uxor", "coniuges", "concubina", "liber/libera", "ancilla", "fratres", "sorores"
+** "Tres uiri Anne" is included in order to clarify the nature of the relationship (otherwise they look like her sons)
 
 
 * diagram renderings
 ** Encampments, Tribes, Jerusalem modelled on Klosterneuburg
-** 3 Arks based on Dublin 117 (cf. also Heidelberg Sal IX 40)
-** color: same red as graph except for colored elements in tribes diagram
+** 2 Arks based on ....
+** color: black
 ** relative size: reflects their size in the manuscripts (i.e., one node in the Tribes diagram = same size of node in the graph)
 ** labels and texts: included, similar to labels in nodes
 
