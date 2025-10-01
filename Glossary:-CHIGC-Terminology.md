@@ -1,10 +1,10 @@
-Definition of terms used in the course of the project
+Definition of terms used in the course of the CHIGC project
 
 **2nd Layer** = Reached by clicking on the element groups (shown in gray when hovering) in the Navgraph. This layer (the pages for the element groups) displays an introduction to the content, an abstract representation of the relevant area of the canonic graph, a critical reading text for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts 
 
-**3rd Layer** = Reached by clicking on individual elements (nodes and text blocks) in the Navgraph, or clicking on the individual elements shown in the abstraction of the graph snippet on the 2nd layer. This layer (pages for individual elements) displays a critical reading text for the element and facsimile snippets showing the element as it appears in the annotated manuscripts
+**3rd Layer** = Reached by clicking on individual elements (nodes and text blocks) in the Navgraph, or clicking on the individual elements shown in the abstraction of the graph snippet on the 2nd layer. This layer (pages for individual elements) displays a critical reading text for the element and facsimile snippets showing the element as it appears in the annotated manuscripts. The 3rd layer can also be reached from the critical text, transcription and indices. 
 
-**Cadmus** = Annotation tool used to draw zones on manuscript facsimiles corresponding to elements in the superstructure (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles in transcription display) or exported as snippets of facsimiles displayed on the 2nd and 3rd layers.
+**Cadmus** = Annotation tool used to draw zones on manuscript facsimiles corresponding to elements in the superstructure (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles in transcription display) or exported as snippets of facsimiles displayed on the 2nd and 3rd layers. The Cadmus data is stored in the TEI documents of individual manuscripts. 
 
 **Connection** = Lines connecting two of the nodes in the Compendium's graph
 
@@ -54,7 +54,7 @@ Definition of terms used in the course of the project
 
 **Textual co-transmission** = Texts that appear together in the same manuscript (or on the same roll) as the Compendium
 
-**Transcription**
+**Transcription** = The transcriptions presented in the edition follow 
 
 **Version** --> see Graph Version, Text Version  [glossarinterner Link]
 
