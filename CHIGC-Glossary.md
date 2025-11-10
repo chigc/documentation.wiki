@@ -1,6 +1,6 @@
 # Definition of terms used in the course of the CHIGC project
 
-**Annotated Manuscript* = tbd (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
+**Annotated Manuscript** = tbd (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
 
 **2nd Layer** = Reached by clicking on the _element groups_ (shown in gray when hovering) in the _NavGraph_. The pages of this layer for the single _element groups_ display an introduction to the content, an abstract representation of the relevant area of the canonic graph, a _critical reading text_ for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts.
 
