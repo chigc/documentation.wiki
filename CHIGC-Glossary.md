@@ -40,13 +40,12 @@
 
 **Picture** = A pictorial or iconographical representation, that is, an image depicting a person, object, or scene. In the case of the Compendium pictures often appear within _nodes_ (especially those marking the six ages) but can also be placed next to the text block or node they illustrate.
 
-**Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed based on one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and a number roughly reflecting the dating of the manuscript (a lower number is an earlier manuscript).
+**Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed with a combination of, first, one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and, second, and a number roughly reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
-<span style="color:blue">**Sub-diagram** = [entry to be removed as we usually just say diagram, right?]</span>
 
-**Superstructure** = The sum of unique identifiers assigned to all elements that appear in all witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures. Also, further information on the elements is collected and centralized here (authority file identifiers, canonized labels for elements, etc.).
+**Superstructure** = The sum of unique identifiers assigned to all elements that appear in the witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures. Further information on the elements, moreover, is collected in the superstructure (authority file identifiers, canonized labels for elements, etc.).
 
-**TEI document** = <span style="color:blue">tbd (#1 - TEI file for manuscripts (containing, faksimile, zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, CaseStudies etc)</span>
+**TEI document** = <span style="color:blue">tbd (#1 - TEI file for manuscripts (containing facsimile zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, Case Studies etc)</span>
 
 **Text Version**
 
