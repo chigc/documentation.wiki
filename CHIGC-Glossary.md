@@ -1,6 +1,6 @@
 # Definition of terms used in the course of the CHIGC project
 
-**Annotated Manuscript** = tbd (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
+**Annotated Manuscript** = <span style="color:blue">tbd (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).</span>
 
 **2nd Layer** = Reached by clicking on the _element groups_ (shown in gray when hovering) in the _NavGraph_. The pages of this layer for the single _element groups_ display an introduction to the content, an abstract representation of the relevant area of the canonic graph, a _critical reading text_ for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts.
 
@@ -10,9 +10,9 @@
 
 **Connection** = Lines connecting the _nodes_ in the Compendium's _graph_.
 
-**Critical text**
+**Critical text** = <span style="color:blue">tbd</span>
 
-**Critical reading text**
+**Critical reading text** = <span style="color:blue">tbd</span>
 
 **Diagram** = A schematic (as opposed to pictorial --> see _Picture_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
@@ -42,11 +42,11 @@
 
 **Siglum** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed based on one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and a number roughly reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
-**Sub-diagram** = [entry to be removed as we usually just say diagram]
+<span style="color:blue">**Sub-diagram** = [entry to be removed as we usually just say diagram, right?]</span>
 
 **Superstructure** = The sum of unique identifiers assigned to all elements that appear in all witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures. Also, further information on the elements is collected and centralized here (authority file identifiers, canonized labels for elements, etc.).
 
-**TEI document** = tbd (#1 - TEI file for manuscripts (containing, faksimile, zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, CaseStudies etc)
+**TEI document** = <span style="color:blue">tbd (#1 - TEI file for manuscripts (containing, faksimile, zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, CaseStudies etc)</span>
 
 **Text Version**
 
