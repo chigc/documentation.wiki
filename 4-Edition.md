@@ -115,8 +115,22 @@ Color:
 2. Redrawing of Graph in Adobe Illustrator (SVG)
 3. SVG Export
 4. Processing of SVG ia a _XProc/XSLT Pipeline_ to refine SVG Code and query metadata from central server
-5. SVG and custom CSS are wrapped into a TEI-XML File (using _tei:xenoData_)
+5. SVG and custom CSS are wrapped into a HTML file
 
+### Implementation
+
+For the implementation in the digital edition on [GAMS](https://gams.uni-graz.at) three files are used: 
+* TEI-File as object, containing the metadata, the general introduction and the "How To" of the navigational graph
+* HTML-File as HTML datastream, containing the SVG with the necessary CSS; This data is embedded on the webpage and can be downloaded as well
+* SVG-File as datastream, that can be downloaded
+
+**Styling and Functionality**
+
+* Overall styling of the navigational graph and highlighting functionalities --> embedded CSS in the HTML file
+* Linking to other Layers and sites --> XSLT 
+* Zooming, panning, reseting --> JavaScript
+
+  
 
 ## Second Layer [Andreas, Sina]
 ### Introduction
