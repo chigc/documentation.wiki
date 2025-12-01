@@ -127,7 +127,7 @@ For the implementation in the digital edition on [GAMS](https://gams.uni-graz.at
 **Styling and Functionality**
 
 * Overall styling of the navigational graph and highlighting functionalities --> embedded CSS in the HTML file
-* Linking to other Layers and sites --> XSLT 
+* Linking to other Layers and sites and embedding in the GAMS layout --> XSLT 
 * Zooming, panning, reseting --> JavaScript
 
   
@@ -138,11 +138,27 @@ For the implementation in the digital edition on [GAMS](https://gams.uni-graz.at
 - SVG snippets derived from main NavGraph SVG Document and procesed by the pipeline described above
 - Individual Second Layer pages for each Group are created via a Jinja2 Template iterating over metadata taken from the superstructure
 
+### Implementation
+For the implementation in the digital edition on [GAMS](https://gams.uni-graz.at) every second layer group is stored in a separate TEI file to create one TEI-object per group on ingest.
+
+**Styling and Functionality**
+Group representation as SVG --> SVG and the CSS embedded in xenoData elements in TEI and retrieved with XSLT
+Zooming of SVG --> JavaScript
+Linking to other layers and sites and  overall styling --> XSLT
+Critical Text and Translation --> Textsnippets retrieved from resp. Supsites/Objects and embedded;
+List of Manuscripts --> Images retrieved from IIIF via dedicated query and XSLT; general Data in TEI file 
+Viewer --> OpenSeadragon
+Group items --> general data in TEI file; linking added via XSLT; color-coding based on Text list
+
+
+
 ### Structural Variants: Adam and Eve [Lennart]
 - Drawing of the local structural variants in miro based on our art-historic manuscript groups
 - Structural elements include variations of medallion size, shape and connection lines  
 - Red for necessary structural elements, grey for additionally occurring variants within a given group 
 - Names, medallion size and line thickness were normalised 
+
+
 
 
 ## Third Layer [Jakob]
@@ -151,3 +167,4 @@ For the implementation in the digital edition on [GAMS](https://gams.uni-graz.at
 
 ## Critical Text [Agnese, Roman]
 ## Translation 
+***
