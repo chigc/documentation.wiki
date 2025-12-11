@@ -89,29 +89,29 @@ Direction:
 
 * `vertical line connecting bottom of node to top of next`  - parent-child connections/succession 
 * `horizontal line connecting side of node to side of node` - spouse or concubine connections (EXCEPTION is the three husbands of Anna)` - line connecting side of node to side of node (EXCEPTION is the three husbands of Anna)
+* in order to facilitate a legible and visually pleasing layout, connections lines do not have to connect to nodes on the precise top, bottom or side points but the respective quadrant of the circular node shape
 
 Style: 
 * `thicker, central line` - Linea Christi 
-* `additional lines framing a lineage` - depiction of certain roles[e.g lineage of priests, judges, kings or emperors] 
+* `additional medium-strength lines framing a lineage` - depiction of certain roles[e.g lineage of priests, judges, kings or emperors] 
+* 'thin lines' - all other connections
 
 Color:
-* `red line` - general connection
-* `black line` -lines showing the order of the reign of the kings of Syria, lines of Este square, line between Anna and Hysmeria (sisters)
-* `yellow framing lines` - priests, judges
-* `blue framing lines` - kings, govenors, emperors
-
+* `red line` - All connections
 
 #### Labels of Events and Connections 
 
 * `follows a selected approach` 
-* `Structural labels [e.g. ages, prophets,..]` -  rendered in Latin. They link to the respective part of the commentary when selected. 
+* `Structural labels [e.g. ages, prophets,..]` -  rendered in Latin. They link to the respective part of the commentary when selected.
+    * as of 2025 there is no critical texts available for the structural labels so they follow the CCC29 manuscript and will be replaced at a later point when the critical text is available  
 * `Labels for Functional relationships` (e.g., “uxor,” “concubina,” “fratres”)` - omitted from the NavGraph
 
 #### Diagrams
 
-* `simplified` 
+* `simplified abstracted forms` 
 * `rendered in black, with only two line weights used across all representations`
 * `Scale is relative to the graph` -  a node in a diagram corresponds visually to a node in the NavGraph proper
+* include text labels within diagrams
 
 #### Groups
 
