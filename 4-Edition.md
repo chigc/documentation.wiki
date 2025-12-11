@@ -145,6 +145,35 @@ For the implementation in the digital edition on [GAMS](https://gams.uni-graz.at
 
 ## Second Layer [Andreas, Sina]
 ### Introduction
+The Group View constitutes the second layer of the digital edition and provides a structured overview of each group or cluster of medallions and persons represented within the Navigational Graph.
+Groups may be defined by familial relations, descent, or other forms of semantic or structural association (e.g., prophets, dynasties, or apostolic clusters).
+
+Each Group View page gathers all edition components related to a specific group, offering both textual and visual access to its representation across the manuscripts.
+
+### Structure of the Group View Page
+Each Page consists of the following modules. If modules are not relevant for a given group (e.g. if the Group does not contain text elements) they can be omitted.
+#### 1. Introductory Text
+* A short contextual introduction that outlines the role and significance of the group within the overall work.
+* This section situates the group within the genealogical or thematic framework and provides references to related commentary sections.
+#### 2. NavGraph Snippet
+* A focused excerpt of the Navigational Graph is provided as an SVG illustration.
+* This visualization isolates the relevant segment of the larger graph, allowing users to see the group’s internal composition.
+* The snippet follows the same methodology and rules as the main Navigational Graph.
+#### 3. Texts (Critical Texts)
+* Following the visual representation, the page presents the corresponding passages from the critical text edition.
+* These are reproduced without the critical apparatus but include links to the full textual edition for detailed examination and variant readings.
+#### 4. Translation
+* tbd
+#### 5. Graph Versions
+* For each group, the graphical realizations found in the digitized manuscripts are collected and displayed.
+* These CADMUS snippets (is that process documented somewhere) are organized according to their respective Graph Version classification (see explanation of Graph Versions).
+* The section allows direct visual comparison of how the same group is represented across manuscript witnesses.
+* Links to the respective Manuscript in the database are also included.
+#### 6. Group Items
+* A comprehensive list enumerates all items—nodes and texts—belonging to the group.
+* Each entry links to its individual item page (third layer) for further detail.
+* This list also includes additional nodes and texts that are not part of the main Navigational Graph but appear in additional manuscripts, ensuring a complete record of all elements attributed to the group in all surveyed documents.
+
 ### Technical Documentation & Workflow
 - SVG snippets derived from main NavGraph SVG Document and procesed by the pipeline described above
 - Individual Second Layer pages for each Group are created via a Jinja2 Template iterating over metadata taken from the superstructure
