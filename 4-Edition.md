@@ -28,6 +28,9 @@ The graph employs a consistent visual language.
 
 * `persons and figures`
 
+Positioning:
+* Positions of nodes and their spatial relations between each other generally follows the layout of Klosterneuburg manuscript (Version 1)
+
 Nodetypes: <br7> 
 
 * `double circular nodes rendered in red` -  persons starting ages or,  lines of kings,  four christ nodes, node of hysmeria, node of anna 
@@ -35,12 +38,17 @@ Nodetypes: <br7>
 
 Nodelabels: <br/> 
 
-* `gender-distinguished` - black for malesand,  red for females. 
-* `follow Latin orthography`
+* `gender-distinguished` - black for males,  red for females. 
+* `orthography follows critical text`
+* two possible font sizes depending on label length and available space
+* Labels shorted using ellipses in some cases
+* full label is always present in tooltip
 
 Functionality: <br/>
 
-* `hovereffect` - tooltip with a normalized English label or incipit; node-text connection if existing <br/>
+* `hovereffect` 
+    * tooltip containing full Latin and English label
+    * if a related text exist (e.g. the text "On Seth" when hovering over the Seth node) it will become highlighted
 * `clickable` - links to third layer of the node 
 
 
@@ -56,17 +64,20 @@ Icontypes:
 Textlabels: 
 
 * `based on incipits from the` [critical Latin texts](https://gams-staging.uni-graz.at/o:chigc.critical-text).
-* `shortened if necessary`
+* `shortened if necessary` (full incipit always present in tooltip)
 
 Positioning:
-
-* `as close as possible to their referents without disrupting the overall graph structure` 
-* `aligned along the graph’s outer edges to emphasize the roll-like layout` 
-* `as far from other texticons as possible`
+* position does not mimic positions of texts in original manuscripts 
+* is determined by editorial and pragmatic guidelines:
+    * `as close as possible to their referents without disrupting the overall graph structure` 
+    * `aligned along the graph’s outer edges to emphasize the roll-like layout` 
+    * `as far from other texticons as possible`
 
 Functionality: 
 
-* `hovereffect` - tooltip with a normalized English label or incipit; node-text connection if existing <br/>
+* `hovereffect` 
+    * tooltip containing full Latin and English label
+    * if a related Node exist (e.g. the Seth node when hovering over the text "On Seth" ) it will become highlighted
 * `clickable` - links to third layer of the text 
 
 #### Connections 
