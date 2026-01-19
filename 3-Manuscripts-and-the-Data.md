@@ -36,7 +36,7 @@ _2. Related texts that are not the Compendium:_
 > * Philadelphia, Free Library, Rare Book Department, Lewis E 202(continuation by Alban) 
 > * Oxford, Bodleian Library, Ms Bodley 302 (diagrams and related text but no Compendium) 
 > * Eichstätt, Universitätsbibliothek, Cod. st 205
-> * München, Bayerische Staatsbibliothek, Clm 28514; Berlin, Staatsbibliothek, Ms. germ. fol. 947 (Johannes von Utino: Chronica de aetate mundi) 
+> * München, Bayerische Staatsbibliothek, Clm 28514; Berlin, Staatsbibliothek, Ms. germ. fol. 595 (german chronicle) 
 > * Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 110 (Kurze Bibel III by Petrus Rosenheim) 
 > * New Haven, Yale University, Beinecke Library MS 712.239 (French chronicle)
 > * Schlägl, Cod. Pl. 67; St Gallen, Stiftsbibliothek VadSlg Ms. 1000 (Utino) 
