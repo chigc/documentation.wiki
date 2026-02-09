@@ -1,12 +1,14 @@
 # Definition of terms used in the course of the CHIGC project
 
-**Annotated Manuscript** = <span style="color:blue">tbd (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).</span>
+**Annotated Manuscript** = <span style="background-color: lightgrey;">tbd</span> (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
 
 **2nd Layer** = Reached by clicking on the _element groups_ (shown in gray when hovering) in the _NavGraph_. The pages of this layer for the single _element groups_ display an introduction to the content, an abstract representation of the relevant area of the canonic graph, a _critical reading text_ for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts.
 
 **3rd Layer** = Reached by clicking on individual _elements_ (_nodes_ and _text blocks_) in the _NavGraph_, or clicking on the individual elements shown in the abstraction of the graph snippet on the _2nd layer_. The pages of this layer for individual elements display a _critical reading text_ for the element and facsimile snippets showing the element as it appears in the annotated manuscripts. The 3rd layer can also be reached from the _critical text_, transcription and indices. 
 
 **Cadmus** = Annotation tool used to draw zones on manuscript facsimiles (--> _annotated manuscripts_) corresponding to elements defined in the _superstructure_ (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles / transcription display) or exported as snippets of facsimiles displayed on the _2nd layer_ and _3rd layer_. The Cadmus data is stored in the TEI documents of individual manuscripts. 
+
+**Caption** - to be discussed: do we use this term and should it be explained here?
 
 **Connection** = Lines connecting the _nodes_ in the Compendium's _graph_.
 
