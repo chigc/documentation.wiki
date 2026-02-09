@@ -1,6 +1,6 @@
 # Definition of terms used in the course of the CHIGC project
 
-**Annotated Manuscript** = <span style="background-color: lightgrey;">tbd</span> (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
+**Annotated Manuscript** = <span style="background-color: lightgrey;">**tbd**</span> (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
 
 **2nd Layer** = Reached by clicking on the _element groups_ (shown in gray when hovering) in the _NavGraph_. The pages of this layer for the single _element groups_ display an introduction to the content, an abstract representation of the relevant area of the canonic graph, a _critical reading text_ for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts.
 
@@ -8,13 +8,13 @@
 
 **Cadmus** = Annotation tool used to draw zones on manuscript facsimiles (--> _annotated manuscripts_) corresponding to elements defined in the _superstructure_ (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles / transcription display) or exported as snippets of facsimiles displayed on the _2nd layer_ and _3rd layer_. The Cadmus data is stored in the TEI documents of individual manuscripts. 
 
-**Caption** - to be discussed: do we use this term and should it be explained here?
+**Caption** - **to be discussed**: do we use this term and should it be explained here?
 
 **Connection** = Lines connecting the _nodes_ in the Compendium's _graph_.
 
-**Critical text** = <span style="color:blue">tbd</span>
+**Critical text** = <span style="color:blue">**tbd**</span>
 
-**Critical reading text** = <span style="color:blue">tbd</span>
+**Critical reading text** = <span style="color:blue">**tbd**</span>
 
 **Diagram** = A schematic (as opposed to pictorial --> see _Picture_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
@@ -47,7 +47,7 @@
 
 **Superstructure** = The sum of unique identifiers assigned to all elements that appear in the witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures. Further information on the elements, moreover, is collected in the superstructure (authority file identifiers, canonized labels for elements, etc.).
 
-**TEI document** = <span style="color:blue">tbd (#1 - TEI file for manuscripts (containing facsimile zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, Case Studies etc)</span>
+**TEI document** = <span style="color:blue">**tbd** (#1 - TEI file for manuscripts (containing facsimile zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, Case Studies etc)</span>
 
 **Text Version**
 
