@@ -6,7 +6,7 @@
 
 **3rd Layer** = Reached by clicking on individual _elements_ (_nodes_ and _text blocks_) in the _NavGraph_, or clicking on the individual elements shown in the abstraction of the graph snippet on the _2nd layer_. The pages of this layer for individual elements display a _critical reading text_ for the element and facsimile snippets showing the element as it appears in the annotated manuscripts. The 3rd layer can also be reached from the _critical text_, transcription and indices. 
 
-**Cadmus** = Annotation tool used to draw zones on manuscript facsimiles (--> _annotated manuscripts_) corresponding to elements defined in the _superstructure_ (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles / transcription display) or exported as snippets of facsimiles displayed on the _2nd layer_ and _3rd layer_. The Cadmus data is stored in the TEI documents of individual manuscripts. 
+**Cadmus** = Annotation tool used to draw zones on manuscript facsimiles ( → _annotated manuscripts_) corresponding to elements defined in the _superstructure_ (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles / transcription display) or exported as snippets of facsimiles displayed on the _2nd layer_ and _3rd layer_. The Cadmus data is stored in the TEI documents of individual manuscripts. 
 
 **Caption** - **to be discussed**: do we use this term and should it be explained here?
 
@@ -16,7 +16,7 @@
 
 **Critical reading text** = <span style="color:blue">**tbd**</span>
 
-**Diagram** = A schematic (as opposed to pictorial --> see _Picture_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
+**Diagram** = A schematic (as opposed to pictorial → see _Picture_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
 **Diagrammatic co-transmission** = Diagrams that are transmitted together in the same manuscript or on the same roll as the Compendium.
 
@@ -34,7 +34,7 @@
 
 **Manuscript Group** = A group of manuscripts that, given shared visual features (layout and design), are clearly related.
 
-**Medaillon** --> see _Node_
+**Medaillon**  → see _Node_
 
 **Navigational Graph, NavGraph** = Critical visual representation of the work based on the synthesis of various witnesses. This 1st layer gives access to _element groups_ discussed on the _2nd layer_ and single _elements_ on the _3rd layer_ of the _visual edition_. The current NavGraph represents the "standard version" of the Compendium Historiae (Short Text Version, Graph Version I).
 
@@ -65,6 +65,6 @@
 
 **Transcription** = Semi-diplomatic transcriptions of single manuscripts to be shown with the _annotated manuscript_ facsimiles and used on the _2nd layer_ and _3rd layer_. 
 
-**Version** --> see _graph version_, _text version_.
+**Version**  → see _graph version_, _text version_.
 
-**Visual edition** = Traditionally, scholarly editions are text-centric editions (--> _critical text_). But the Compendium is essentially a "visual" work. The visual edition first of all is the critical representation of the visual structure (and all elements of the work), the so called "_Navigational Graph_". From this 1st layer of the edition users get to a _2nd layer_ (dealing with sections of the work, _element groups_) and to a _3rd layer_ (dealing with all single elements).  
+**Visual edition** = Traditionally, scholarly editions are text-centric editions ( → _critical text_). But the Compendium is essentially a "visual" work. The visual edition first of all is the critical representation of the visual structure (and all elements of the work), the so called "_Navigational Graph_". From this 1st layer of the edition users get to a _2nd layer_ (dealing with sections of the work, _element groups_) and to a _3rd layer_ (dealing with all single elements).  
