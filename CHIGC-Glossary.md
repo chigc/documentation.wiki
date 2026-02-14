@@ -34,11 +34,11 @@
 
 **Manuscript Group** = A group of manuscripts that, given shared visual features (layout and design), are clearly related.
 
-**Medaillon**  → see _Node_
+**Medaillon**  → see <a href="#node">_Node_</a>
 
 **Navigational Graph, NavGraph** = Critical visual representation of the work based on the synthesis of various witnesses. This 1st layer gives access to _element groups_ discussed on the _2nd layer_ and single _elements_ on the _3rd layer_ of the _visual edition_. The current NavGraph represents the "standard version" of the Compendium Historiae (Short Text Version, Graph Version I).
 
-**Node** = The circles or "_medaillons_" in the Compendium's _graph_ that stand for single biblical figures.
+**<a name="node">Node</a>** = The circles or "_medaillons_" in the Compendium's _graph_ that stand for single biblical figures.
 
 **Picture** = A pictorial or iconographical representation, that is, an image depicting a person, object, or scene. In the case of the Compendium pictures often appear within _nodes_ (especially those marking the six ages) but can also be placed next to the text block or node they illustrate.
 
