@@ -1,6 +1,6 @@
 # Definition of terms used in the course of the CHIGC project
 
-**<a name="annotatedms">Annotated Manuscript</a>** = <span style="background-color: lightgrey;">**tbd**</span> (Zones for elements as marked up in the TEI doc through the cadmus tool, showed in the manuscript view, snippets used on the 2nd and 3rd layer).
+**<a name="annotatedms">Annotated Manuscript Images</a>** = For some manuscripts we provide annotated images in the edition. The annotations are stored in the TEI document in the <facsimile> section. The section stores zones drawn on the manuscript image using the Cadmus tool, and a reference to a corresponding superstructure identifier. Using the superstrucuter identifier a zone in a manuscript image can be lined to a transcription in the manuscript view, and can be displayed as snippets on the 2nd and 3rd layer.
 
 **<a name="">2nd Layer</a>** = Reached by clicking on the _element groups_ (shown in gray when hovering) in the _NavGraph_. The pages of this layer for the single _element groups_ display an introduction to the content, an abstract representation of the relevant area of the canonic graph, a _critical reading text_ for all the texts in the group, and facsimile snippets showing the group as it appears in the annotated manuscripts.
 
