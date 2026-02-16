@@ -47,7 +47,7 @@
 
 **<a name="">Superstructure</a>** = The sum of unique identifiers assigned to all elements that appear in the witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures. Further information on the elements, moreover, is collected in the superstructure (authority file identifiers, canonized labels for elements, etc.).
 
-**<a name="">TEI document</a>** = <span style="color:blue">**tbd** (#1 - TEI file for manuscripts (containing facsimile zones, msDesc, transcription), #2 - TEI files for critical text, #3 other (NavGraph, Case Studies etc)</span>
+**<a name="">TEI document</a>** = Within the edition, we use the standard of the Text Encoding Initiative (TEI) for data storage and long-term preservation. TEI documents are primarily used to store textual data, such as the critical text, transcriptions, manuscript descriptions, various indices, the commentary, and similar materials. Additionally, we use TEI to store the NavGraph, the second layer, and the coordinates of the zones annotated with Cadmus within the TEI document, together with the manuscript description.
 
 **<a name="textversion">Text Version</a>**
 
