@@ -6,7 +6,7 @@
 
 **<a name="">3rd Layer</a>** = Reached by clicking on individual _elements_ (_nodes_ and _text blocks_) in the _NavGraph_, or clicking on the individual elements shown in the abstraction of the graph snippet on the _2nd layer_. The pages of this layer for individual elements display a _critical reading text_ for the element and facsimile snippets showing the element as it appears in the annotated manuscripts. The 3rd layer can also be reached from the _critical text_, transcription and indices. 
 
-**<a name="">Cadmus</a>** = Annotation tool used to draw zones on manuscript facsimiles ( → _<a href="annotatedms">annotated manuscripts</a>_) corresponding to elements defined in the _superstructure_ (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles / transcription display) or exported as snippets of facsimiles displayed on the _2nd layer_ and _3rd layer_. The Cadmus data is stored in the TEI documents of individual manuscripts. 
+**<a name="">Cadmus</a>** = Annotation tool used to draw zones on manuscript facsimiles ( → _<a href="#annotatedms">annotated manuscripts</a>_) corresponding to elements defined in the _superstructure_ (text blocks, nodes, diagrams, element groups). These zones are displayed either as colored shapes linked to the transcription (on the manuscript facsimiles / transcription display) or exported as snippets of facsimiles displayed on the _2nd layer_ and _3rd layer_. The Cadmus data is stored in the TEI documents of individual manuscripts. 
 
 **<a name="">Caption</a>** - **to be discussed**: do we use this term and should it be explained here?
 
