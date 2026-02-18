@@ -28,7 +28,7 @@
 
 **<a name="graphversion">Graph Version</a>** = A specific _graph structure_ that is well represented in the Compendium tradition.
 
-**<a name="interpolation">Interpolation</a>** = Within the Compendium, an interpolation is the addition of text blocks introducing new content to the Short Text Version (see _<a href="textversion">Text Version</a>_.
+**<a name="interpolation">Interpolation</a>** = Within the Compendium, an interpolation is the addition of text blocks introducing new content to the Short Text Version (see _<a href="textversion">Text Version</a>_).
 
 **<a name="">Label</a>** = A textual _element_ that is not a text block or the content of a node. Often written in the manuscripts in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age or serve other purposes. The _superstructure_ currently does not include identifiers for labels. Nor are they regarded on the _3rd layer_ pages.
 
