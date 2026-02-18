@@ -12,9 +12,7 @@
 
 **<a name="">Connection</a>** = Lines connecting the _nodes_ in the Compendium's _graph_.
 
-**<a name="criticaltext">Critical text</a>** = <span style="color:blue">**tbd**</span>
-
-**<a name="">Critical reading text</a>** = <span style="color:blue">**tbd**</span>
+**<a name="">Critical text</a>** = The critical text is normalized and standardized text of the Short Text Version established through a critical examination, comparison, and evaluation of a selection of early manuscript witnesses of the Compendium, accompanied by a detailed documentation of textual variants and sources.
 
 **<a name="">Diagram</a>** = A schematic (as opposed to pictorial → see _<a href="picture">Picture</a>_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
@@ -30,6 +28,8 @@
 
 **<a name="graphversion">Graph Version</a>** = A specific _graph structure_ that is well represented in the Compendium tradition.
 
+**<a name="">Interpolation</a>** = Within the Compendium, an interpolation is the addition of text blocks introducing new content to the Short Text Version.
+
 **<a name="">Label</a>** = A textual _element_ that is not a text block or the content of a node. Often written in the manuscripts in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age or serve other purposes. The _superstructure_ currently does not include identifiers for labels. Nor are they regarded on the _3rd layer_ pages.
 
 **<a name="">Manuscript Group</a>** = A group of manuscripts that, given shared visual features (layout and design), are clearly related.
@@ -42,8 +42,9 @@
 
 **<a name="picture">Picture</a>** = A pictorial or iconographical representation, that is, an image depicting a person, object, or scene. In the case of the Compendium pictures often appear within _nodes_ (especially those marking the six ages) but can also be placed next to the text block or node they illustrate.
 
-**<a name="">Siglum</a>** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed with a combination of, first, one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and, second, and a number roughly reflecting the dating of the manuscript (a lower number is an earlier manuscript).
+**<a name="">Reading text</a>** = The reading text is the critical text without critical apparatus.
 
+**<a name="">Siglum</a>** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed with a combination of, first, one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and, second, and a number roughly reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
 **<a name="">Superstructure</a>** = The sum of unique identifiers assigned to all elements that appear in the witnesses of the Compendium: nodes, texts, groups of elements, sub-diagrams, and pictures. Further information on the elements, moreover, is collected in the superstructure (authority file identifiers, canonized labels for elements, etc.).
 
@@ -51,11 +52,11 @@
 
 **<a name="textversion">Text Version</a>**
 
- * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses K, C, C2, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
+ * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses C2, K, W, C, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
 
  * Interpolated Text Version = Short Text Version plus additional text blocks (see Interpolation).
 
- * Long Text Version = Short Text Version or Interpolated Text in which all text blocks have additional text.
+ * Long Text Version = Short Text Version or Interpolated Text Version in which all text blocks have additional text.
 
  * Extended Text Version = Short, Interpolated, or Long Version that has been extended to a chronicle that continues after the life of Christ.
 
