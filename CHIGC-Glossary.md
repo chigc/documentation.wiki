@@ -54,7 +54,7 @@
 
  * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses C2, K, W, C, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
 
- * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="interpolation">Interpolation</a>_).
+ * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="#user-content-interpolation">Interpolation</a>_).
 
  * Long Text Version = Short Text Version or Interpolated Text Version in which all text blocks have additional text.
 
