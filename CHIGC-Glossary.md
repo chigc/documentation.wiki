@@ -14,7 +14,7 @@
 
 **<a name="criticaltext">Critical text</a>** = The critical text is normalized and standardized text of the Short Text Version established through a critical examination, comparison, and evaluation of a selection of early manuscript witnesses of the Compendium, accompanied by a detailed documentation of textual variants and sources.
 
-**<a name="">Diagram</a>** = A schematic (as opposed to pictorial → see _<a href="picture">Picture</a>_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
+**<a name="">Diagram</a>** = A schematic (as opposed to pictorial → see _<a href="#picture">Picture</a>_) representation. Examples are figures showing cross-sections of the Ark, the 42 encampments of the Tribes of Israel in the desert, 12 Tribes of Israel around the Tabernacle, and a plan of the city of Jerusalem.
 
 **<a name="">Diagrammatic co-transmission</a>** = Diagrams that are transmitted together in the same manuscript or on the same roll as the Compendium.
 
@@ -28,7 +28,7 @@
 
 **<a name="graphversion">Graph Version</a>** = A specific _graph structure_ that is well represented in the Compendium tradition.
 
-**<a name="interpolation">Interpolation</a>** = Within the Compendium, an interpolation is the addition of text blocks introducing new content to the Short Text Version (see _<a href="textversion">Text Version</a>_).
+**<a name="interpolation">Interpolation</a>** = Within the Compendium, an interpolation is the addition of text blocks introducing new content to the Short Text Version (see _<a href="#textversion">Text Version</a>_).
 
 **<a name="">Label</a>** = A textual _element_ that is not a text block or the content of a node. Often written in the manuscripts in red, these elements usually clarify relationships (wife, concubine, etc.) but can also declare the end of an age or serve other purposes. The _superstructure_ currently does not include identifiers for labels. Nor are they regarded on the _3rd layer_ pages.
 
@@ -42,7 +42,7 @@
 
 **<a name="picture">Picture</a>** = A pictorial or iconographical representation, that is, an image depicting a person, object, or scene. In the case of the Compendium pictures often appear within _nodes_ (especially those marking the six ages) but can also be placed next to the text block or node they illustrate.
 
-**<a name="">Reading text</a>** = The reading text is the _<a href="criticaltext">critical text</a>_ without critical apparatus.
+**<a name="">Reading text</a>** = The reading text is the _<a href="#criticaltext">critical text</a>_ without critical apparatus.
 
 **<a name="">Siglum</a>** = The unique combination of letters and numbers designating a manuscript witness of the Compendium in the database. Sigla are formed with a combination of, first, one or two letters associated with the city of the archive (B = Berlin, Bm = Baltimore, Bn = Bremen, Bo = Bologna, etc.) and, second, and a number roughly reflecting the dating of the manuscript (a lower number is an earlier manuscript).
 
@@ -54,7 +54,7 @@
 
  * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses C2, K, W, C, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
 
- * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="#user-content-interpolation">Interpolation</a>_).
+ * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="#interpolation">Interpolation</a>_).
 
  * Long Text Version = Short Text Version or Interpolated Text Version in which all text blocks have additional text.
 
@@ -66,6 +66,6 @@
 
 **<a name="">Transcription</a>** = Semi-diplomatic transcriptions of single manuscripts to be shown with the _annotated manuscript_ facsimiles and used on the _2nd layer_ and _3rd layer_. 
 
-**<a name="">Version</a>**  → see _<a href="graphversion">graph version</a>_, _<a href="textversion">text version</a>_.
+**<a name="">Version</a>**  → see _<a href="#graphversion">graph version</a>_, _<a href="#textversion">text version</a>_.
 
-**<a name="">Visual edition</a>** = Traditionally, scholarly editions are text-centric editions ( → _<a href="criticaltext">critical text</a>_). But the Compendium is essentially a "visual" work. The visual edition first of all is the critical representation of the visual structure (and all elements of the work), the so called "_Navigational Graph_". From this 1st layer of the edition users get to a _2nd layer_ (dealing with sections of the work, _element groups_) and to a _3rd layer_ (dealing with all single elements).  
+**<a name="">Visual edition</a>** = Traditionally, scholarly editions are text-centric editions ( → _<a href="#criticaltext">critical text</a>_). But the Compendium is essentially a "visual" work. The visual edition first of all is the critical representation of the visual structure (and all elements of the work), the so called "_Navigational Graph_". From this 1st layer of the edition users get to a _2nd layer_ (dealing with sections of the work, _element groups_) and to a _3rd layer_ (dealing with all single elements).  
