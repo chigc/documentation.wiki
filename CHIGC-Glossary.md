@@ -56,9 +56,9 @@
 
  * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="#interpolation">Interpolation</a>_).
 
- * Long Text Version = Short Text Version or Interpolated Text Version in which all text blocks have additional text.
+ * Long Text Version = Short Text Version or Interpolated Text Version in which text blocks have additional text.
 
- * Extended Text Version = Short, Interpolated, or Long Version that has been extended to a chronicle that continues after the life of Christ.
+ * Extended Compendium = Short, Interpolated, or Long Version that has been extended to a chronicle that continues after the life of Christ.
 
 **<a name="">Text Block</a>** = A small section of the Compendium's text, almost always describing a single person, with some exceptions. Usually associated with a _node_ these short texts are visually formatted as small "blocks" so as to fit into the Compendium's graphic structure.
 
