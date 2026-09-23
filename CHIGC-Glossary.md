@@ -52,7 +52,7 @@
 
 **<a name="textversion">Text Version</a>**
 
- * Short Text Version = The shortest, and probably earliest, version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses C2, K, W, C, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
+ * Short Text Version = The shortest version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses as, for example, C2, K, C, and Kö. All other versions (Interpolated, Long, Extended) are not stable, single texts found in a large number of manuscripts, but rather a set of highly variable additions and continuations added onto the Short Text Version.
 
  * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="#interpolation">Interpolation</a>_).
 
