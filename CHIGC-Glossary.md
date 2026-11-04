@@ -52,7 +52,7 @@
 
 **<a name="textversion">Text Version</a>**
 
- * Short Text Version = The shortest version of the Compendium's text, edited in the _critical text_ and attested in witnesses such as C2, K, C, and Kö. The other versions of the work (Interpolated, Expanded, or Extended) are recognizable by their characteristic types of modification, although their precise textual configurations vary across the manuscript tradition. Interpolations, expansions, and continuations may occur individually or in combination, and their content and extent could differ from witness to witness.
+ * Short Text Version = The shortest version of the Compendium's text, edited in the _critical text_ and attested in witnesses such as C2, K, C, and Kö. It forms the common textual basis of the other versions of the work, apart from individual copies reflecting scribal interventions. These versions (Interpolated, Expanded, or Extended) are recognizable by their characteristic types of modification, although their precise textual configurations vary across the manuscript tradition. Interpolations, expansions, and continuations may occur individually or in combination, and their content and extent could differ from witness to witness.
 
  * Interpolated Text Version = Short Text Version with additional, distinct text blocks (see _<a href="#interpolation">Interpolation</a>_).
 
