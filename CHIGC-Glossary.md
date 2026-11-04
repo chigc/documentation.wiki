@@ -52,13 +52,13 @@
 
 **<a name="textversion">Text Version</a>**
 
- * Short Text Version = The shortest version of the Compendium's text. This is the version that is edited in the _critical text_ and found in witnesses as, for example, C2, K, C, and Kö. The other forms of the work (Interpolated, Expanded, or Extended) do not constitute stable versions consistently attested across the manuscript tradition. Rather, they reflect varying combinations of additions or expansion to the short text version and/or continuations of it.
+ * Short Text Version = The shortest version of the Compendium's text, edited in the _critical text_ and attested in witnesses such as C2, K, C, and Kö. The other versions of the work (Interpolated, Expanded, or Extended) are recognizable by their characteristic types of modification, although their precise textual configurations vary across the manuscript tradition. Interpolations, expansions, and continuations may occur individually or in combination, and their content and extent could differ from witness to witness.
 
- * Interpolated Text Version = Short Text Version plus additional text blocks (see _<a href="#interpolation">Interpolation</a>_).
+ * Interpolated Text Version = Short Text Version with additional, distinct text blocks (see _<a href="#interpolation">Interpolation</a>_).
 
- * Expanded Text Version = Short Text Version or Interpolated Text Version in which text blocks have additional text.
+ * Expanded Text Version = Short Text Version or Interpolated Text Version with additional text incorporated within existing text blocks.
 
- * Extended Compendium = Short, Interpolated, or Expanded Text Version that has been extended to a chronicle that continues after the life of Christ.
+ * Extended Compendium = Short, Interpolated, or Expanded Text Version continued beyond the life of Christ in various forms according to different needs and contexts, for example through lists of popes, kings, or emperors, universal chronicles, or combinations of these.
 
 **<a name="">Text Block</a>** = A small section of the Compendium's text, almost always describing a single person, with some exceptions. Usually associated with a _node_ these short texts are visually formatted as small "blocks" so as to fit into the Compendium's graphic structure.
 
